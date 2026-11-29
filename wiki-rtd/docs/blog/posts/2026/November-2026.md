@@ -86,7 +86,7 @@ As we conducted the audit of all existing RetroArch cores and components we took
 
 ### Bandai Tamagotchi P1 (TamaLIBretro)
 
-<img src="../tamagotchi.png" width="200" alt="Tamagotchi">
+<img src="../../../tamagotchi.png" width="200" alt="Tamagotchi">
 
 Bandai Tamagotchi P1 たまごっち "Egg Watch" a virtual pet companion released in 1996 emulated via the TamaLIBretro core.
 
@@ -96,7 +96,7 @@ Bandai Tamagotchi P1 たまごっち "Egg Watch" a virtual pet companion release
 
 ### Bandai Playdia (TamaLIBretro)
 
-<img src="../playdia.png" width="200" alt="Playdia">
+<img src="../../../playdia.png" width="200" alt="Playdia">
 
 Bandai Playdia a Japanese console from 1994 and emulated via the PlaydiaEmu core.
 
@@ -106,7 +106,7 @@ Bandai Playdia a Japanese console from 1994 and emulated via the PlaydiaEmu core
 
 ### BBK A-series Electronic Dictionary (BBKEmu & GAM4980)
 
-<img src="../bbk.png" width="200" alt="BBK Electronic Dictionary">
+<img src="../../../bbk.png" width="200" alt="BBK Electronic Dictionary">
 
 BBK A-series Electronic Dictionary a hugely popular handheld device in Chinese schools during the early 2000s. Emulated via BBKEmu & GAM4980 cores.
 
@@ -120,7 +120,7 @@ BBKEmu
 
 ### CHIP-8 (JAXE)
 
-<img src="../chip-8.png" width="200" alt="CHIP-8 ">
+<img src="../../../chip-8.png" width="200" alt="CHIP-8 ">
 
 CHIP-8 is an interpreted programming language initially used on 8-bit microcomputers made in the mid-1970s and early video games emulated via the JAXE core.
 
@@ -130,7 +130,7 @@ CHIP-8 is an interpreted programming language initially used on 8-bit microcompu
 
 ### Elektronika BK (bk)
 
-<img src="../elektronika.png" width="200" alt="Elektronika BK">
+<img src="../../../elektronika.png" width="200" alt="Elektronika BK">
 
 Elektronika BK series of home computers made in the Soviet Union and released in 1985 emulated via the bk core.
 
@@ -140,7 +140,7 @@ Elektronika BK series of home computers made in the Soviet Union and released in
 
 ### Enterprise 64/128 (ep128emu)
 
-<img src="../enterprise.png" width="200" alt="Enterprise">
+<img src="../../../enterprise.png" width="200" alt="Enterprise">
 
 The Enterprise 64 and 128 are British 8-bit home computers released in 1985 emulated via the ep128emu core.
 
@@ -150,7 +150,7 @@ The Enterprise 64 and 128 are British 8-bit home computers released in 1985 emul
 
 ### Galaksija (galaksija)
 
-<img src="../galaksija.png" width="200" alt="Galaksija">
+<img src="../../../galaksija.png" width="200" alt="Galaksija">
 
 Galaksija a Yugoslavian build-it-yourself DIY computer published in "Računari u vašoj kući" (Computers in your home) magazine back in 1983 and emulated via the galaksija core.
 
@@ -160,7 +160,7 @@ Galaksija a Yugoslavian build-it-yourself DIY computer published in "Računari u
 
 ### Native32 - Sunplus DVD / TV (Native32Emu)
 
-<img src="../native32.png" width="200" alt="Native32">
+<img src="../../../native32.png" width="200" alt="Native32">
 
 Native32 is a game format developed by Sunplus for their DVD players and TV chipsets between 2005-2011 that had some built-in games, emulated via Native32Emu core.
 
@@ -170,7 +170,7 @@ Native32 is a game format developed by Sunplus for their DVD players and TV chip
 
 ### Nicai (NicaiEmu)
 
-<img src="../nicai.png" width="200" alt="Nicai">
+<img src="../../../nicai.png" width="200" alt="Nicai">
 
 Nicai is a game format developed by MStar phones between 2005-2011 made with Cool Bar Engine, emulated via NicaiEmu core.
 
@@ -180,7 +180,7 @@ Nicai is a game format developed by MStar phones between 2005-2011 made with Coo
 
 ###  Nintendo - Color TV-Game (Color TV-Game Simulator)
 
-<img src="../colortvgame.png" width="200" alt="Color TV-Game">
+<img src="../../../colortvgame.png" width="200" alt="Color TV-Game">
 
 The Color TV-Game is the first video game system ever made by Nintendo. The system was released as a series of five dedicated home video game consoles between 1977 and 1980.
 
@@ -191,7 +191,7 @@ The Color TV-Game is the first video game system ever made by Nintendo. The syst
 
 ### NUON - VM Labs (Nuance)
 
-<img src="../nuon.png" width="200" alt="NUON">
+<img src="../../../nuon.png" width="200" alt="NUON">
 
 NUON was a media-processing architecture embedded in a handful of DVD players made by VM Labs between 2000-2004, emulated via Nuance core.
 
@@ -201,7 +201,7 @@ NUON was a media-processing architecture embedded in a handful of DVD players ma
 
 ### Oberon RISC Machine
 
-<img src="../oberon.png" width="200" alt="Oberon">
+<img src="../../../oberon.png" width="200" alt="Oberon">
 
 Oberon is a general-purpose programming language first published in 1987 and made into the Oberon System during 1990, emulated via the Oberon core.
 
@@ -211,7 +211,7 @@ Oberon is a general-purpose programming language first published in 1987 and mad
 
 ### Philips - P2000T (M2000)
 
-<img src="../p2000t.png" width="200" alt="P2000T">
+<img src="../../../p2000t.png" width="200" alt="P2000T">
 
 The Philips P2000T is an home computer from 1980 emulated via the M2000 core.
 
@@ -221,7 +221,7 @@ The Philips P2000T is an home computer from 1980 emulated via the M2000 core.
 
 ### RetroArch Internet Radio
 
-<img src="../radio.png" width="200" alt="P2000T">
+<img src="../../../radio.png" width="200" alt="P2000T">
 
 Internet Radio via RetroArch.
 
@@ -233,7 +233,7 @@ Internet Radio via RetroArch.
 
 ### SEGA Dreamcast VMU (VeMUlator)
 
-<img src="../dreamcastvmu.png" width="200" alt="VMU">
+<img src="../../../dreamcastvmu.png" width="200" alt="VMU">
 
 The SEGA Dreamcast VMU memory cards LCD screen, emulated via the VeMUlator core.
 
@@ -243,7 +243,7 @@ The SEGA Dreamcast VMU memory cards LCD screen, emulated via the VeMUlator core.
 
 ### SEGA Model 3 (SuperModel)
 
-<img src="../model3.png" width="200" alt="SuperModel">
+<img src="../../../model3.png" width="200" alt="SuperModel">
 
 Sega Model 3 arcade board emulated via the SuperModel core.
 
@@ -253,7 +253,7 @@ Sega Model 3 arcade board emulated via the SuperModel core.
 
 ### Sony PocketStation (pokketstation)
 
-<img src="../pocketstation.png" width="200" alt="PocketStationg">
+<img src="../../../pocketstation.png" width="200" alt="PocketStationg">
 
 Sony PocketStation is a memory card peripheral with an LCD screen for the original PlayStation, emulated via pokketstation core.
 
@@ -263,7 +263,7 @@ Sony PocketStation is a memory card peripheral with an LCD screen for the origin
 
 ### SPMP8000 (SPMP8000Emu)
 
-<img src="../spmp8000.png" width="200" alt="SPMP8000">
+<img src="../../../spmp8000.png" width="200" alt="SPMP8000">
 
 SPMP8000 chipset based devices by Sunplus (PSPKOX, JXD1000 etc.) emulated via SPMP8000Emu core.
 
@@ -273,7 +273,7 @@ SPMP8000 chipset based devices by Sunplus (PSPKOX, JXD1000 etc.) emulated via SP
 
 ### Texas Instruments TI-83 (Numero)
 
-<img src="../ti83.png" width="200" alt="TI-83">
+<img src="../../../ti83.png" width="200" alt="TI-83">
 
 The TI-83 series is a line of graphing calculators developed by Texas Instruments between 1996-2004, emulated via the Numero core.
 
@@ -283,7 +283,7 @@ The TI-83 series is a line of graphing calculators developed by Texas Instrument
 
 ### VaporSpec
 
-<img src="../vaporspec.png" width="200" alt="VaporSpec">
+<img src="../../../vaporspec.png" width="200" alt="VaporSpec">
 
 VaporSpec is a fantasy console platform with capabilities similar to 80s game console, emulated via the VaporSpec core.
 
@@ -320,7 +320,7 @@ Thanks to that we have done several cool changes.
 
 ### Our Own ES-DE Naming Scheme
 
-<img src="../es-de-lables.png" width="600" alt="ES-DE Lables">
+<img src="../../../es-de-lables.png" width="600" alt="ES-DE Lables">
 
 We have implemented our own naming scheme in ES-DE for all emulator choices. Keep in mind that in ES-DE every system is referred to as an "emulator" whether or not it actually is one, while we use the term "component".
 

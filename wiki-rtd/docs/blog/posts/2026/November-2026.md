@@ -39,9 +39,11 @@ Dash from The Bryant Review had a good interview session with the team to talk a
 
 ---
  
-## Why This Change Is Necessary?
+## RetroDECK 0.11.0 - Save Migration
 
-We don't take this change lightly but in the end it's all about protecting your saves and save states.
+**Why This Change Is Necessary?**
+
+We don't take this change lightly but in the end it's all about protecting your saves and save states in the long term.
 
 That cause is that RetroArch has introduced several new experimental cores for many systems, including higher-generation emulators that we tought was not possible before, such as Cemu, Vita3K, RPCS3, Xenia Edge and more. This expansion of new cores has been accelerated by rapid AI-assisted development.
 
@@ -307,6 +309,7 @@ A small amount of key highlights follow below:
 - WiiU (Cemu) 
 - XBOX (Xemu)
 - XBOX 360 (Xenia-Edge) 
+
 
 ---
 

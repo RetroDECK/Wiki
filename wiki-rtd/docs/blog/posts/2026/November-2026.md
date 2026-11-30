@@ -182,8 +182,6 @@ Nicai is a game format developed by MStar phones between 2005-2011 made with Coo
 
 ###  Nintendo - Color TV-Game (Color TV-Game Simulator)
 
-<img src="../../../colortvgame.png" width="200" alt="Color TV-Game">
-
 The Color TV-Game is the first video game system ever made by Nintendo. The system was released as a series of five dedicated home video game consoles between 1977 and 1980.
 
 **Path:** `roms/colortvgame`
@@ -349,8 +347,6 @@ There are more features and improvements in the works, which will be shared in f
 As always, if you want to help with development, join the *💙-i-want-to-help* channel on **Discord** or reach out to us on other socials.
 
 A big thank you to everyone for your continued support 🦈.
-
-And for those that celebrate it we wish you a Happy Halloween!
 
 // The RetroDECK Team
 

@@ -1,6 +1,6 @@
 ﻿# Reiki / レイキ / 霊姫 / 灵姬 the Cyber Shark 
 
-<img src="electrichearts_20260212A_retrodeck_reiki_2_trans.png" width="400" alt="">
+<img src="../electrichearts_20260212A_retrodeck_reiki_2_trans.png" width="400" alt="">
 
 ## Who is Reiki? 
 
@@ -13,8 +13,6 @@
 **Chinese:** 灵姬
 
 **Reiki** is a gaming Cyber Shark, a true *game shark* and the official mascot of the **RetroDECK Project**.
-
-She is a collaborative effort between the **RetroDECK Team** and FOSS contributor **Tyson Tan** of KDE and Krita, developed on and off over many years.
 
 Her most distinctive feature is her component based **modular dorsal fin system**.
 
@@ -34,7 +32,7 @@ Each **component-fin** module changes both her appearance and abilities, effecti
 
 ---
 
-<img src="electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
+<img src="../electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
 
 ## What does the name 'Reiki' mean?
 
@@ -105,7 +103,9 @@ If you take **游戏机** (gaming console) replace **机** *(jī)* with **姬** 
 
 ## Why create a mascot?
 
-From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features, such as cloud synchronization, component support, steam synchronization and more.
+From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features.
+
+She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan** of KDE and Krita fame. She has been developing on and off over the years since we first started talking.".
 
 The concept also reflects the project's blend of Western and Asian influences, which helped shape the decision to create Reiki.
 

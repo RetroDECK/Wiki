@@ -1,10 +1,16 @@
 ﻿# Reiki / レイキ / 霊姫 / 灵姬 the Cyber Shark 
 
-<img src="../../wiki_icons/svgrepo/donate.svg" width="100" alt="">
-
----
+<img src="electrichearts_20260212A_retrodeck_reiki_2_trans.png" width="400" alt="">
 
 ## Who is Reiki? 
+
+**English:** Reiki
+
+**Japanese Katakana:** レイキ 
+
+**Japanese Kanji:** 霊姫
+
+**Chinese:** 灵姬
 
 **Reiki** is a gaming Cyber Shark, a true *game shark* and the official mascot of the **RetroDECK Project**.
 
@@ -28,19 +34,9 @@ Each **component-fin** module changes both her appearance and abilities, effecti
 
 ---
 
-## Reiki the Cyber Shark - Names
+<img src="electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
 
-**English:** Reiki
-
-**Japanese Katakana:** レイキ 
-
-**Japanese Kanji:** 霊姫
-
-**Chinese:** 灵姬
-
----
-
-## What does the name mean?
+## What does the name 'Reiki' mean?
 
 Reiki in Chinese **灵姬** *(líng)(jī)* is directly translated to **Clever Maiden** but there is more then that.
 

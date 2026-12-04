@@ -13,9 +13,9 @@
 
 ## Who is Reiki? 
 
-**Reiki** is a gaming Cyber Shark, a true *game shark* and the official mascot of the **RetroDECK Project**.
+**Reiki** is a gaming cyber shark and the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan**, of KDE and Krita fame. Over the years, her design has been in development, on and off, between the two parties.
 
-She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan** of KDE and Krita fame. She has been developing on and off over the years since between the two.
+### Modular dorsal fin system
 
 Her most distinctive feature is her component based **modular dorsal fin system**.
 
@@ -39,33 +39,37 @@ Each **component-fin** module changes both her appearance and abilities, effecti
 
 ## What does the name 'Reiki' mean?
 
-Reiki in Chinese **灵姬** *(líng)(jī)* is directly translated to **Clever Maiden** but there is more then that.
+Reiki's name carries additional nuance due to homophonic relationships (words that share the same pronunciation).
 
-Beyond the literal meaning, the term carries additional nuance due to Chinese homophonic relationships (words sharing the same pronunciation). 
+Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into the play on words.
 
-Let's explore them! 
+### Chinese
+
+Reiki in Chinese **灵姬** *(líng)(jī)* is directly translated to **Clever Maiden**.
 
 ---
 
-### 灵 - Clever or Spiritual
+#### 灵 - Clever or Spiritual
 
 The character: **灵** *(líng)* means Clever or Spiritual.
 
 ---
 
-### 姬 - Elegant Young Woman/Maiden/Princess/Noble Lady
+#### 姬 - Elegant Young Woman/Maiden/Princess/Noble Lady
 
 The character: **姬** *(jī)* is, a term traditionally used to denote an elegant young woman/maiden/princess/noble lady.
 
+It's often used in Chinese translations of Japanese anime, manga and games of the word **姫** *(hime)*.
+
 ---
 
-### 机 - Machine / Technology
+#### 机 - Machine / Technology
 
 **机** *(jī)* is **Machine** and is used to describe **Technology**.
 
 ---
 
-### 灵机 - Cleverness and Inspiration
+#### 灵机 - Cleverness and Inspiration
 
 **灵机** *(líng)(jī)* means **Cleverness** and **Inspiration**.
 
@@ -73,34 +77,44 @@ Historically, it was used to describe inventive, improvised performances on musi
 
 ---
 
-### 灵机一动 - A Flash of Wit/Inspiration
+#### 灵机一动 - A Flash of Wit/Inspiration
 
 **灵机一动** *(líng)(jī)(yì dòng)* is a common Chinese idiom used to describe a **Flash of Wit/Inspiration** (which was the main motif behind the name when designing the character).
 
 ---
 
-### 游戏 - Gaming
+#### 游戏 - Gaming
 
 **游戏** *(yóu)(xì)* is gaming.
 
 ---
 
-### 游 - Swim
+#### 游 - Swim
 
 **游** *(yóu)* part of "gaming" is "swim," and that matches well with Reiki's sharky nature.
 
 
 ---
 
-### 游戏机 - Gaming Console
+#### 游戏机 - Gaming Console
 
 Gaming console is **游戏机** *(yóu)(xì)(jī)*. 
 
 ---
 
-### 游戏姬 - Common Chinese Female Video Gamers Nickname
+#### 游戏姬 - Nickname of Chinese Female Gamers
 
-If you take **游戏机** (gaming console) replace **机** *(jī)* with **姬** *(jī)* you get: **游戏姬** *(yóu)(xì)(jī)* and that is a common nickname used by Chinese female Video Gamers / Video Game Streamers.
+If you take **游戏机** (gaming console) replace **机** *(jī)* with **姬** *(jī)* you get: **游戏姬** *(yóu)(xì)(jī)*. A popular self-referential nickname among Chinese female gamers and streamers. 
+
+---
+
+### Japanese
+
+Reiki in Japanese **霊姫** *(rei)(ki)* is directly translated to **Spirit Maiden / Princess**.
+
+#### 霊気 - The Alternative Healing Practice
+
+Reiki **霊気** is a pseudoscientific form of spiritual energy healing, a type of alternative medicine that originated in Japan.
 
 ---
 

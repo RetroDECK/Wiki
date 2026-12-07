@@ -10,28 +10,69 @@
 
 **Chinese:** 灵姬
 
+Reiki, the official RetroDECK mascot, is made available under the terms of the:
+
+- [Creative Commons BY-SA License](https://creativecommons.org/licenses/by-sa/4.0/)
+- [GPL3](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
 ## Who is Reiki? 
 
 **Reiki** is a gaming cyber shark and the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan**, of KDE and Krita fame. Over the years, her design has been in development, on and off, between the two parties.
 
-### Modular dorsal fin system
+## Why create a mascot?
 
-Her most distinctive feature is her component based **modular dorsal fin system**.
+From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features.
 
-Reiki uses her **dorsal fin slot** allowing her to swap **component-fins** depending on the task at hand. 
+The concept also reflects the project's blend of Western and Asian influences, which helped shape the decision to create Reiki.
 
-Each **component-fin** module changes both her appearance and abilities, effectively giving her a "loadout change" for every challenge and making her endlessly adaptable.
+### Early Concepts and Goals
+
+The first initial internal concept was a cyborg cat. However, the idea was considered too generic and the team sought to collaborate with an artist to develop a more distinctive character.
+
+At the end of 2022, discussions between Tyson Tan and a RetroDECK team member planted the seed for a collaboration on a mascot. Though due to scheduling constraints nothing emerged at that time. Over the following years the dialogue continued, while the RetroDECK team in parallel explored other options as well.
+
+This led to exploring retro-inspired mascot designs. Aiming for a character that could represent the project globally across its various components. 
+
+The concept evolved into a "retro genie" mascot inspired by classic characters such as: the Game Genie, Shantae, Jeannie, Shamir Shamazel and Jinn Genie.
+
+Tyson and the RetroDECK team got together again in 2025 when both their schedules aligned, ultimately leading to a revised concept suggested by Tyson that combined the cyber aspect and animal concept of the cat with the retro genie elements from earlier inspired ideas thus culminating in Reiki the Cyber Shark as a riff on "GameShark".
+
+**Reiki is a Tribute**
+
+We wanted Reiki to serve as a tribute to RetroDECK's component modularity, as well as to the retrogaming scene as a whole:
+
+- Cheat Codes & Easter Eggs
+- Emulation
+- Game Modding, Fan Patches & ROM Hacks
+- Game Preservation Efforts
+- Game Reverse Engineering & Open-Source Retro Game Engines
+- Old-School Text Walkthroughs, FAQs & Readmes
+- Retro Gaming Culture
+- Shareware, Abandonware & Vaporware
+
+## Modular dorsal fin system
+
+Reiki's most distinctive feature is her component based modular dorsal fin system.
+
+She uses her dorsal fin slot to swap component-fins depending on the task at hand and the specific knowledge she requires, much like a vintage console's cartridge-based system.
+
+Each component-fin "module / cartridge" changes both her appearance and abilities, effectively giving her a loadout change and making her endlessly adaptable.
 
 **Examples:**
 
-- UZDoom component - Rip and tear, until it is done!
+- UZDoom component-fin - Rip and tear, until it is done!
 
-- C64 component - Take a bite of the Ur-Quan Hierarchy!
+- C64 component-fin - Take a bite of the Ur-Quan Hierarchy!
 
-- Mega Drive component - Gotta swim fast!
+- Mega Drive component-fin - Gotta swim fast!
 
-- PCSX2 component - Start the Emotion Engine!
+- PCSX2 component-fin - Start the Emotion Engine!
+
+### About Reiki
+
+She describes herself as a retro-gaming-space traveling museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make it even more optimized and feature-rich.
+
+Traveling the RetroVERSE from the deck of her spaceship, she explores the vast unknown and finds more and more communities to connect with.
 
 ---
 
@@ -47,13 +88,9 @@ Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into
 
 Reiki in Chinese **灵姬** *(líng)(jī)* is directly translated to **Clever Maiden**.
 
----
-
 #### 灵 - Clever or Spiritual
 
 The character: **灵** *(líng)* means Clever or Spiritual.
-
----
 
 #### 姬 - Elegant Young Woman/Maiden/Princess/Noble Lady
 
@@ -61,13 +98,9 @@ The character: **姬** *(jī)* is, a term traditionally used to denote an elegan
 
 It's often used in Chinese translations of Japanese anime, manga and games of the word **姫** *(hime)*.
 
----
-
 #### 机 - Machine / Technology
 
 **机** *(jī)* is **Machine** and is used to describe **Technology**.
-
----
 
 #### 灵机 - Cleverness and Inspiration
 
@@ -75,38 +108,27 @@ It's often used in Chinese translations of Japanese anime, manga and games of th
 
 Historically, it was used to describe inventive, improvised performances on musical instruments.
 
----
-
 #### 灵机一动 - A Flash of Wit/Inspiration
 
 **灵机一动** *(líng)(jī)(yì dòng)* is a common Chinese idiom used to describe a **Flash of Wit/Inspiration** (which was the main motif behind the name when designing the character).
-
----
 
 #### 游戏 - Gaming
 
 **游戏** *(yóu)(xì)* is gaming.
 
----
-
 #### 游 - Swim
 
 **游** *(yóu)* part of "gaming" is "swim," and that matches well with Reiki's sharky nature.
-
-
----
 
 #### 游戏机 - Gaming Console
 
 Gaming console is **游戏机** *(yóu)(xì)(jī)*. 
 
----
-
 #### 游戏姬 - Nickname of Chinese Female Gamers
 
 If you take **游戏机** (gaming console) replace **机** *(jī)* with **姬** *(jī)* you get: **游戏姬** *(yóu)(xì)(jī)*. A popular self-referential nickname among Chinese female gamers and streamers. 
 
----
+--- 
 
 ### Japanese
 
@@ -115,72 +137,6 @@ Reiki in Japanese **霊姫** *(rei)(ki)* is directly translated to **Spirit Maid
 #### 霊気 - The Alternative Healing Practice
 
 Reiki **霊気** is a pseudoscientific form of spiritual energy healing, a type of alternative medicine that originated in Japan.
-
----
-
-## Why create a mascot?
-
-From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features.
-
-The concept also reflects the project's blend of Western and Asian influences, which helped shape the decision to create Reiki.
-
----
-
-### Early Concepts and Goals
-
-The first initial internal concept was a cyborg cat. However, the idea was considered too generic and the team sought to collaborate with an artist to develop a more distinctive character.
-
-This led to exploring retro-inspired mascot designs. Aiming for a character that could represent the project globally across its various components. 
-
-The concept evolved into a "retro genie" mascot inspired by classic characters such as: the Game Genie, Shantae, Jeannie, Shamir Shamazel and Jinn Genie.
-
-At the end of 2022, discussions between Tyson Tan and a RetroDECK team member planted the seed for a collaboration on a mascot. Though due to scheduling constraints nothing emerged at that time. Over the following years the dialogue continued, while the RetroDECK team in parallel explored other options as well.
-
-Tyson and the RetroDECK team got together again in 2025 when both their schedules aligned, ultimately leading to a revised concept suggested by Tyson that combined the cyber aspect and animal concept of the cat with the retro genie elements from earlier inspired ideas thus culminating in Reiki the Cyber Shark as a riff on "GameShark".
-
----
-
-### Reiki is a Tribute
-
-Reiki serves as a tribute to RetroDECK's component modularity, but also as a huge tribute to:
-
-- Cheat Codes & Easter Eggs
-- Emulation
-- Game Modding & Game Enhancements & Fan Patches & ROM Hacks
-- Game Preservation Efforts
-- Shareware, Abandonware and Vaporware
-- Game Reverse Engineering & Open-Source Retro Game Engines
-- Retro Gaming Culture
-- Old School Text Walkthroughs, FAQs and READMES
-
----
-
-## Licences 
-
-Reiki, the official RetroDECK mascot, is made available under the terms of the:
-
-- [Creative Commons BY-SA License](https://creativecommons.org/licenses/by-sa/4.0/)
-- [GPL3](https://www.gnu.org/licenses/gpl-3.0.en.html)
-
----
-
-##  Artists
-
-### Tyson Tan (钛山) - Artist / Creator
-
-Tyson Tan created the base design of the current Reiki character.
-
-Requests for new Reiki artwork or modifications to existing versions can be directed to Tyson Tan. Contact details are provided below.
-
-**Contact:**
-
-- E-mail (EN): tysontanx@gmail.com
-- E-mail (CN): tds00@qq.com
-
-**Portfolio:**
-
-- [Tyson Tan: Website (EN)](https://tysontan.com/)
-- [Tyson Tan: Website (CN)](https://tai3.cn)
 
 ---
 
@@ -239,5 +195,25 @@ Her smaller fins can function as **mini-modules**, representing individual games
 Ultimately, the creative direction is up to you. 
 
 Use her modular concept to express things you are passionate about in retro space.
+
+---
+
+##  Artists
+
+### Tyson Tan (钛山) - Artist / Creator
+
+Tyson Tan created the base design of the current Reiki character.
+
+Requests for new Reiki artwork or modifications to existing versions can be directed to Tyson Tan. Contact details are provided below.
+
+**Contact:**
+
+- E-mail (EN): tysontanx@gmail.com
+- E-mail (CN): tds00@qq.com
+
+**Portfolio:**
+
+- [Tyson Tan: Website (EN)](https://tysontan.com/)
+- [Tyson Tan: Website (CN)](https://tai3.cn)
 
 ---

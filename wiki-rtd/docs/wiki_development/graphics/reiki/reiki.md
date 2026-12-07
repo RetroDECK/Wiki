@@ -130,7 +130,7 @@ The characters: **游戏** *(yóu)(xì)* is gaming.
 
 The characters: **游戏机** *(yóu)(xì)(jī)* is Gaming console. 
 
-#### 游戏姬 (yóu)(xì)(jī) -  Affectionate Nickname for Girls Who Game in China
+### 游戏姬 (yóu)(xì)(jī) -  Affectionate Nickname for Girls Who Game in China
 
 If you take **游戏机** (gaming console) replace **机** *(jī)* machine with **姬** *(jī)* maiden / princess you get: 
 
@@ -140,13 +140,13 @@ A popular nickname among female gamers and streamers in China.
 
 --- 
 
-### Japanese
+## Japanese Homophonic: 霊姫 (rei)(ki)
 
 Reiki in Japanese **霊姫** *(rei)(ki)* is directly translated to **Spirit Maiden / Princess**.
 
-#### 霊気 - The Alternative Healing Practice
+### 霊気 (rei)(ki) - The Alternative Healing Practice
 
-Reiki **霊気** is a pseudoscientific form of spiritual energy healing, a type of alternative medicine that originated in Japan.
+The characters: **霊気** (rei)(ki) is a pseudoscientific form of spiritual energy healing, a type of alternative medicine that originated in Japan.
 
 ---
 

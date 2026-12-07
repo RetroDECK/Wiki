@@ -3,7 +3,7 @@
 site_name: RetroDECK Wiki
 site_description: The Official RetroDECK Wiki
 docs_dir: docs
-site_url: https://retrodeck.readthedocs.io
+site_url: https://retrodeck.readthedocs.io/en/latest/
 site_author: RetroDECK Team
 site_description: All-in-One Retro Gaming Platform
 repo_url: https://github.com/RetroDECK/RetroDECK
@@ -123,7 +123,7 @@ plugins:
       post_excerpt: required
       post_excerpt_separator: <!-- more -->
   - rss:
-      match_path: en/latest/blog/posts/.*
+      match_path: blog/posts/.*
       date_from_meta:
         as_creation: date
       categories:

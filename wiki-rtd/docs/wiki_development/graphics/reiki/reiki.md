@@ -19,6 +19,40 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 **Reiki** is a gaming cyber shark and the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan**, of KDE and Krita fame. Over the years, her design has been in development, on and off, between the two parties.
 
+---
+
+### About Reiki
+
+She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
+
+Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast unknown and finds more and more communities to connect with and stories to tell.
+
+---
+
+### The Dorsal Fin Slot
+
+Reiki's most distinctive feature is her modular dorsal fin system.
+
+She uses her dorsal fin slot to swap **component-fins** depending on the situation (much like a vintage console's cartridge-based system).
+
+Each component-fin "module" changes her appearance, alters her abilities and grants her deepened specific knowledge.
+
+This effectively gives her both a loadout change and with a transformation, making her endlessly adaptable.
+
+**Examples:**
+
+Think of it as Mega Man gaining new powers by swapping in boss abilities or Kirby copying abilities that change his look and moveset. In combination with the transformations of an anime character like Sailor Moon or a Kamen Rider switching forms in spectacular fashion.
+
+- UZDoom component-fin - Rip and tear, until it is done!
+
+- C64 component-fin - Take a bite of the Ur-Quan Hierarchy!
+
+- Mega Drive component-fin - Gotta swim fast!
+
+- PCSX2 component-fin - Start the Emotion Engine!
+
+---
+
 ## Why create a mascot?
 
 From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features.
@@ -49,34 +83,6 @@ We wanted Reiki to serve as a tribute to RetroDECK's component modularity, as we
 - Old-School Text Walkthroughs, FAQs & Readmes
 - Retro Gaming Culture
 - Shareware, Abandonware & Vaporware
-
----
-
-## Modular dorsal fin system
-
-Reiki's most distinctive feature is her component based modular dorsal fin system.
-
-She uses her dorsal fin slot to swap component-fins depending on the task at hand and the specific knowledge she requires, much like a vintage console's cartridge-based system.
-
-Each component-fin "module / cartridge" changes both her appearance and abilities, effectively giving her a loadout change and making her endlessly adaptable.
-
-**Examples:**
-
-- UZDoom component-fin - Rip and tear, until it is done!
-
-- C64 component-fin - Take a bite of the Ur-Quan Hierarchy!
-
-- Mega Drive component-fin - Gotta swim fast!
-
-- PCSX2 component-fin - Start the Emotion Engine!
-
----
-
-## About Reiki
-
-She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
-
-Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
 ---
 

@@ -88,49 +88,55 @@ Reiki's name carries additional nuance due to homophonic relationships (words th
 
 Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into the play on words.
 
-### Chinese
+---
+
+## Chinese Homophonic: 灵姬 (líng)(jī)
 
 Reiki in Chinese **灵姬** *(líng)(jī)* is directly translated to **Clever Maiden**.
 
-#### 灵 - Clever or Spiritual
+### 灵 (líng) - Clever or Spiritual
 
 The character: **灵** *(líng)* means Clever or Spiritual.
 
-#### 姬 - Elegant Young Woman/Maiden/Princess/Noble Lady
+### 姬 (jī) - Elegant Young Woman/Maiden/Princess/Noble Lady
 
 The character: **姬** *(jī)* is, a term traditionally used to denote an elegant young woman/maiden/princess/noble lady.
 
 It's often used in Chinese translations of Japanese anime, manga and games of the word **姫** *(hime)*.
 
-#### 机 - Machine / Technology
+### 机 (jī)- Machine / Technology
 
-**机** *(jī)* is **Machine** and is used to describe **Technology**.
+The character: **机** *(jī)* is **Machine** and is used to describe **Technology**.
 
-#### 灵机 - Cleverness and Inspiration
+### 灵机 (líng)(jī) - Cleverness and Inspiration
 
-**灵机** *(líng)(jī)* means **Cleverness** and **Inspiration**.
+The characters: **灵机** *(líng)(jī)* means **Cleverness** and **Inspiration**.
 
 Historically, it was used to describe inventive, improvised performances on musical instruments.
 
-#### 灵机一动 - A Flash of Wit/Inspiration
+### 灵机一动 (líng)(jī)(yì dòng) - A Flash of Wit/Inspiration 
 
-**灵机一动** *(líng)(jī)(yì dòng)* is a common Chinese idiom used to describe a **Flash of Wit/Inspiration** (which was the main motif behind the name when designing the character).
+The characters: **灵机一动** *(líng)(jī)(yì dòng)* is a common Chinese idiom used to describe a **Flash of Wit/Inspiration** (which was the main motif behind the name when designing the character).
 
-#### 游戏 - Gaming
+### 游 (yóu) - Swim
 
-**游戏** *(yóu)(xì)* is gaming.
+The character: **游** *(yóu)* means swim and that matches well with Reiki's sharky nature.
 
-#### 游 - Swim
+### 游戏 (yóu)(xì) - Gaming 
 
-**游** *(yóu)* part of "gaming" is "swim," and that matches well with Reiki's sharky nature.
+The characters: **游戏** *(yóu)(xì)* is gaming.
 
-#### 游戏机 - Gaming Console
+### 游戏机 (yóu)(xì)(jī) - Gaming Console
 
-Gaming console is **游戏机** *(yóu)(xì)(jī)*. 
+The characters: **游戏机** *(yóu)(xì)(jī)* is Gaming console. 
 
-#### 游戏姬 - Nickname of Chinese Female Gamers
+#### 游戏姬 (yóu)(xì)(jī) -  Affectionate Nickname for Girls Who Game in China
 
-If you take **游戏机** (gaming console) replace **机** *(jī)* with **姬** *(jī)* you get: **游戏姬** *(yóu)(xì)(jī)*. A popular self-referential nickname among Chinese female gamers and streamers. 
+If you take **游戏机** (gaming console) replace **机** *(jī)* machine with **姬** *(jī)* maiden / princess you get: 
+
+**游戏姬** *(yóu)(xì)(jī)*. 
+
+A popular nickname among female gamers and streamers in China. 
 
 --- 
 
@@ -182,7 +188,7 @@ If your work is based on other artwork, the original source must meet one of the
 
 ---
 
-### Inspiration and Tips for Reiki Fanart
+### Inspiration and Tips for Reiki Art
 
 A good approach is to highlight a specific game or feature by integrating it directly into the main dorsal component-fin module. Since her modules influence both her abilities and appearance, the main fin can act as the visual and functional centerpiece.
 

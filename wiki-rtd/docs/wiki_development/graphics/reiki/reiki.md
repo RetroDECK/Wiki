@@ -50,6 +50,8 @@ We wanted Reiki to serve as a tribute to RetroDECK's component modularity, as we
 - Retro Gaming Culture
 - Shareware, Abandonware & Vaporware
 
+---
+
 ## Modular dorsal fin system
 
 Reiki's most distinctive feature is her component based modular dorsal fin system.
@@ -68,11 +70,13 @@ Each component-fin "module / cartridge" changes both her appearance and abilitie
 
 - PCSX2 component-fin - Start the Emotion Engine!
 
-### About Reiki
+---
 
-She describes herself as a retro-gaming-space traveling museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make it even more optimized and feature-rich.
+## About Reiki
 
-Traveling the RetroVERSE from the deck of her spaceship, she explores the vast unknown and finds more and more communities to connect with.
+She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
+
+Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
 ---
 
@@ -178,23 +182,22 @@ If your work is based on other artwork, the original source must meet one of the
 
 ---
 
-### Tips & Inspiration
+### Inspiration and Tips for Reiki Fanart
 
-Her design is open to your artistic interpretation.
+A good approach is to highlight a specific game or feature by integrating it directly into the main dorsal component-fin module. Since her modules influence both her abilities and appearance, the main fin can act as the visual and functional centerpiece.
 
-One approach is to highlight a specific game or feature by integrating it directly into the main dorsal **component-fin** module. Since her modules influence both her abilities and appearance, the **component-fin** can act as the visual and functional centerpiece and the the main representation of a console, engine, or client.
+The component-fin could be:
 
-**Example:**
+- A console featuring a CD, tape, or cartridge-style player that holds a game or peripheral
+- An arcade board
+- A specific emulator, client, engine, or other piece of software
+- A retro computer
 
-The **component-fin** could feature a built-in CD, tape, or cartridge-style container that holds the featured game. Accessories or clothing elements could symbolize texture packs, mods, or other features associated with it.
+You can use accessories or clothing elements to symbolize a specific game inside the fin or central system itself, or broaden the outfit to also showcase texture packs, mods, or other features that are important to you.
 
-AND / OR
+Another option is to use her smaller fins as mini-modules that represent individual games, texture packs, ROM hacks, or other features, complementing the main component-fin module, which symbolizes just the core system.
 
-Her smaller fins can function as **mini-modules**, representing individual games, texture packs, ROM hacks, or other features, complementing the main **component-fin** module.
-
-Ultimately, the creative direction is up to you. 
-
-Use her modular concept to express things you are passionate about in retro space.
+Ultimately, the creative direction is up to you. Use her modular concept to express what you're passionate about in the retro gaming and retro gaming culture.
 
 ---
 

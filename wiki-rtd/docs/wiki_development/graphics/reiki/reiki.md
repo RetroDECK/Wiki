@@ -219,7 +219,7 @@ Her clothes could be general 80s clothes with a C64 logo pendant, or you could p
 
 Or they could be a uniform from a specific game that is inserted into her fin or accessories from the C64's vast library:
 
-- **Laser Squad:** The colorful soldier combat armor
+- **Laser Squad:** The colorful soldier combat armor.
 - **Great Giana Sisters:** Red top, jeans skirt and a gemstone necklace (in the shape of the gems in the game).
 - **Maniac Mansion:** A meteor pendant with a nerdy outfit from Bernard with glasses and pens sticking out the shirt pocket or why not go mad scientist with Dr. Fred sickly bluish skin, doctors gown and a maniacal laugh.
 

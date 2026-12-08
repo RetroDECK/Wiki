@@ -201,13 +201,17 @@ Ultimately, the creative direction is up to you. Use her modular concept to expr
 
 **Examples for Inspiration:** 
 
-**DOOM (UZDoom) fin**
+**UZDoom fin**
 
 *"Rip and tear, until it is done!"*
 
-The UZDoom fin is bloodied and rugged metallic, with the UZDoom logo clearly visible.
+The UZDoom fin is bloodied and rugged metallic, cracks with hellish energy leaking out and with the UZDoom logo clearly visible.
 
 Her clothes shift into the greenish armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth, ready to tear through the demonic hordes.
+
+Or why not go full libre instead? 
+
+Making the combat armor more akin to the Freedoom version, with big broad shoulders, a bluish-tinted visor and darker metallic greyish boots and gauntlets.
 
 **Commodore 64 fin** 
 

@@ -202,14 +202,16 @@ Ultimately, the creative direction is up to you. Use her modular concept to expr
 **Examples for Inspiration:** 
 
 **DOOM (UZDoom) fin**
-"Rip and tear, until it is done!" 
+
+*"Rip and tear, until it is done!"*
 
 The UZDoom fin is bloodied and rugged metallic, with the UZDoom logo clearly visible.
 
 Her clothes shift into the greenish armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth, ready to tear through the demonic hordes.
 
 **Commodore 64 fin** 
-"Cadet Reiki joins the Laser Squad"
+
+*"Cadet Reiki joins the Laser Squad"*
 
 The fin is a clearly visible fin-shaped breadbin beige Commodore 64. A cord goes from the fin to her hand, connecting it to a C64 joystick.
 

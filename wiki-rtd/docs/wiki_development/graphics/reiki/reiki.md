@@ -221,7 +221,7 @@ Or they could be a uniform from a specific game that is inserted into her fin or
 
 - The Laser Squad Armor
 - Great Giana Sisters: Red top, jeans skirt and a gemstone necklace (in the shape of the gems in the game).
-- Maniac Mansion: A comet pendant with a nerdy outfit from Bernard with glasses and pens sticking out or why not go mad scientist with Dr. Fred's greenish skin, surgical clothes and a maniacal laugh.
+- Maniac Mansion: A meteor pendant with a nerdy outfit from Bernard with glasses and pens sticking out the shirt pocket or why not go mad scientist with Dr. Fred sickly bluish skin, physician outfit and a maniacal laugh.
 
 ---
 

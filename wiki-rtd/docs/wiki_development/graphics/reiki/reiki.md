@@ -29,27 +29,22 @@ Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast u
 
 ---
 
-### The Dorsal Fin Slot
+### Dorsal Fin System
 
-Reiki's most distinctive feature is her modular dorsal fin system.
+Reiki's most distinctive feature is her modular dorsal fin system and she uses her dorsal fin slot to swap **component-fins**.
 
-She uses her dorsal fin slot to swap **component-fins** depending on the situation (much like a vintage console's cartridge-based system).
+It works much like a vintage console's cartridges and they can be ejected and inserted.
 
-Each component-fin "module" changes her appearance, alters her abilities and grants her deepened specific knowledge.
+Each component-fin changes her appearance, accessories, abilities and grants her deepened specific knowledge (making her endlessly adaptable).
 
-This effectively gives her both a loadout change and with a transformation, making her endlessly adaptable.
+Think of it in concept as Mega Man gaining new powers by swapping in boss abilities or Kirby copying abilities that change his look and moveset. In combination with the transformations of an anime character like Sailor Moon or a Kamen Rider switching forms in spectacular fashion.
 
-**Examples:**
+A component-fin could symbolize:
 
-Think of it as Mega Man gaining new powers by swapping in boss abilities or Kirby copying abilities that change his look and moveset. In combination with the transformations of an anime character like Sailor Moon or a Kamen Rider switching forms in spectacular fashion.
-
-- UZDoom component-fin - Rip and tear, until it is done!
-
-- C64 component-fin - Take a bite of the Ur-Quan Hierarchy!
-
-- Mega Drive component-fin - Gotta swim fast!
-
-- PCSX2 component-fin - Start the Emotion Engine!
+- A console featuring a CD, tape, or cartridge-style player that holds a game or peripheral
+- An arcade board
+- A specific emulator, client, engine, or other piece of software
+- A retro computer
 
 ---
 
@@ -198,18 +193,33 @@ If your work is based on other artwork, the original source must meet one of the
 
 A good approach is to highlight a specific game or feature by integrating it directly into the main dorsal component-fin module. Since her modules influence both her abilities and appearance, the main fin can act as the visual and functional centerpiece.
 
-The component-fin could be:
-
-- A console featuring a CD, tape, or cartridge-style player that holds a game or peripheral
-- An arcade board
-- A specific emulator, client, engine, or other piece of software
-- A retro computer
-
 You can use accessories or clothing elements to symbolize a specific game inside the fin or central system itself, or broaden the outfit to also showcase texture packs, mods, or other features that are important to you.
 
 Another option is to use her smaller fins as mini-modules that represent individual games, texture packs, ROM hacks, or other features, complementing the main component-fin module, which symbolizes just the core system.
 
 Ultimately, the creative direction is up to you. Use her modular concept to express what you're passionate about in the retro gaming and retro gaming culture.
+
+**Examples for Inspiration:** 
+
+**DOOM (UZDoom) fin**
+"Rip and tear, until it is done!" 
+
+The UZDoom fin is bloodied and rugged metallic, with the UZDoom logo clearly visible.
+
+Her clothes shift into the greenish armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth, ready to tear through the demonic hordes.
+
+**Commodore 64 fin** 
+"Cadet Reiki joins the Laser Squad"
+
+The fin is a clearly visible fin-shaped breadbin beige Commodore 64. A cord goes from the fin to her hand, connecting it to a C64 joystick.
+
+Her clothes could be general 80s clothes with a C64 logo pendant, or you could play with the breadbin beige and try to create a full outfit out of that, with various Commodore 64 accessories all around her. 
+
+Or they could be a uniform from a specific game that is inserted into her fin or accessories from the C64's vast library:
+
+- The Laser Squad Armor
+- Great Giana Sisters: Red top, jeans skirt and a gemstone necklace (in the shape of the gems in the game).
+- Maniac Mansion: A comet pendant with a nerdy outfit from Bernard with glasses and pens sticking out or why not go mad scientist with Dr. Fred's greenish skin, surgical clothes and a maniacal laugh.
 
 ---
 

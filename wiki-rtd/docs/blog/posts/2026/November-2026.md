@@ -23,12 +23,6 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 ---
 
-## RetroDECK 0.11.0 - Save Migration
-
-<img src="icon-rd.svg" width="75" alt=""> 
-
----
-
 ## The Bryant Review - Teaser Article 
 
 <img src="bryant-logo.webp" width="75" alt=""> 

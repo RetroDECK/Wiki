@@ -82,7 +82,9 @@ This led to exploring retro-inspired mascot designs. Aiming for a character that
 
 The concept evolved into a "retro genie" mascot inspired by classic characters such as: the Game Genie, Shantae, Jeannie, Shamir Shamazel and Jinn Genie.
 
-Tyson and the RetroDECK team reunited in 2025 when their schedules finally aligned. This led to a revised concept proposed by Tyson, combining the cybernetic and animalistic elements of the cat concept with the retro-genie themes from earlier RetroDECK team ideas. The result of our collective effort was: **Reiki the Cyber Shark** a playful homage to the cheat devices of the 1990s and mid-2000s, the iconic *GameShark*.
+Tyson and the RetroDECK team reunited in 2025 when their schedules finally aligned. This led to a revised concept proposed by Tyson, combining the cybernetic and animalistic elements of the cat concept with the retro-genie themes from earlier RetroDECK team ideas. 
+
+The result of our collective effort was: **Reiki the Cyber Shark** a playful homage to the cheat devices of the 1990s and mid-2000s, the iconic *GameShark*.
 
 
 ---

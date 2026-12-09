@@ -22,6 +22,20 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 ---
 
+## RetroDECK Wiki Migrated to Zensical
+
+<img src="icon-rd.svg" width="75" alt=""> 
+
+The previous wiki based on MkDocs Material is being retired by its original development team in favour of its successor: Zensical.
+
+The RetroDECK Wiki has now been migrated to Zensical. 
+
+It loads slightly faster and requires fewer plugins than the old version.
+
+Some bugs and broken links / images may still remain, we will correct them when we find them.
+
+---
+
 ## RetroDECK 0.11.0 - Status
 
 <img src="icon-rd.svg" width="75" alt=""> 

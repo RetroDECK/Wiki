@@ -99,7 +99,7 @@ Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into
 
 <details> 
   <summary>What?! </summary>
-   HomoPHONIC! Not HomoPHOBIC! Ya big dum-dum! Go back to your room and think about what you have done and no dinner for you!
+   HomoPHONIC! Not HomoPHOBIC! Ya big dum-dum! Go back to your room and think about what you have done!
 </details>
 
 ---

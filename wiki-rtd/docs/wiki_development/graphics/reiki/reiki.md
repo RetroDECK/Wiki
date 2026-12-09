@@ -97,6 +97,11 @@ Reiki's name carries additional nuance due to homophonic relationships (words th
 
 Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into the play on words.
 
+<details> 
+  <summary>What?! </summary>
+   HomoPHONIC! Not homoPHOBIC! Ya big dum-dum! Go back to your room and think about what you have done and no dinner for you!
+</details>
+
 ---
 
 ## Chinese Homophonic: 灵姬 (líng)(jī)

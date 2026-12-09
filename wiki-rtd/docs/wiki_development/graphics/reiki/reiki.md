@@ -211,27 +211,31 @@ Ultimately, the creative direction is up to you. Use her modular concept to expr
 
 *"Rip and tear, until it is done!"*
 
-The UZDoom fin is bloodied and rugged metallic, cracks with hellish energy leaking out and with the UZDoom logo clearly visible.
+The UZDoom fin is bloodied and rugged, with a metallic appearance and cracks leaking red-hellish energy. The blue UZDoom logo is clearly visible at the front.
 
-Her clothes shift into the greenish armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth, ready to tear through the demonic hordes.
+Her clothing transforms into the greenish combat armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth and ready to tear through the demonic hordes.
 
-Or why not go full libre instead? 
+Or a full-on Libre look.
 
-Making the combat armor more akin to the Freedoom version, with big broad shoulders, a bluish-tinted visor and darker metallic greyish boots and gauntlets.
+Transforming the combat armor more akin to the Freedoom version, featuring:
+
+- Broad oversized shoulders.
+- A bluish-tinted visor.
+- Darker metallic-grey boots and gauntlets.
 
 **Commodore 64 fin** 
 
 *"Cadet Reiki joins the Laser Squad"*
 
-The fin is a clearly visible fin-shaped breadbin beige Commodore 64. A cord goes from the fin to her hand, connecting it to a C64 joystick.
+The fin is a clearly visible breadbin-beige Commodore 64. A cord runs from the fin to her hand, connecting it to a C64 joystick.
 
-Her clothes could be general 80s clothes with a C64 logo pendant, or you could play with the breadbin beige and try to create a full outfit out of that, with various Commodore 64 accessories all around her. 
+In this transformation her clothing could be inspired by general 80s fashion, complete with a C64 logo pendant. Or you could play around with the breadbin-beige color scheme and create an entire outfit around it by incorporating various Commodore 64 accessories and peripherals.
 
-Or they could be a uniform from a specific game that is inserted into her fin or accessories from the C64's vast library:
+Another option would be to dress her in the uniform or style of a specific game loaded into her fin from the C64's vast game library:
 
-- **Laser Squad:** The colorful soldier combat armor.
-- **Great Giana Sisters:** Red top, jeans skirt and a gemstone necklace (in the shape of the gems in the game).
-- **Maniac Mansion:** A meteor pendant with a nerdy outfit from Bernard with glasses and pens sticking out the shirt pocket or why not go mad scientist with Dr. Fred sickly bluish skin, doctors gown and a maniacal laugh.
+- **Great Giana Sisters:** A red top, denim skirt, fuzzy hair and a gemstone necklace featuring gems shaped like those found in the game.
+- **Laser Squad:** The very colorful soldier combat armor.
+- **Maniac Mansion:** A meteor pendant paired with Bernard's nerdy look, complete with glasses and pens sticking out of her shirt pocket. Or why not go full mad scientist with Dr. Fred's sickly bluish skin, a doctor's gown and a maniacal laugh.
 
 ---
 

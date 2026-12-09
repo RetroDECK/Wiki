@@ -23,21 +23,21 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 ## The 0.10.0b Release - Aftermath 
 
-<img src="../../../icon-rd.svg" width="75" alt=""> 
+<img src="icon-rd.svg" width="75" alt=""> 
 
-<img src="../../../mainmergedankest.png" width="500" alt=""> 
+<img src="mainmergedankest.png" width="500" alt=""> 
 
 After ten months of work and more than 2,300+ commits, our first pull request to main was...coooool!
 
 ---
 
-<img src="../../../icedank.png" width="800" alt=""> 
+<img src="icedank.png" width="800" alt=""> 
 
 The internal discussions were intense within the team and yes, our lead architect IceNine does deserve a raise.
 
 ---
 
-<img src="../../../statsdank.png" width="200" alt=""> 
+<img src="statsdank.png" width="200" alt=""> 
 
 We also did see a *bit* of a spike in downloads. 
 
@@ -63,7 +63,7 @@ Extra reading material for the community.
 
 ### SteamDeckHQ
 
-<img src="../../../sdhq-logo.svg" width="100" alt=""> 
+<img src="sdhq-logo.svg" width="100" alt=""> 
 
 [SteamDeckHQ: 0.10.0b - Release](https://steamdeckhq.com/news/retrodecks-0-10-0b-update-overhauling-the-backend/) 
 
@@ -74,7 +74,7 @@ Noah Kupetsky wrote a great article about the release.
 
 ### The Bryant Review
 
-<img src="../../../bryant-logo.webp" width="100" alt=""> 
+<img src="bryant-logo.webp" width="100" alt=""> 
 
 [The Bryant Review: 2025 Wrap-up](https://gardinerbryant.com/2025-wrap-up/) 
 

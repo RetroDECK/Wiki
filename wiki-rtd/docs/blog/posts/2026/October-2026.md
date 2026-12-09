@@ -22,7 +22,7 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 ## RetroDECK 0.11.0 - What Is in It So Far?
 
-<img src="../../../icon-rd.svg" width="75" alt=""> 
+<img src="icon-rd.svg" width="75" alt=""> 
 
 Quite a lot.
 
@@ -41,7 +41,7 @@ RetroDECK's core missions is to make retro gaming easy and accessible:
 
 ## SDHQ - Teaser Article 
 
-<img src="../../../sdhq-logo.svg" width="75" alt=""> 
+<img src="sdhq-logo.svg" width="75" alt=""> 
 
 [SDHQ - EXCLUSIVE: RetroDECK Teases Massive 0.11.0 Update With 23 New Components](https://steamdeckhq.com/news/exclusive-retrodeck-teases-massive-0-11-0-update-with-23-new-components/)
 
@@ -88,7 +88,7 @@ We had a nice interview with Noah Kupetsky of SDHQ spilling the beans of many of
 
 ## Why the oddball systems? Retro Gaming Computers, Mudlet and Gargoyle - A shared history 
 
-<img src="../../../icon-component.svg" width="75" alt=""> 
+<img src="icon-component.svg" width="75" alt=""> 
 
 Mudlet, Gargoyle and retro-computing emulators such as KEGS and Oricutron all offer ways to explore the history of interactive storytelling and early gaming.
 
@@ -152,7 +152,7 @@ Or maybe you will find inspiration deep within the very caves of **Zork** or **C
 
 ## Why the oddball systems? Modding,  Fan Interpretations and Preservation
 
-<img src="../../../icon-alchemist.svg" width="75" alt=""> 
+<img src="icon-alchemist.svg" width="75" alt=""> 
 
 The goal is simply to make the extensive range of community-created content more accessible for people to experience.
 
@@ -229,7 +229,7 @@ Just grab a mouse and keyboard but as the Millennials might say: *"Stop being su
 
 ## Pre-Warning: Save / State Migration Planned for 0.11.0
 
-<img src="../../../rd-countertop-icon.svg" width="75" alt=""> 
+<img src="rd-countertop-icon.svg" width="75" alt=""> 
 
 RetroArch sure is expanding rapidly... introducing new cores that we previously thought were impossible to support:
 

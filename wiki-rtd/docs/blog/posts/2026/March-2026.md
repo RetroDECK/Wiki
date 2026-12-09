@@ -28,7 +28,7 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 ## Community Showcase: Decky Plugin - RetroDECKY
 
-<img src="../../../icon-RetroDECKY.svg" width="75" alt="RetroDECKY Icon"> 
+<img src="icon-RetroDECKY.svg" width="75" alt="RetroDECKY Icon"> 
 
 **Link:** [GitHub: RetroDECKY](https://github.com/Teppichseite/RetroDecky)
 
@@ -37,13 +37,13 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 ### Screenshots
 
 <p>
-  <img src="../../../screenshot1.png" alt="RetroDECKY in-game menu" width="200">
-  <img src="../../../screenshot2.png" alt="RetroDECKY Adventure Art" width="200">
-  <img src="../../../screenshot3.png" alt="RetroDECKY Hotkey overview" width="200">
+  <img src="screenshot1.png" alt="RetroDECKY in-game menu" width="200">
+  <img src="screenshot2.png" alt="RetroDECKY Adventure Art" width="200">
+  <img src="screenshot3.png" alt="RetroDECKY Hotkey overview" width="200">
 </p>
 
 <p>
-  <img src="../../../screenshot4.png" alt="RetroDECKY Hotkey Explination" width="600">
+  <img src="screenshot4.png" alt="RetroDECKY Hotkey Explination" width="600">
 </p>
 
 ---
@@ -122,7 +122,7 @@ With the updated publication pipeline, that number will increase to **four**:
 
 ### RetroDECK Epicure
 
-<img src="../../../rd-epicure-icon.svg" width="75" alt="RetroDECK Countertop Icon"> <img src="../../../rd-epicure-configurator.svg" width="75" alt="RetroDECK Countertop Configurator Icon"> 
+<img src="rd-epicure-icon.svg" width="75" alt="RetroDECK Countertop Icon"> <img src="rd-epicure-configurator.svg" width="75" alt="RetroDECK Countertop Configurator Icon"> 
 
 *Epicure: A user who cultivates refined taste and appreciation, eager to savor even the smallest preview of the latest culinary experiences, an apéritif of what is yet to come.*
 
@@ -149,7 +149,7 @@ We decided on a green and yellow logo that symbolize ingredients that are not ye
 
 ### RetroDECK Countertop
 
-<img src="../../../rd-countertop-icon.svg" width="75" alt="RetroDECK Countertop Icon"> <img src="../../../rd-countertop-configurator.svg" width="75" alt="RetroDECK Countertop Configurator Icon"> 
+<img src="rd-countertop-icon.svg" width="75" alt="RetroDECK Countertop Icon"> <img src="rd-countertop-configurator.svg" width="75" alt="RetroDECK Countertop Configurator Icon"> 
 
 *Countertop: a self-directed chef. One who brings their own ingredients, crafts their own masterpiece and refines their recipe with the ambition of one day contributing to the final buffet.*
 

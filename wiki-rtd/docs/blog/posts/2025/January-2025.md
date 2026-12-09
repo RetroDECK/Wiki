@@ -16,7 +16,7 @@ A new year and a new blog post!
 
 <!-- more -->
 
-<img src="../../../rd-lunar-snake-cn-logo.svg" width="600" alt=""> 
+<img src="rd-lunar-snake-cn-logo.svg" width="600" alt=""> 
 
 🐍 We wish everyone a happy Chinese New Year / Lunar New Year to those who celebrate it! 🎇
 

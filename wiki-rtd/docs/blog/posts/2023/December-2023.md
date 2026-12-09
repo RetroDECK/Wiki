@@ -14,7 +14,7 @@ Rip and tear!
 <br>
 <!-- more -->
 
-<img src="../../../doom-esde.png" width="550" alt="">
+<img src="doom-esde.png" width="550" alt="">
 
 *Theme is Alekfull NX (Revisited) by antfortytwo and fagnerpc. Also testing and feedback by Lazorne (RetroDECK).*
 

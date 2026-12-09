@@ -1,6 +1,6 @@
 ﻿# RetroLACE: Local Add-on Component Environment
 
-<img src="../../../wiki_icons/retrodeck/icon-retrolace.svg" width="75" alt="RetroLACE Logo">
+<img src="../../wiki_icons/retrodeck/icon-retrolace.svg" width="75" alt="RetroLACE Logo">
 
 *"A tiny lacewing, fragile and translucent, looks up at the sky as the universe gazes back. Its wings mirroring the interconnected webs of the cosmos, dreaming to become a star."*
 
@@ -24,7 +24,7 @@ RetroLACE is **Disabled** by default and you must explicitly **Enable** it.
 
 ### Where to put the Components?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 RetroLACE components should be extracted into the `retrodeck/storage/retrodeck/retrolace/` directory and correctly written components in this directory are automatically loaded during the next RetroDECK boot.
 

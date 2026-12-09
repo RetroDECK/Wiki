@@ -64,7 +64,7 @@ First, create the `.desktop` file as mentioned above with the game name and put 
 
 **Example:** Ultima I
 
-<img src="../lutris.png" width="800" alt="">
+<img src="lutris.png" width="800" alt="">
 
 **Internal ID:** 2
 
@@ -141,7 +141,7 @@ Categories=Game
 
 ## The Last Step: Launch the Games via RetroDECK & Scrape
 
-<img src="../windows-es-de.png" width="100" alt="">
+<img src="windows-es-de.png" width="100" alt="">
 
 After the `.desktop` files have been created and everything is working as expected, RetroDECK will recognize the `.desktop` file the next time you start it. 
 

@@ -1,6 +1,6 @@
 ﻿# Creating Component: Component Files Guide
 
-<img src="../../../../wiki_icons/retrodeck/icon-assembler.svg" width="75" alt="">
+<img src="../../../wiki_icons/retrodeck/icon-assembler.svg" width="75" alt="">
 
 ## Prerequisites: A tested component
 

@@ -1,6 +1,6 @@
 ﻿# Easter Egg Boot Splash Function
 
-<img src="../../../../wiki_images/logos/rd-logo-box.png" width="300" alt="Rd Esde logo">
+<img src="../../../wiki_images/logos/rd-logo-box.png" width="300" alt="Rd Esde logo">
 
 ## Main splash location
 
@@ -191,7 +191,7 @@ This avoids priority ambiguity and ensures deterministic rendering behavior. Sin
 
 ## The RetroDECK Logo
 
-<img src="../../../../wiki_images/logos/rd-logo-box.png" width="500" alt="Rd Logo Box logo">
+<img src="../../../wiki_images/logos/rd-logo-box.png" width="500" alt="Rd Logo Box logo">
 
 **Artists that contributed:**
 
@@ -238,7 +238,7 @@ We acknowledge and extend our appreciation to the respective creators and contri
 ### Desert Kite Festival
 
 <details><summary> Spoiler </summary>
-<img src="../rd-desert-kite-festival-splash.svg" width="500" alt="">
+<img src="rd-desert-kite-festival-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -250,7 +250,7 @@ Artists - RetroDECK Team: Lazorne
 
 <details><summary> Spoiler </summary>
 
-<img src="../rd-lunar-dragon-splash.svg" width="500" alt="">
+<img src="rd-lunar-dragon-splash.svg" width="500" alt="">
 
 Artists: Weestuarty
 
@@ -262,7 +262,7 @@ Artists: Weestuarty
 
 <details><summary> Spoiler </summary>
 
-<img src="../rd-lunar-goat-splash.svg" width="500" alt="">
+<img src="rd-lunar-goat-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -274,7 +274,7 @@ Artists - RetroDECK Team: Lazorne
 
 <details><summary> Spoiler </summary>
 
-<img src="../rd-lunar-horse-splash.svg" width="500" alt="">
+<img src="rd-lunar-horse-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: XargonWan
 
@@ -286,7 +286,7 @@ Artists - RetroDECK Team: XargonWan
 
 <details><summary> Spoiler </summary>
 
-<img src="../rd-lunar-snake-splash.svg" width="500" alt="">
+<img src="rd-lunar-snake-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: XargonWan
 
@@ -297,7 +297,7 @@ Artists - RetroDECK Team: XargonWan
 ### Desert Kite Festival
 
 <details><summary> Spoiler </summary>
-<img src="../rd-desert-kite-festival-splash.svg" width="500" alt="">
+<img src="rd-desert-kite-festival-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -308,7 +308,7 @@ Artists - RetroDECK Team: Lazorne
 ### Eid al-Fitr
 
 <details><summary> Spoiler </summary>
-<img src="../rd-eid-al-fitr-splash.svg" width="500" alt="">
+<img src="rd-eid-al-fitr-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -319,7 +319,7 @@ Artists - RetroDECK Team: Lazorne
 ### Groundhog Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-groundhog-day-splash.svg" width="500" alt="">
+<img src="rd-groundhog-day-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -330,7 +330,7 @@ Artists - RetroDECK Team: Lazorne
 ### Holi
 
 <details><summary> Spoiler </summary>
-<img src="../rd-holi-splash.svg" width="500" alt="">
+<img src="rd-holi-splash.svg" width="500" alt="">
 
 Artists: Lazorne
 
@@ -341,7 +341,7 @@ Artists: Lazorne
 ### International Women's Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-womans-day-splash.svg" width="500" alt="">
+<img src="rd-womans-day-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -352,7 +352,7 @@ Artists - RetroDECK Team: Lazorne
 ### RetroDECK's Birthday & International Game Masters's Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-gm-bday-splash.svg" width="500" alt="">
+<img src="rd-gm-bday-splash.svg" width="500" alt="">
 
 Artists: Weestuarty
 
@@ -363,7 +363,7 @@ Artists: Weestuarty
 ### Setsubun - 節分
 
 <details><summary> Spoiler </summary>
-<img src="../rd-setsubun-splash.svg" width="500" alt="">
+<img src="rd-setsubun-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: XargonWan
 
@@ -374,7 +374,7 @@ Artists - RetroDECK Team: XargonWan
 ### St Patrick's Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-stpatricks-splash.svg" width="500" alt="">
+<img src="rd-stpatricks-splash.svg" width="500" alt="">
 
 Artists: Weestuarty
 
@@ -385,7 +385,7 @@ Artists: Weestuarty
 ### Up Helly Ah
 
 <details><summary> Spoiler </summary>
-<img src="../rd-up-helly-aa-splash.svg" width="500" alt="">
+<img src="rd-up-helly-aa-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -396,7 +396,7 @@ Artists - RetroDECK Team: Lazorne
 ### Valentines Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-valentines-splash.svg" width="500" alt="">
+<img src="rd-valentines-splash.svg" width="500" alt="">
 
 Artists- RetroDECK Team: Weestuarty
 
@@ -410,7 +410,7 @@ Artists- RetroDECK Team: Weestuarty
 ### Cooper's Hill Cheese-Rolling and Wake
 
 <details><summary> Spoiler </summary>
-<img src="../rd-cheese-wake-splash.svg" width="500" alt="">
+<img src="rd-cheese-wake-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -421,7 +421,7 @@ Artists - RetroDECK Team: Lazorne
 ### Dragon Boat Festival - 端午节
 
 <details><summary> Spoiler </summary>
-<img src="../rd-dragon-boat-festival-splash.svg" width="500" alt="">
+<img src="rd-dragon-boat-festival-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -432,7 +432,7 @@ Artists - RetroDECK Team: Lazorne
 ### Kodomo no Hi - こどもの日
 
 <details><summary> Spoiler </summary>
-<img src="../rd-kodomo-golden-splash.svg" width="500" alt="">
+<img src="rd-kodomo-golden-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: XargonWan
 
@@ -443,7 +443,7 @@ Artists - RetroDECK Team: XargonWan
 ### May day / International Workers Day / Labour Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-mayday-splash.svg" width="500" alt="">
+<img src="rd-mayday-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -454,7 +454,7 @@ Artists - RetroDECK Team: Lazorne
 ### Midsommarafton
 
 <details><summary> Spoiler </summary>
-<img src="../rd-midsummer-splash.svg" width="500" alt="">
+<img src="rd-midsummer-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -465,7 +465,7 @@ Artists - RetroDECK Team: Lazorne
 ### Walpurgis Night
 
 <details><summary> Spoiler </summary>
-<img src="../rd-walpurgis-splash.svg" width="500" alt="">
+<img src="rd-walpurgis-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -478,7 +478,7 @@ Artists - RetroDECK Team: Lazorne
 ### International Talk Like a Pirate Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-pirate-splash.svg" width="500" alt="">
+<img src="rd-pirate-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -489,7 +489,7 @@ Artists - RetroDECK Team: Lazorne
 ### La Tomatina
 
 <details><summary> Spoiler </summary>
-<img src="../rd-la-tomatina-splash.svg" width="500" alt="">
+<img src="rd-la-tomatina-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -500,7 +500,7 @@ Artists - RetroDECK Team: Lazorne
 ### Matariki
 
 <details><summary> Spoiler </summary>
-<img src="../rd-matariki-splash.svg" width="500" alt="">
+<img src="rd-matariki-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -511,7 +511,7 @@ Artists - RetroDECK Team: Lazorne
 ### Oktoberfest
 
 <details><summary> Spoiler </summary>
-<img src="../rd-oktoberfest-splash.svg" width="500" alt="">
+<img src="rd-oktoberfest-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -522,7 +522,7 @@ Artists - RetroDECK Team: Lazorne
 ### Running of the Bulls - El Encierro
 
 <details><summary> Spoiler </summary>
-<img src="../rd-running-bulls-splash.svg" width="500" alt="">
+<img src="rd-running-bulls-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -533,7 +533,7 @@ Artists - RetroDECK Team: Lazorne
 ### Tanabata - たなばた
 
 <details><summary> Spoiler </summary>
-<img src="../rd-tanabata-splash.svg" width="500" alt="">
+<img src="rd-tanabata-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: XargonWan
 
@@ -547,7 +547,7 @@ Artists - RetroDECK Team: XargonWan
 ### Chanukah / Hanukkah
 
 <details><summary> Spoiler </summary>
-<img src="../rd-chanukah-splash.svg" width="500" alt="">
+<img src="rd-chanukah-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -558,7 +558,7 @@ Artists - RetroDECK Team: Lazorne
 ### Dia de los Muertos
 
 <details><summary> Spoiler </summary>
-<img src="../rd-dia-de-los-muertos-splash.svg" width="500" alt="">
+<img src="rd-dia-de-los-muertos-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -569,7 +569,7 @@ Artists - RetroDECK Team: Lazorne
 ### Diwali - Festival of Lights
 
 <details><summary> Spoiler </summary>
-<img src="../rd-diwali-splash.svg" width="500" alt="">
+<img src="rd-diwali-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -580,7 +580,7 @@ Artists - RetroDECK Team: Lazorne
 ### Halloween
 
 <details><summary> Spoiler </summary>
-<img src="../rd-halloween-splash.svg" width="500" alt="">
+<img src="rd-halloween-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -591,7 +591,7 @@ Artists - RetroDECK Team: Lazorne
 ### International Men's Day
 
 <details><summary> Spoiler </summary>
-<img src="../rd-mens-day-splash.svg" width="500" alt="">
+<img src="rd-mens-day-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -602,7 +602,7 @@ Artists - RetroDECK Team: Lazorne
 ### Lucia
 
 <details><summary> Spoiler </summary>
-<img src="../rd-lucia-splash.svg" width="500" alt="">
+<img src="rd-lucia-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -613,7 +613,7 @@ Artists - RetroDECK Team: Lazorne
 ### Monkey Buffet Festival
 
 <details><summary> Spoiler </summary>
-<img src="../rd-monkey-festival-splash.svg" width="500" alt="">
+<img src="rd-monkey-festival-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -624,7 +624,7 @@ Artists - RetroDECK Team: Lazorne
 ### New Year
 
 <details><summary> Spoiler </summary>
-<img src="../rd-new-year-splash.svg" width="500" alt="">
+<img src="rd-new-year-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -635,7 +635,7 @@ Artists - RetroDECK Team: Lazorne
 ### Thanksgiving (US)
 
 <details><summary> Spoiler </summary>
-<img src="../rd-thanksgiving-us-splash.svg" width="500" alt="">
+<img src="rd-thanksgiving-us-splash.svg" width="500" alt="">
 
 Artists - RetroDECK Team: Lazorne
 
@@ -646,7 +646,7 @@ Artists - RetroDECK Team: Lazorne
 ### Xmas - Holiday Period
 
 <details><summary> Spoiler </summary>
-<img src="../rd-xmas-splash.svg" width="500" alt="">
+<img src="rd-xmas-splash.svg" width="500" alt="">
 
 Artists: Weestuarty
 
@@ -659,7 +659,7 @@ Artists: Weestuarty
 ### Pride
 
 <details><summary> Spoiler </summary>
-<img src="../rd-pride-splash.svg" width="500" alt="">
+<img src="rd-pride-splash.svg" width="500" alt="">
 
 Artists: Weestuarty
 

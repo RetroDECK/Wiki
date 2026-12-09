@@ -236,7 +236,7 @@ Gargoyle supports only a single save location, so its saves are stored under `re
 
 ### Saving a Game
 
-<img src="../gargoyle-save-window.png" width="800" alt="Gargoyle Save Prompt">
+<img src="gargoyle-save-window.png" width="800" alt="Gargoyle Save Prompt">
 
 Type `save` in Gargoyle to open the save prompt. 
 

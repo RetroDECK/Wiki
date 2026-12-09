@@ -189,7 +189,7 @@ RetroDECK already includes **Quake3e**, which provides the required Quake 3 engi
 
 ### Loading mods from the Mods Menu
 
-<img src="../quake3e-mods-menu.png" width="600" alt="">
+<img src="quake3e-mods-menu.png" width="600" alt="">
 
 Some mods must be loaded manually from the Quake 3Mods menu:
 

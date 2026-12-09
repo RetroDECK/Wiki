@@ -6,7 +6,7 @@
 
 ## **Before you begin start here**
 
-- [RetroDECK: Start Using](../../wiki_general/retrodeck-start.md).
+- [RetroDECK: Start Using](../wiki_general/retrodeck-start.md).
 
 ---
 
@@ -209,7 +209,7 @@ You will find PortMaster inside the ES-DE interface or in the Configurator.
 
 **Read more:**
 
-- [RetroDECK Folders](../../wiki_management/retrodeck-folders.md)
+- [RetroDECK Folders](../wiki_management/retrodeck-folders.md)
 - All Component specific guides on the wiki.
 
 ---
@@ -224,7 +224,7 @@ Place required BIOS/Firmware files in (if the component require it):
 
 **Read more:**
 
-- [BIOS & Firmware](../../wiki_management/bios-firmware.md)
+- [BIOS & Firmware](../wiki_management/bios-firmware.md)
 - All Component specific guides on the wiki.
 
 ---
@@ -238,7 +238,7 @@ Understanding its basics will help you customize themes, scrape metadata, manage
 
 **Read more:**
 
-- [ES-DE Frontend Guide](../../wiki_frontend_guides/es-de/esde-guide.md)
+- [ES-DE Frontend Guide](../wiki_frontend_guides/es-de/esde-guide.md)
 
    
 ---
@@ -251,7 +251,7 @@ RetroDECK uses Steam Input and each emulator has consistent hotkeys for save sta
 
 **Read more:**
 
-- [RetroDECK Hotkeys](../../wiki_rd_controls/hotkeys-retrodeck.md)
+- [RetroDECK Hotkeys](../wiki_rd_controls/hotkeys-retrodeck.md)
 
 ---
 
@@ -287,16 +287,16 @@ Any system with valid ROMs / Games should now appear in ES-DE and be ready to pl
 <img src="../wiki_icons/pixelitos/distributor-logo-knoppix.png" width="50" alt="">
 
 - **Explore the Wiki:** Read up and check more documentation for the software you want to play.
-- **Check recommended other software:** [Software Recommendations](../../wiki_management/software-recommendations.md)
-- **Update RetroDECK:** [How-to: Update RetroDECK](../../wiki_management/retrodeck-update.md)
-- **Uninstall RetroDECK:** [How-to: Remove RetroDECK](../../wiki_management/retrodeck-remove.md)
+- **Check recommended other software:** [Software Recommendations](../wiki_management/software-recommendations.md)
+- **Update RetroDECK:** [How-to: Update RetroDECK](../wiki_management/retrodeck-update.md)
+- **Uninstall RetroDECK:** [How-to: Remove RetroDECK](../wiki_management/retrodeck-remove.md)
 
 
 ### Explore the Community
 
 RetroDECK is community-driven-explore, learn, or join in!
 
-- **Development updates:** [RetroDECK Blog](../../blog/index.md)  
-- **Social links:** [Wiki Start Page](../../index.md)  
-- **Contribute:** [How to Contribute](../../wiki_credits_social/contibute-retrodeck.md)
-- **Donate to FOSS Space:** [How to Contribute](../../wiki_credits_social/donations-licenses.md)
+- **Development updates:** [RetroDECK Blog](../blog/index.md)  
+- **Social links:** [Wiki Start Page](../index.md)  
+- **Contribute:** [How to Contribute](../wiki_credits_social/contibute-retrodeck.md)
+- **Donate to FOSS Space:** [How to Contribute](../wiki_credits_social/donations-licenses.md)

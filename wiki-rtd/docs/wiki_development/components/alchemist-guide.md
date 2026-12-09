@@ -1,6 +1,6 @@
 # The RetroDECK Alchemist - A component_recipe.sh and artifact making  guide
 
-<img src="../../../wiki_icons/retrodeck/icon-alchemist.svg" width="75" alt="">
+<img src="../../wiki_icons/retrodeck/icon-alchemist.svg" width="75" alt="">
 
 `alchemist.sh` reads the `component_recipe` definitions and uses them to build **component artifacts**.
 
@@ -635,7 +635,7 @@ The locally generated archive can then be referenced by a recipe using the appro
 
 ## Guide: Adding Libraries - RetroDECK Library Hunter
 
-<img src="../../../wiki_icons/retrodeck/icon-hunter.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-hunter.svg" width="50" alt="">
 
 Use the [`hunt_libraries.sh`](https://github.com/RetroDECK/RetroDECK/blob/cooker/developer_toolbox/hunt_libraries.sh) developer tool to identify libraries required by a component and generate a starting `libs[]` configuration.
 

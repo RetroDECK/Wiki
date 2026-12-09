@@ -1,6 +1,6 @@
 ﻿# RetroDECKY - General Guide
 
-<img src="../../wiki_icons/retrodeck/icon-RetroDECKY.svg" width="75" alt="RetroDECKY logo">
+<img src="../wiki_icons/retrodeck/icon-RetroDECKY.svg" width="75" alt="RetroDECKY logo">
 
 **RetroDECKY** is an **unofficial, third-party** Decky plugin developed by **Teppichseite** for use with RetroDECK.
 
@@ -13,7 +13,7 @@ The RetroDECK team provides advisory support and development guidance to assist 
 
 ### RetroDECKY Links
 
-<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="Browser logo">
+<img src="../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="Browser logo">
 
 | Resource | Link |
 |----------|------|

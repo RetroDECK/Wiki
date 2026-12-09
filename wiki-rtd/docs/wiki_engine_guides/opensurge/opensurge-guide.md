@@ -63,7 +63,7 @@ No
 
 ## How-to: Play Open Surge Games in RetroDECK?
 
-<img src="../opensurge-speedy.png" width="250" alt="Speedy Folder">
+<img src="opensurge-speedy.png" width="250" alt="Speedy Folder">
 
 This guide uses **Speedy The Rollerskater** as an example, but the steps apply to any Open Surge game.
 
@@ -79,7 +79,7 @@ This guide uses **Speedy The Rollerskater** as an example, but the steps apply t
 
 ## How-to: Enable the Surge the Rabbit Game in RetroDECK
 
-<img src="../Surge the Rabbit.png" width="800" alt="Opensurge Surge Miximage">
+<img src="Surge the Rabbit.png" width="800" alt="Opensurge Surge Miximage">
 
 You can enable the built-in **Surge the Rabbit** game using the RetroDECK Configurator.
 

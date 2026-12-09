@@ -115,7 +115,7 @@ There are two methods of adding the games. For more details read here: [ES-DE RP
 
 ### Method 1: Game Shortcuts (`.desktop` files) - **Recommended**
 
-<img src="../rpcs3-create-shortcut.png" width="800" alt="">
+<img src="rpcs3-create-shortcut.png" width="800" alt="">
 
 This method can be used for all types of rips/dumps, directories, isos and installed digital titles. It's the default method for RetroDECK.
 

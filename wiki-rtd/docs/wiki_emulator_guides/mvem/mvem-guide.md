@@ -90,7 +90,7 @@ Each game utilizes a distinct input configuration, with button functions defined
 
 ## Overlays                               
 
-<img src="../Bomber.jpg" width="200" alt=""> <img src="../Bomber_snap.png" width="200" alt="">
+<img src="Bomber.jpg" width="200" alt=""> <img src="Bomber_snap.png" width="200" alt="">
 
 Two overlay types are supported and must be placed alongside the ROM files in the `retrodeck/roms/microvision/` directory:
 
@@ -99,7 +99,7 @@ Two overlay types are supported and must be placed alongside the ROM files in th
 
 ### Example: Bomber.bin
 
-<img src="../MVEM_Bomber.png" width="800" alt="">
+<img src="MVEM_Bomber.png" width="800" alt="">
 
 | File Name              | Description              |
 |------------------------|--------------------------|

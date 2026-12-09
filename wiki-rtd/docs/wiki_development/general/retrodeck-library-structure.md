@@ -1,6 +1,6 @@
 ﻿# RetroDECK Library Structure
 
-<img src="../../../wiki_icons/pixelitos/folder-red-activities.png" width="75" alt="">
+<img src="../../wiki_icons/pixelitos/folder-red-activities.png" width="75" alt="">
 
 Libraries in RetroDECK can live in three main places. This structure helps keep things clean, efficient and modular.
 

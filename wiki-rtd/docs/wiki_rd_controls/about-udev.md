@@ -1,6 +1,6 @@
 ﻿# udev
 
-<img src="../../wiki_icons/pixelitos/utilities-tweak-tool.png" width="75" alt="">
+<img src="../wiki_icons/pixelitos/utilities-tweak-tool.png" width="75" alt="">
 
 ---
 

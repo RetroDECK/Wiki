@@ -106,7 +106,7 @@ To play many commercial PSVita games, Vita3K requires license files or keys:
 
 ### How-to: Get the Title ID
 
-<img src="../vita3k-titleid.png" width="800" alt="">
+<img src="vita3k-titleid.png" width="800" alt="">
 
 1. Open the Vita3K emulator via Configurator
 2. The third column contains the `Title ID` of the game you just installed (this is unique to every game).
@@ -170,7 +170,7 @@ Install DLC and game patches the same way as the base game by repeating **Step 1
 
 ### Step 3: Add the Game’s Title ID
 
-<img src="../psvita-kate.png" width="800" alt="">
+<img src="psvita-kate.png" width="800" alt="">
 
 1. Open the newly created `.psvita` file in a text editor.
 2. In the first line, type the **Title ID only** no spaces, no extra lines.

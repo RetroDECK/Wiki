@@ -89,7 +89,7 @@ Directly into the folder
 
 ## Enable Multiplayer 
 
-<img src="../xemu-input-menu.png" width="600" alt="">
+<img src="xemu-input-menu.png" width="600" alt="">
 
 1. Open `RetroDECK Configurator` → `xemu`
 2. Navigate to `Machine` → `Settings` → `Input`

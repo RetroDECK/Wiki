@@ -1,6 +1,6 @@
 # What is RetroDECK?
 
-<img src="../../wiki_images/logos/rd-logo-box.png" width="400" alt="RetroDECK and ES-DE logo">
+<img src="../wiki_images/logos/rd-logo-box.png" width="400" alt="RetroDECK and ES-DE logo">
 
 For a quick overview check the website.
 
@@ -8,7 +8,7 @@ For a quick overview check the website.
 
 ## What is RetroDECK?
 
-<img src="../../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="RetroDECK logo">
+<img src="../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="RetroDECK logo">
 
 **RetroDECK** is an **all-in-one retro gaming platform** designed for handheld gaming PCs such as the Steam Deck, Linux desktop computers, Linux-based HTPCs and PC consoles such as the Steam Machine.
 
@@ -24,7 +24,7 @@ Distributed as a self-contained **Flatpak** application, RetroDECK provides a re
 
 ## Definition of Components
 
-<img src="../../wiki_icons/retrodeck/icon-component.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-component.svg" width="75" alt="">
 
 RetroDECK categorizes software within the platform as distinct **components**, organized into the following groups:
 
@@ -112,7 +112,7 @@ To see the full list on what is included so far, read:
 
 ## RetroDECK: Overarching Key Features
 
-<img src="../../wiki_icons/retrodeck/icon-assembler.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-assembler.svg" width="75" alt="">
 
 RetroDECK is designed to keep its functionality self-contained within the application, minimizing the need for additional software or external dependencies.
 
@@ -130,7 +130,7 @@ The following table provides a concise overview of RetroDECK's major features an
 
 ## RetroDECK Framework: Features
 
-<img src="../../wiki_icons/retrodeck/icon-framework.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-framework.svg" width="75" alt="">
 
 The **RetroDECK Framework** is the core backend of RetroDECK, providing the APIs and integration services used by the **RetroDECK Configurator** and other components.
 
@@ -146,7 +146,7 @@ The **RetroDECK Framework** is the core backend of RetroDECK, providing the APIs
 
 ## RetroDECK Configurator
 
-<img src="../../wiki_icons/retrodeck/icon-configurator.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-configurator.svg" width="75" alt="">
 
 The **RetroDECK Configurator** is a powerful **multi-tool** accessible directly from the **ES-DE main menu**. It provides a the user with a unified interface for configuring and managing RetroDECK.
 
@@ -164,7 +164,7 @@ The **RetroDECK Configurator** is a powerful **multi-tool** accessible directly 
 
 ## RetroDECK Is Currently in "Beta"
 
-<img src="../../wiki_icons/retrodeck/icon-hunter.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-hunter.svg" width="75" alt="">
 
 RetroDECK is actively evolving and is stable enough for daily use. It can be considered a **stable platform**, but major updates may still introduce significant changes, new features, and improvements as development continues toward the **Retro Gaming Platform** we envision.
 

@@ -1,6 +1,6 @@
 ﻿# RetroDECK FAQ
 
-<img src="../../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="">
 
 Welcome to the RetroDECK FAQ your all-in-one place for quick answers about installation, usage, features and more.
 
@@ -8,7 +8,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Cooker
 
-<img src="../../wiki_icons/retrodeck/icon-rd.svg" width="30" alt="">
+<img src="../wiki_icons/retrodeck/icon-rd.svg" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -24,7 +24,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Documentation & Wiki
 
-<img src="../../wiki_icons/pixelitos/accessories-notes.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/accessories-notes.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -40,7 +40,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Emulation - General
 
-<img src="../../wiki_icons/pixelitos/retroarch.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/retroarch.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -59,7 +59,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Feature Requests - General
 
-<img src="../../wiki_icons/pixelitos/retrodeck.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/retrodeck.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -74,15 +74,15 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Feature Requests - OS
 
-<img src="../../wiki_icons/pixelitos/linux.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/linux.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
-| **Will you support AArch64 Linux devices like the Steam Frame or Nvidia N1X?** <br><img src="../../wiki_images/logos/aarch64-logo.svg" width="15" alt="Aarch64 logo"> | The RetroDECK Team is actively investigating the feasibility of supporting these devices. |
-| **Will you support RISC-V?** <br><img src="../../wiki_images/logos/risc-v-logo.png" width="15" alt="Risc V logo"> | RISC-V support is an exciting idea, but it would require major development work and additional contributors experienced with the platform. Support may become possible as RISC-V matures and gains broader compatibility. |
-| **Will you support Windows?** <br><img src="../../wiki_icons/pixelitos/distributor-logo-windows.png" width="15" alt=""> | No, RetroDECK does not currently support Windows. Alternatives include [RetroBat](https://www.retrobat.org/). You may also install a Linux distribution on your device to use RetroDECK. Supporting Windows would require significant development resources. |
-| **Will you support macOS?** <br><img src="../../wiki_icons/pixelitos/distributor-logo-macos.png" width="15" alt=""> | No, RetroDECK does not currently support macOS. Alternatives include [OpenEmu](https://openemu.org/). Using RetroDECK on macOS would require a large engineering effort and additional macOS-experienced developers. |
-| **Will you support ARM mobile devices (iOS android)?** <br><img src="../../wiki_icons/pixelitos/android.png" width="15" alt=""> | No, RetroDECK does not currently support ARM mobile devices. Supporting mobile ARM platforms would require rewriting major parts of the system due to different emulators, licensing models and closed-source components. |
+| **Will you support AArch64 Linux devices like the Steam Frame or Nvidia N1X?** <br><img src="../wiki_images/logos/aarch64-logo.svg" width="15" alt="Aarch64 logo"> | The RetroDECK Team is actively investigating the feasibility of supporting these devices. |
+| **Will you support RISC-V?** <br><img src="../wiki_images/logos/risc-v-logo.png" width="15" alt="Risc V logo"> | RISC-V support is an exciting idea, but it would require major development work and additional contributors experienced with the platform. Support may become possible as RISC-V matures and gains broader compatibility. |
+| **Will you support Windows?** <br><img src="../wiki_icons/pixelitos/distributor-logo-windows.png" width="15" alt=""> | No, RetroDECK does not currently support Windows. Alternatives include [RetroBat](https://www.retrobat.org/). You may also install a Linux distribution on your device to use RetroDECK. Supporting Windows would require significant development resources. |
+| **Will you support macOS?** <br><img src="../wiki_icons/pixelitos/distributor-logo-macos.png" width="15" alt=""> | No, RetroDECK does not currently support macOS. Alternatives include [OpenEmu](https://openemu.org/). Using RetroDECK on macOS would require a large engineering effort and additional macOS-experienced developers. |
+| **Will you support ARM mobile devices (iOS android)?** <br><img src="../wiki_icons/pixelitos/android.png" width="15" alt=""> | No, RetroDECK does not currently support ARM mobile devices. Supporting mobile ARM platforms would require rewriting major parts of the system due to different emulators, licensing models and closed-source components. |
 | **Will you support other Linux distribution methods such as Snap, AppImage, AUR, etc.?** | This is not part of the current roadmap. RetroDECK’s build system is based entirely on Flatpak and relies on Flathub for distribution. The team is not large enough to maintain alternative package formats nor do we see any need to in this moment. |
 
 
@@ -90,7 +90,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Flatpak Questions
 
-<img src="../../wiki_icons/pixelitos/balena-etcher-electron.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/balena-etcher-electron.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -103,7 +103,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Retro Gaming Platform Questions
 
-<img src="../../wiki_icons/pixelitos/folder-green-games.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/folder-green-games.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -135,7 +135,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: RetroDECK - General Questions
 
-<img src="../../wiki_icons/pixelitos/accessories-clock.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/accessories-clock.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -157,7 +157,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: RetroDECK - Usage Questions
 
-<img src="../../wiki_icons/pixelitos/drive-optical.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/drive-optical.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -182,7 +182,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: SD Cards
 
-<img src="../../wiki_icons/pixelitos/drive-optical.png" width="30" alt="">
+<img src="../wiki_icons/pixelitos/drive-optical.png" width="30" alt="">
 
 | **Question** | **Answer** |
 |--------------|------------|
@@ -196,7 +196,7 @@ Welcome to the RetroDECK FAQ your all-in-one place for quick answers about insta
 
 ## FAQ: Component Categories
 
-<img src="../../wiki_icons/retrodeck/icon-component.svg" width="30" alt="">
+<img src="../wiki_icons/retrodeck/icon-component.svg" width="30" alt="">
 
 These categories are **guidelines rather than strict rules**. Some projects may overlap multiple categories, so classification should ultimately be based on the component's **primary function and intended use within RetroDECK** it can also change over time.
 

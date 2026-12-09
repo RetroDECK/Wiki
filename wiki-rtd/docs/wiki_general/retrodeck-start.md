@@ -1,6 +1,6 @@
 # How-to: Start Using RetroDECK
 
-<img src="../../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="">
+<img src="../wiki_icons/retrodeck/icon-rd.svg" width="75" alt="">
 
 ## New to RetroDECK?
 
@@ -16,7 +16,7 @@ RetroDECK is an retro gaming platform.
 
 ### **RetroDECK - Prerequisites**
 
-<img src="../../wiki_icons/pixelitos/emblem-default.png" width="50" alt="">
+<img src="../wiki_icons/pixelitos/emblem-default.png" width="50" alt="">
 
 Before installing, make sure you have everything RetroDECK needs to function correctly.
 
@@ -47,20 +47,20 @@ You will need:
 
 ### Steam Deck
 
-<img src="../../wiki_icons/pixelitos/steam.png" width="50" alt=""> 
+<img src="../wiki_icons/pixelitos/steam.png" width="50" alt=""> 
 
 **Read more:**
 
-[Steam Deck - Installation](../wiki_devices/steamdeck/steamdeck-start.md)
+[Steam Deck - Installation](../wiki_devices/steamdeck-start.md)
 
 ---
 
 ### Linux Desktop (HTPCs / Gaming PCs / PC-Consoles)
 
-<img src="../../wiki_icons/pixelitos/linux.png" width="50" alt="">
+<img src="../wiki_icons/pixelitos/linux.png" width="50" alt="">
 
 **Read more:**
 
-[Linux Desktop - Installation](../wiki_devices/linux_desktop/linux-install.md)
+[Linux Desktop - Installation](../wiki_devices/linux-install.md)
 
 ---

@@ -126,7 +126,7 @@ Make you have `RetroDECK: Steam Deck Controller Layout` installed and enabled.
 
 If you don't have it read up on `Step 3` from the getting started guide.
 
-[Steam Deck - RetroDECK Installation](../../wiki_devices/steamdeck/steamdeck-start.md).
+[Steam Deck - RetroDECK Installation](../../wiki_devices/steamdeck-start.md).
 
 ### Step 1: Install SteamDeckGyroDSU
 

@@ -1,6 +1,6 @@
 ﻿# Known Issues: Global
 
-<img src="../../wiki_icons/pixelitos/edit-delete.png" width="75" alt="">
+<img src="../wiki_icons/pixelitos/edit-delete.png" width="75" alt="">
 
 This article documents **global issues** affecting hardware, devices, dependency software, and operating systems.
 

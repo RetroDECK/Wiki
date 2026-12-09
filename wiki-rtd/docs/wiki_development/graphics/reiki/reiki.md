@@ -209,6 +209,10 @@ Ultimately, the creative direction is up to you. Use her modular concept to expr
 
 **Examples for Inspiration:** 
 
+Here are some examples
+
+---
+
 **UZDoom fin**
 
 *"Rip and tear, until it is done!"*
@@ -224,6 +228,18 @@ Transforming the combat armor more akin to the Freedoom version, featuring:
 - Broad oversized shoulders.
 - A bluish-tinted visor.
 - Darker metallic-grey boots and gauntlets.
+
+If you want to feature specific WADs, you could incorporate them into her:
+
+- Combat Armor and accessories
+- Smaller fins
+- Environment
+
+For example, you want to feature both Project Brutality and MyHouse.wad
+
+You could have her carrying weapons from Project Brutality, with the Project Brutality logo featured on one of her smaller fins. Then at the same time using the white house from MyHouse.wad as the background of the image.
+
+---
 
 **Commodore 64 fin** 
 

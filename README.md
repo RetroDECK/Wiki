@@ -10,12 +10,12 @@ Join the Discord / Matrix or Revolt and post in `💙-i-want-to-help` channel th
 
 You need to have git, gh and python installed.
 
-1. Clone the wiki repo.
-2. Install `pip install mkdocs-material mkdocs-rss-plugin mkdocs-video mkdocs-audio mkdocs-awesome-nav`
-3. Navigate to the `/wiki-rtd/` directory where the `mkdocs.yml` is located.
-4. Type in cli `mkdocs serve` to start the local webserver.
-5. Browse to `http://127.0.0.1:8000/` and you will have a local instance of the wiki running.
-6. Submit and commit new wiki .md articles under the docs/ structure and wait for a wikimaintaners review to merge the commit.
+1. Clone the wiki repository.
+2. [Install Zensical](https://zensical.org/docs/get-started/#install-with-pip-linux).
+3. Navigate to the `/wiki-rtd/` directory containing the `mkdocs.yml` file.
+4. Run `zensical serve` in the CLI to start the local web server.
+5. Browse to `http://localhost:8000` to view your local instance of the wiki.
+6. Submit and commit new wiki `.md` articles under the `docs/` structure and wait for a wiki maintainer to review and merge the commit.
 
 ---
 

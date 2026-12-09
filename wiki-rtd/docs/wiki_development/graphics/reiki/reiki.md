@@ -47,6 +47,8 @@ A component-fin could represent:
 - A specific emulator, client, game engine, or other piece of software.
 - A retro computer.
 
+---
+
 ### Reiki Is a Tribute
 
 We wanted Reiki to serve as a tribute to RetroDECK's modular component system, as well as to the wider retrogaming scene and the communities that keep it alive.

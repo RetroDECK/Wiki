@@ -235,7 +235,7 @@ If you want to feature specific WADs, you could incorporate them into her:
 - Smaller fins
 - Environment
 
-For example, you want to feature both Project Brutality and MyHouse.wad
+For example, featuring both Project Brutality and MyHouse.wad
 
 You could have her carrying weapons from Project Brutality, with the Project Brutality logo featured on one of her smaller fins. Then at the same time using the white house from MyHouse.wad as the background of the image.
 

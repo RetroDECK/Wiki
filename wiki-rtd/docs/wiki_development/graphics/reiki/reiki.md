@@ -1,6 +1,6 @@
 ﻿# Reiki / レイキ / 霊姫 / 灵姬 the Cyber Shark 
 
-<img src="../electrichearts_20260212A_retrodeck_reiki_2_trans.png" width="400" alt="">
+<img src="electrichearts_20260212A_retrodeck_reiki_2_trans.png" width="400" alt="">
 
 **English:** Reiki
 
@@ -81,7 +81,7 @@ We wanted Reiki to serve as a tribute to RetroDECK's component modularity, as we
 
 ---
 
-<img src="../electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
+<img src="electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
 
 ## What does the name 'Reiki' mean?
 

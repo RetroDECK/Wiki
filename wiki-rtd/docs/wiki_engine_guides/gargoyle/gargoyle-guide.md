@@ -1,6 +1,6 @@
 ﻿# Guide: Gargoyle
 
-<img src="../../../wiki_images/logos/gargoyle-logo.webp" width="150" alt="Gargoyle logo">
+<img src="../../wiki_images/logos/gargoyle-logo.webp" width="150" alt="Gargoyle logo">
 
 **Gargoyle** is a interactive fiction multi-engine player, supporting a range of classic text-adventure and interactive-fiction formats.
 It provides a modern interface for playing text-based adventures and other interactive-fiction games.
@@ -14,7 +14,7 @@ In RetroDECK, Gargoyle provides support for both the `roms/zmachine` system and 
 
 ### Gargoyle Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -34,7 +34,7 @@ Gargoyle games should be put under the `retrodeck/roms/zmachine/` directory for 
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 Gargoyle supports a wide range of interactive fiction game formats.
 
@@ -58,7 +58,7 @@ Gargoyle supports a wide range of interactive fiction game formats.
 
 ## Does Gargoyle require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -66,7 +66,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

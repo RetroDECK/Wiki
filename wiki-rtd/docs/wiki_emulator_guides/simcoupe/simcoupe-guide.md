@@ -1,6 +1,6 @@
 ﻿# Guide: SimCoupé
 
-<img src="../../../wiki_images/logos/simcoupe-logo.png" width="150" alt="Simcoupe logo">
+<img src="../../wiki_images/logos/simcoupe-logo.png" width="150" alt="Simcoupe logo">
 
 SimCoupé is a emulator for the the SAM Coupé - a British Z80-based home computer released in 1989 by Miles Gordon Technology.
 
@@ -10,7 +10,7 @@ SimCoupé is a emulator for the the SAM Coupé - a British Z80-based home comput
 
 ### SimCoupé Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -28,7 +28,7 @@ Samcoupe games should be put under the `retrodeck/roms/samcoupe/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -44,7 +44,7 @@ Samcoupe games should be put under the `retrodeck/roms/samcoupe/` directory.
 
 ## Does SimCoupé require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -52,7 +52,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

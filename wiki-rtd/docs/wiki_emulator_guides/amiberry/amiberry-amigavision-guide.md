@@ -1,6 +1,6 @@
 ﻿# Guide: Amiberry - AmigaVision
 
-<img src="../../../wiki_images/logos/amigavision-logo.svg" width="150" alt="Amigavision logo">
+<img src="../../wiki_images/logos/amigavision-logo.svg" width="150" alt="Amigavision logo">
 
 **AmigaVision** is a community-driven, open-source Amiga frontend project designed to provide a streamlined, console-like experience while maintaining hardware accuracy and authenticity.
 
@@ -17,7 +17,7 @@ The project includes a minimal Workbench-based system, pre-optimized configurati
 
 ### AmigaVision Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -29,7 +29,7 @@ The project includes a minimal Workbench-based system, pre-optimized configurati
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

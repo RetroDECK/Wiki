@@ -1,6 +1,6 @@
 ﻿# Guide: ECWolf
 
-<img src="../../../wiki_images/logos/ecwolf-logo.webp" width="150" alt="Ecwolf logo">
+<img src="../../wiki_images/logos/ecwolf-logo.webp" width="150" alt="Ecwolf logo">
 
 ECWolf is a source port engine of Wolfenstein 3D and its related games, based on the Wolf4SDL engine and powered by the ZDoom codebase.
 
@@ -10,7 +10,7 @@ ECWolf is a source port engine of Wolfenstein 3D and its related games, based on
 
 ### ECWolf Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -29,7 +29,7 @@ ECWolf game files must be placed in the `retrodeck/roms/wolfenstein/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -42,7 +42,7 @@ ECWolf game files must be placed in the `retrodeck/roms/wolfenstein/` directory.
 
 ## Does ECWolf require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -52,7 +52,7 @@ However, you do need copies of the official game data.
 
 ## Directory Structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type | Directory | Comment |
 |:----:|:--------------------------------------|:-----------------------------------------------|

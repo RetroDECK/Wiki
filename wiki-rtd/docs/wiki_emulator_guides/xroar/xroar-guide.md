@@ -1,6 +1,6 @@
 ﻿# XRoar  - General Guide
 
-<img src="../../../wiki_images/logos/xroar-tano64-logo.jpg" width="200" alt="Xroar Tano64 logo">
+<img src="../../wiki_images/logos/xroar-tano64-logo.jpg" width="200" alt="Xroar Tano64 logo">
 
 XRoar is a Dragon and Tandy computer series emulator.
 
@@ -8,7 +8,7 @@ XRoar is a Dragon and Tandy computer series emulator.
 
 ### XRoar Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -30,7 +30,7 @@ XRoar games should be put in the following directories
 
 ## Does XRoar require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, you'll need the BIOS for the computer you're emulating. Some operating systems and even certain programs might also require their own BIOS files.
 
@@ -58,7 +58,7 @@ Directly into the folder
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -71,7 +71,7 @@ Directly into the folder
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type                         | Directory                                    | Comment |
 |------------------------------|----------------------------------------------|---------|

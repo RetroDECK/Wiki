@@ -1,6 +1,6 @@
 ﻿# Guide: Ironwail
 
-<img src="../../../wiki_images/logos/quakespasm-logo.png" width="150" alt="Quakespasm logo">
+<img src="../../wiki_images/logos/quakespasm-logo.png" width="150" alt="Quakespasm logo">
 
 Ironwail is a modern Quake source port engine based on QuakeSpasm. Focused on high performance, enhanced graphics, mod support and compatibility with modern systems.
 
@@ -11,7 +11,7 @@ Ironwail is a modern Quake source port engine based on QuakeSpasm. Focused on hi
 
 ### Ironwail Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -30,7 +30,7 @@ Ironwail Quake game files must be placed in the `retrodeck/roms/quake/ironwail/i
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -41,7 +41,7 @@ Ironwail Quake game files must be placed in the `retrodeck/roms/quake/ironwail/i
 
 ## Does Ironwail require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, you do need copies of the official **Quake** game data files  (PAK files).
 
@@ -96,7 +96,7 @@ Or by browsing to:
 
 ## Directory Structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 **Note:** Ironwail currently stores all data: including saves and mods within `retrodeck/roms/quake/ironwail/`. The engine is hardcoded to use a single path for everything. 
 

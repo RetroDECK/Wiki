@@ -1,6 +1,6 @@
 ﻿# Guide: dhewm 3
 
-<img src="../../../wiki_images/logos/dhewm3-logo.svg" width="150" alt="dhewm 3 logo">
+<img src="../../wiki_images/logos/dhewm3-logo.svg" width="150" alt="dhewm 3 logo">
 
 dhewm 3 is the open source source port / game engine for ID Softwares DOOM 3 with mod support.
 
@@ -8,7 +8,7 @@ dhewm 3 is the open source source port / game engine for ID Softwares DOOM 3 wit
 
 ### dhewm 3 Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -34,7 +34,7 @@ DOOM games should be put under the `retrodeck/roms/doom3/` directory.
 
 ## Does dhewm 3 require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, you do need copies of the official **DOOM 3** and **Doom 3: Resurrection of Evil**  game data files patched to **v1.3.1** (this is already done in GOG and Steam) and place them in  `retrodeck/roms/doom3/base`,  `retrodeck/roms/doom3/d3xp` / `retrodeck/roms/doom3/d3xp.doom3`. 
 
@@ -60,7 +60,7 @@ Yes, you do need copies of the official **DOOM 3** and **Doom 3: Resurrection of
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment                     |
 |:------:|:-------------------------------------------------|:----------------------------|

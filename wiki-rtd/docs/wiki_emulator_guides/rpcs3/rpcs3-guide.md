@@ -1,6 +1,6 @@
 ﻿# RPCS3 - General Guide
 
-<img src="../../../wiki_images/logos/rpcs3-logo.png" width="75" alt="Rpcs3 logo">
+<img src="../../wiki_images/logos/rpcs3-logo.png" width="75" alt="Rpcs3 logo">
 
 RPCS3 is a multi-platform open-source Sony PlayStation 3 emulator and debugger.
 
@@ -20,7 +20,7 @@ RPCS3 is a multi-platform open-source Sony PlayStation 3 emulator and debugger.
 
 ### RPCS3 Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -45,7 +45,7 @@ PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -57,7 +57,7 @@ PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
 ## Does RPCS3 require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, the `PS3UPDAT.PUP` firmware needs to be installed in the emulator.
 
@@ -85,7 +85,7 @@ There are two ways to install the firmware:
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type        | Directory                                   | Comment                                  |
 |:-----------:|:--------------------------------------------|:-----------------------------------------|

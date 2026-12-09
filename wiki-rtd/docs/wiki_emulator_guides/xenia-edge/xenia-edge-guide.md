@@ -1,6 +1,6 @@
 ﻿# Xenia Edge - General Guide
 
-<img src="../../../wiki_images/logos/xenia-edge-logo.png" width="75" alt="Xenia Edge logo">
+<img src="../../wiki_images/logos/xenia-edge-logo.png" width="75" alt="Xenia Edge logo">
 
 Xenia Edge is a Microsoft Xbox 360 emulator based on Xenia.
 
@@ -8,7 +8,7 @@ Xenia Edge is a Microsoft Xbox 360 emulator based on Xenia.
 
 ### Xenia Edge Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -37,7 +37,7 @@ Xbox games should be put under the `retrodeck/roms/xbox360/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 | ----------- | ----------- |
@@ -52,7 +52,7 @@ Xbox games should be put under the `retrodeck/roms/xbox360/` directory.
 
 ## Does Xenia Edge require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -60,7 +60,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                                        | Comment                                 |
 |--------|------------------------------------------------------------------|-----------------------------------------|

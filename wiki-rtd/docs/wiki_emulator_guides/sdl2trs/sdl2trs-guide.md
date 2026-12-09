@@ -1,6 +1,6 @@
 ﻿# Guide: SDL2TRS
 
-<img src="../../../wiki_images/logos/sdltrs-logo.png" width="150" alt="Sdltrs logo">
+<img src="../../wiki_images/logos/sdltrs-logo.png" width="150" alt="Sdltrs logo">
 
 SDL2TRS is an emulator for Tandy Corporation's TRS-80 line of computers, released between 1977 and 1983.
 
@@ -18,7 +18,7 @@ Supported systems include:
 
 ### SDL2TRS Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -35,7 +35,7 @@ Tandy TRS-80 games should be put under the `retrodeck/roms/trs-80/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 The emulator supports the following file formats, grouped by where they are used.
 
@@ -61,7 +61,7 @@ In most cases you will use these.
 
 ## Does SDL2TRS require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes the following are required:
 
@@ -84,7 +84,7 @@ Directly into the folder
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

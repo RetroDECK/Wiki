@@ -1,6 +1,6 @@
 ﻿# Mudlet: General Guide
 
-<img src="../../../wiki_images/logos/mudlet-logo.svg" width="75" alt="Mudlet logo">
+<img src="../../wiki_images/logos/mudlet-logo.svg" width="75" alt="Mudlet logo">
 
 Mudlet is a MUD (Multi-User Dungeon) client that allows you to connect to text-based online multiplayer games (the precursors to modern MMOs).
 
@@ -14,7 +14,7 @@ Mudlet enables MUD server maintainers to add visual elements and custom features
 
 ### Mudlet Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -34,7 +34,7 @@ You do not need to add MUDs manually. Mudlet profiles are **automatically detect
 
 ## Does Mudlet require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No, Mudlet does **not** require a BIOS or firmware. MUDs run on remote servers, where the game data and server-side logic are stored.
 
@@ -42,7 +42,7 @@ No, Mudlet does **not** require a BIOS or firmware. MUDs run on remote servers, 
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -53,7 +53,7 @@ No, Mudlet does **not** require a BIOS or firmware. MUDs run on remote servers, 
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type | Directory                 | Comment                           |
 |:----:|:--------------------------|:---------------------------------|
@@ -73,7 +73,7 @@ Controls, commands and hotkeys can vary between MUD servers. Refer to the indivi
 
 ## How-to: Add MUD Games to RetroDECK
 
-<img src="../mudlet-login-screen.png" width="800" alt="Mudlet login screen">
+<img src="mudlet-login-screen.png" width="800" alt="Mudlet login screen">
 
 This example uses **Fierymud** and **Midnight Sun 2**, but the same process applies to any supported MUD.
 

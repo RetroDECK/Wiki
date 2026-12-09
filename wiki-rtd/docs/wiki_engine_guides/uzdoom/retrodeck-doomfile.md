@@ -1,6 +1,6 @@
 ﻿# RetroDECK: `.doom` file
 
-<img src="../../../wiki_images/logos/UZDoom-logo.png" width="75" alt="UZDoom logo">
+<img src="../../wiki_images/logos/UZDoom-logo.png" width="75" alt="UZDoom logo">
 
 ## About
 

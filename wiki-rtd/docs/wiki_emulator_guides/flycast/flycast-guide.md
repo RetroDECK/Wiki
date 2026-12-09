@@ -1,6 +1,6 @@
 ﻿# Flycast - General Guide
 
-<img src="../../../wiki_images/logos/flycast-logo.webp" width="100" alt="Flycast logo">
+<img src="../../wiki_images/logos/flycast-logo.webp" width="100" alt="Flycast logo">
 
 Flycast is a emulator for SEGA Dreamcast, Sammy Corporation Atomiswave, Sega NAOMI, Sega NAOMI II and Sega NAOMI GD-ROM.
 
@@ -9,7 +9,7 @@ Flycast is a emulator for SEGA Dreamcast, Sammy Corporation Atomiswave, Sega NAO
 
 ### Flycast Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -36,7 +36,7 @@ Games should be put under:
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -56,7 +56,7 @@ Games should be put under:
 
 ## Does Flycast require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes 
 
@@ -89,7 +89,7 @@ Directly into the folder
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type          | Directory                                         | Comment                                                   |
 |:-------------:|:--------------------------------------------------|:----------------------------------------------------------|

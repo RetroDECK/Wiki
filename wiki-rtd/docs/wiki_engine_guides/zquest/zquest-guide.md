@@ -1,6 +1,6 @@
 ﻿# ZQuest Classic - General Guide
 
-<img src="../../../wiki_images/logos/zquest-full-logo.png" width="150" alt="ZQuest logo">
+<img src="../../wiki_images/logos/zquest-full-logo.png" width="150" alt="ZQuest logo">
 
 ZQuest Classic is an 2D action-RPG engine for classic 8-bit Zelda-like games.
 
@@ -9,7 +9,7 @@ ZQuest Classic is an 2D action-RPG engine for classic 8-bit Zelda-like games.
 
 ### ZQuest Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -30,7 +30,7 @@ ZQuest Classic games should be put under the `retrodeck/roms/zquest/` directory.
 
 ## Does ZQuest require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -38,7 +38,7 @@ No
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -48,7 +48,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type | Directory                 | Comment |
 |:----:|:-------------------------|:-------|

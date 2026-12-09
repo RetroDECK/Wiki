@@ -1,6 +1,6 @@
 ﻿# Guide: Amiberry
 
-<img src="../../../wiki_images/logos/amiberry-logo.png" width="75" alt="Amiberry logo">
+<img src="../../wiki_images/logos/amiberry-logo.png" width="75" alt="Amiberry logo">
 
 Amiberry is a Commodore Amiga emulator.
 
@@ -10,7 +10,7 @@ Amiberry is a Commodore Amiga emulator.
 
 ### Amiberry Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -37,7 +37,7 @@ Amiga 1200 games can be put under the `retrodeck/roms/amiga1200/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -66,7 +66,7 @@ Amiga 1200 games can be put under the `retrodeck/roms/amiga1200/` directory.
 
 ## Does Amiberry require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, these are recommended by the official website:
 
@@ -91,7 +91,7 @@ In `retrodeck/bios/`
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 |       Type      | Directory                                      | Comment |
 | :-------------: | :--------------------------------------------- | :------ |

@@ -1,6 +1,6 @@
 ﻿# Guide: Keishō
 
-<img src="../../../wiki_images/logos/keisho-logo.svg" width="150" alt="Keishō logo">
+<img src="../../wiki_images/logos/keisho-logo.svg" width="150" alt="Keishō logo">
 
 Keishō is an open-source emulator for Sega's Model 1, 2 and 3 arcade platforms. 
 
@@ -10,7 +10,7 @@ Keishō is an open-source emulator for Sega's Model 1, 2 and 3 arcade platforms.
 
 ### KeishōLinks
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -38,7 +38,7 @@ Keishō games should be put under the `retrodeck/roms/model2/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -51,7 +51,7 @@ Keishō games should be put under the `retrodeck/roms/model2/` directory.
 
 ## Does Keishō require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -59,7 +59,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

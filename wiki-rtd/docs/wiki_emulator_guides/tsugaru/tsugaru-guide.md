@@ -1,6 +1,6 @@
 ﻿# Guide: Tsugaru 津軽
 
-<img src="../../../wiki_images/logos/tsugaru-logo.png" width="150" alt="Tsugaru logo">
+<img src="../../wiki_images/logos/tsugaru-logo.png" width="150" alt="Tsugaru logo">
 
 Tsugaru is an emulator for Fujitsu's FM TOWNS family of computers and the FM Towns Marty console, with supported systems released between 1989 and 1994.
 
@@ -24,7 +24,7 @@ Supported systems include:
 
 ### Tsugaru Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -43,7 +43,7 @@ Microvision games should be put under the `retrodeck/roms/fmtowns/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -56,7 +56,7 @@ Microvision games should be put under the `retrodeck/roms/fmtowns/` directory.
 
 ## Does Tsugaru require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes
 
@@ -64,7 +64,7 @@ Yes
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

@@ -1,6 +1,6 @@
 ﻿# Satellaview+: General Guide
 
-<img src="../../../wiki_images/logos/satellaview+-logo.png" width="150" alt="Dosbox X logo">
+<img src="../../wiki_images/logos/satellaview+-logo.png" width="150" alt="Dosbox X logo">
 
 **Satellaview+** is a client and revival service for **St.GIGA's** satellite-based platform, *Satellaview*. It enables users to access and experience Satellaview-exclusive content, including games, digital magazines and other broadcast material originally delivered via satellite.
 
@@ -10,7 +10,7 @@
 
 ### Satellaview+ Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -27,7 +27,7 @@ None, it's a stream.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 None, it's a stream. 
 
@@ -35,7 +35,7 @@ None, it's a stream.
 
 ## Does Satellaview+ require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -43,7 +43,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

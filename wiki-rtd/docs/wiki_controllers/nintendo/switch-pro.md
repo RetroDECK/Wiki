@@ -1,6 +1,6 @@
 ﻿# Switch Pro
 
-<img src="../../../wiki_images/controllers/switch-pro.png" width="250" alt="">
+<img src="../../wiki_images/controllers/switch-pro.png" width="250" alt="">
 
 Official Controller for the Nintendo Switch
 

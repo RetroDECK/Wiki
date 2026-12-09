@@ -1,6 +1,6 @@
 ﻿# Guide: Supermodel
 
-<img src="../../../wiki_images/logos/supermodel-logo.png" width="150" alt="Supermodel logo">
+<img src="../../wiki_images/logos/supermodel-logo.png" width="150" alt="Supermodel logo">
 
 Supermodel is an open-source emulator for Sega's Model 3 arcade platform. 
 
@@ -10,7 +10,7 @@ Supermodel is an open-source emulator for Sega's Model 3 arcade platform.
 
 ### Supermodel Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -39,7 +39,7 @@ Supermodel games should be put under the `retrodeck/roms/model3/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -52,7 +52,7 @@ Supermodel games should be put under the `retrodeck/roms/model3/` directory.
 
 ## Does Supermodel require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -60,7 +60,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

@@ -1,6 +1,6 @@
 ﻿# Guide: GameTankEmulator
 
-<img src="../../../wiki_images/logos/gametank-logo.png" width="150" alt="Gametankman logo">
+<img src="../../wiki_images/logos/gametank-logo.png" width="150" alt="Gametankman logo">
 
 GameTankEmulator is a emulator for the GameTank.
 
@@ -14,7 +14,7 @@ Inspired by fantasy consoles such as the Pico-8 and TIC-80.
 
 ### GameTank Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -45,7 +45,7 @@ GameTank games should be put under the `retrodeck/roms/gametank/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -56,7 +56,7 @@ GameTank games should be put under the `retrodeck/roms/gametank/` directory.
 
 ## Does GameTank require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -64,7 +64,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

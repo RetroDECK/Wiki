@@ -1,6 +1,6 @@
 ﻿# shadPS4 - General Guide
 
-<img src="../../../wiki_images/logos/shadps4-logo.png" width="75" alt="shadPS4 logo">
+<img src="../../wiki_images/logos/shadps4-logo.png" width="75" alt="shadPS4 logo">
 
 shadPS4 is a multi-platform open-source Sony PlayStation 4 emulator.
 
@@ -20,7 +20,7 @@ shadPS4 is a multi-platform open-source Sony PlayStation 4 emulator.
 
 ### shadPS4 Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource            | Link                                           |
 | ------------------- | ---------------------------------------------- |
@@ -42,7 +42,7 @@ PS4 games should be put under the `retrodeck/roms/ps4/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/directory-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/directory-blue-applications.png" width="35" alt="">
 
 | File Format | Description                          |
 | ----------- | ------------------------------------ |
@@ -54,7 +54,7 @@ PS4 games should be put under the `retrodeck/roms/ps4/` directory.
 
 ## Does shadPS4 require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -63,7 +63,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 |      Type      | Directory                                   | Comment            |
 | :------------: | :------------------------------------------ | :----------------- |

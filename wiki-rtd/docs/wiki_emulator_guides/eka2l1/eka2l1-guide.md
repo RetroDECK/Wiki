@@ -1,6 +1,6 @@
 ﻿# Guide: EKA2L1
 
-<img src="../../../wiki_images/logos/eka2l1-logo.png" width="150" alt="EKA2L1 logo">
+<img src="../../wiki_images/logos/eka2l1-logo.png" width="150" alt="EKA2L1 logo">
 
 EKA2L1 is an emulator for Nokia/Symbian smartphones and the Nokia N-Gage. 
 
@@ -22,7 +22,7 @@ EKA2L1 is an emulator for Nokia/Symbian smartphones and the Nokia N-Gage.
 
 ### EKA2L1 Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -43,7 +43,7 @@ EKA2L1 is an emulator for Nokia/Symbian smartphones and the Nokia N-Gage.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | Format | Description |
 |---|---|
@@ -58,7 +58,7 @@ EKA2L1 is an emulator for Nokia/Symbian smartphones and the Nokia N-Gage.
 
 ## Does EKA2LA require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes. EKA2L1 requires several device-specific firmware files and system-drive directories. The required files vary by device.
 
@@ -130,7 +130,7 @@ retrodeck/
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

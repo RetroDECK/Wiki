@@ -1,12 +1,12 @@
 ﻿# Visual Pinball X - General Guide
 
-<img src="../../../wiki_images/logos/vpinballx-logo.png" width="150" alt="Vpinballx logo">
+<img src="../../wiki_images/logos/vpinballx-logo.png" width="150" alt="Vpinballx logo">
 
 **Visual Pinball X** commonly known as **VPX**, is an advanced virtual pinball simulation engine that simulates real-world pinball tables.
 
 ### Visual Pinball X
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -33,7 +33,7 @@ Visual Pinball X games should be put under the `retrodeck/roms/vpinball/` direct
 
 ## Does Visual Pinball X require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No.
 
@@ -43,7 +43,7 @@ However, each table may require its **own set of additional files and dependenci
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -55,7 +55,7 @@ However, each table may require its **own set of additional files and dependenci
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type | Directory                 | Comment |
 |:----:|:-------------------------|:-------|

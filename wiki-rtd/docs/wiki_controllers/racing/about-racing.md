@@ -17,7 +17,7 @@ You'll still need a driver module that enables the hardware on Linux. Most wheel
 
 ## Steering Wheels, Pedals and Gear Shifters
 
-<img src="../../../wiki_images/controllers/racing-kit.png" width="250" alt="">
+<img src="../../wiki_images/controllers/racing-kit.png" width="250" alt="">
 
 - Steering Wheel
 - Pedals

@@ -1,6 +1,6 @@
 ﻿# Guide: UZDoom
 
-<img src="../../../wiki_images/logos/uzdoom-logo.svg" width="75" alt="Uzdoom logo">
+<img src="../../wiki_images/logos/uzdoom-logo.svg" width="75" alt="Uzdoom logo">
 
 UZDoom is the open source source port engine for ID Software's older games like DOOM, DOOM2, HEXEN and HERETIC with mod support.
 
@@ -13,7 +13,7 @@ The content in this section is also compatible with **GZDoom** and applies to ol
 
 ### UZDoom Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -57,7 +57,7 @@ DOOM games should be put under the `retrodeck/roms/doom/` directory.
 
 ## Does UZDoom require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, you do need copies of the official **DOOM** game data (WAD files) or you can use Freedoom.
 
@@ -86,7 +86,7 @@ It is compatible with most community-made levels, graphics, music and mods creat
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment                     |
 |:------:|:-------------------------------------------------|:----------------------------|

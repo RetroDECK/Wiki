@@ -1,6 +1,6 @@
 ﻿# Guide: KEGS
 
-<img src="../../../wiki_images/logos/kegs-logo.png" width="150" alt="Kegs logo">
+<img src="../../wiki_images/logos/kegs-logo.png" width="150" alt="Kegs logo">
 
 KEGS (Kent's Emulated GS) is an advanced Apple IIGS emulator.
 
@@ -10,7 +10,7 @@ KEGS (Kent's Emulated GS) is an advanced Apple IIGS emulator.
 
 ### KEGS Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -29,7 +29,7 @@ Apple IIGS games should be put under the `retrodeck/roms/apple2gs/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | Format | Description |
@@ -47,7 +47,7 @@ Apple IIGS games should be put under the `retrodeck/roms/apple2gs/` directory.
 
 ## Does KEGS require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, it requires 
 
@@ -63,7 +63,7 @@ You put the ROM.ROM into `retrodeck/bios/`
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

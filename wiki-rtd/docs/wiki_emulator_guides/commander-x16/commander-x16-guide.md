@@ -1,6 +1,6 @@
 ﻿# Commander X16 Emulator: General Guide
 
-<img src="../../../wiki_images/logos/commander-x16-logo.png" width="150" alt="Commander X16 logo">
+<img src="../../wiki_images/logos/commander-x16-logo.png" width="150" alt="Commander X16 logo">
 
 Commander X16 Emulator is a Commander X16 computer emulator.
 
@@ -10,7 +10,7 @@ Commander X16 Emulator is a Commander X16 computer emulator.
 
 ### Commander X16 Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -29,7 +29,7 @@ Commander X16 Emulator is a Commander X16 computer emulator.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 
 | File Format | Description |
@@ -40,7 +40,7 @@ Commander X16 Emulator is a Commander X16 computer emulator.
 
 ## Does Commander X16 require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -48,7 +48,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

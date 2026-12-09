@@ -1,6 +1,6 @@
 ﻿# Guide: Open Surge
 
-<img src="../../../wiki_images/logos/opensurge-logo.png" width="250" alt="Open Surge logo">
+<img src="../../wiki_images/logos/opensurge-logo.png" width="250" alt="Open Surge logo">
 
 Open Surge is a 2D retro game engine in the spirit of classic 16-bit Sonic platformers of the 1990s.
 
@@ -10,7 +10,7 @@ Open Surge is a 2D retro game engine in the spirit of classic 16-bit Sonic platf
 
 ### Open Surge Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -32,7 +32,7 @@ Open Surge games should be put under the `retrodeck/roms/opensurge/` directory.
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 |-------------|-------------|
@@ -44,7 +44,7 @@ Open Surge games should be put under the `retrodeck/roms/opensurge/` directory.
 
 ## Does Open Surge require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -52,7 +52,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

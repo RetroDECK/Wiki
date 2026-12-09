@@ -1,6 +1,6 @@
 ﻿# Guide: Quake3e
 
-<img src="../../../wiki_images/logos/quake3e-logo.svg" width="150" alt="Quake3e logo">
+<img src="../../wiki_images/logos/quake3e-logo.svg" width="150" alt="Quake3e logo">
 
 **Quake3e** is a modern client and source port of *Quake III Arena*, focused on improved performance, compatibility and mod support.
 
@@ -8,7 +8,7 @@
 
 ### Quake3e Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -32,7 +32,7 @@ Quake 3 games should be put under the `retrodeck/roms/quake3/` directory.
 
 ## Does Quake3e require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 Yes, you do need copies of the official **Quake III Arena** game data files and place them in  `retrodeck/roms/quake3/baseq3`. 
 
@@ -53,7 +53,7 @@ Yes, you do need copies of the official **Quake III Arena** game data files and 
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment                     |
 |:------:|:-------------------------------------------------|:----------------------------|

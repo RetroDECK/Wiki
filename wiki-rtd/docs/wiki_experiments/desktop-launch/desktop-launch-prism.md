@@ -1,6 +1,6 @@
 ﻿# Launching Prism Launcher - Minecraft Games with RetroDECK
 
-<img src="../../../wiki_images/logos/prismlauncher-logo.png" width="75" alt="Prismlauncher logo">
+<img src="../../wiki_images/logos/prismlauncher-logo.png" width="75" alt="Prismlauncher logo">
 
 This experiment was initiated by the users **murkl** and **Daeymon**. Then later expanded upon by the RetroDECK Team. The goal was to explore the possibility of launching external desktop games and apps within RetroDECK.
 
@@ -34,7 +34,7 @@ Also some RetroDECK built-in hotkeys in the radials like `Alt+F4` might help you
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type    | Folder                 |          Comment     | 
 |  :---:  | :---:                  |             :---:     |

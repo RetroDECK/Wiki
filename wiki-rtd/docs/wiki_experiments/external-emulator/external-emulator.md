@@ -49,7 +49,7 @@ We also recommend that you add RetroDECK to Steam to utilize Steam Input if you 
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 The Flatpak paths for RetroDECK vary based on how you installed it. You can install it as either a system or user application.
 

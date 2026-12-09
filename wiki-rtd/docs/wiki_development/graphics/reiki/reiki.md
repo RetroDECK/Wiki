@@ -162,6 +162,8 @@ Reiki in Japanese **霊姫** *(rei)(ki)* is directly translated to **Spirit Maid
 
 The characters: **霊気** (rei)(ki) is a pseudoscientific form of spiritual energy healing, a type of alternative medicine that originated in Japan.
 
+The RetroDECK Team neither endorses nor is affiliated with this practice, but we hope our Spirit Princess can guide you and bring some healing to your aging bones as she takes you on a nostalgic journey through the joy of playing old games from your childhood.
+
 ---
 
 ## Contributing your own Reiki art to RetroDECK 

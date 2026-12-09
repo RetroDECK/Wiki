@@ -34,9 +34,9 @@ theme:
   language: en
 
   palette:
-    scheme: slate
-    primary: "deep purple"
-    accent: "white"
+      scheme: slate
+      primary: deep purple
+      accent: blue
 
 extra:
  social:
@@ -100,8 +100,8 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.mark
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
       options:
         custom_icons:
           - overrides/.icons

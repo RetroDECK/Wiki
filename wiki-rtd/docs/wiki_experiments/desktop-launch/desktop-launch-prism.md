@@ -51,7 +51,7 @@ For a smoother experience enable these settings in Prism Launcher:
 3. Enable ` Start Minecraft maximized` , ` Close Launcher after game window opens` and ` Quit Launcher after game window closes`.
 4. Exit Settings
 
-<img src="../prism-settings.png" width="800" alt="">
+<img src="prism-settings.png" width="800" alt="">
 
 ### Step 1: Create .desktop file from Prism Launcher
 
@@ -61,7 +61,7 @@ For a smoother experience enable these settings in Prism Launcher:
 4. `Right Click` the game → `Create Shortcut`.
 5. Save the shortcut to: `retrodeck/roms/desktop/`.
 
-<img src="../prism-shortcut.png" width="800" alt="">
+<img src="prism-shortcut.png" width="800" alt="">
 
 ### Step 2: Edit the .desktop file
 
@@ -94,7 +94,7 @@ Icon=/var/home/deck/.var/app/org.prismlauncher.PrismLauncher/data/PrismLauncher/
 
 ## The Last Step: Launch the Games via RetroDECK 
 
-<img src="../windows-es-de.png" width="100" alt="">
+<img src="windows-es-de.png" width="100" alt="">
 
 After the `.desktop` files have been created and everything is working as expected, RetroDECK will recognize the `.desktop` file the next time you start it. 
 

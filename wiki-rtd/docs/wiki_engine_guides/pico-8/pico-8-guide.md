@@ -65,7 +65,7 @@ You can purchase it from the official [Pico-8 website](https://www.lexaloffle.co
 
 ## Downloading Games from the Pico-8 Webpage
 
-<img src="../pico-8-vampire.png" width="600" alt="">
+<img src="pico-8-vampire.png" width="600" alt="">
 
 1. Visit [Pico-8 Carts](https://www.lexaloffle.com/bbs/?cat=7&carts_tab=1#mode=carts&sub=2).
 2. Open the desired game’s page.

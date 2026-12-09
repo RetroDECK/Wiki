@@ -1,6 +1,6 @@
 # Components Testing Guide
 
-<img src="../../../../wiki_icons/retrodeck/icon-lets-c.svg" width="75" alt="Test logo">
+<img src="../../../wiki_icons/retrodeck/icon-lets-c.svg" width="75" alt="Test logo">
 
 ## Testing Procedure
 

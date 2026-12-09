@@ -1,6 +1,6 @@
 # RetroDECKY - Hotkey Actions Guide
 
-<img src="../../wiki_icons/retrodeck/icon-RetroDECKY.svg" width="75" alt="RetroDECKY logo">
+<img src="../wiki_icons/retrodeck/icon-RetroDECKY.svg" width="75" alt="RetroDECKY logo">
 
 For the latest information check the following link:
 

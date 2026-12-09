@@ -1,6 +1,6 @@
 ﻿# Creating Component: Binary Testing
 
-<img src="../../../../wiki_images/logos/open-source-logo.svg" width="75" alt="Appimage logo">
+<img src="../../../wiki_images/logos/open-source-logo.svg" width="75" alt="Appimage logo">
 
 This a part of the How-to: Create Components Guide
 

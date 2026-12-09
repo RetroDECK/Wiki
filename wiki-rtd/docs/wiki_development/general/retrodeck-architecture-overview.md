@@ -6,7 +6,7 @@ A short overview of the RetroDECK Architecture.
 
 ## Architectural Overview: Non-Standard Flatpak "The Fatpak"
 
-<img src="../../../wiki_images/flatpak/flatpakrd.drawio.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd.drawio.png" width="300" alt="RetroDECK Flatpak architecture">
 
 The following flowchart illustrates how multiple components interact within RetroDECK. Components can use different architectural layers depending on their individual requirements; not every component requires every layer.
 
@@ -24,7 +24,7 @@ While RetroDECK shares some conceptual similarities with technologies such as Do
 
 ### Reference: Minimal Flatpak
 
-<img src="../../../wiki_images/flatpak/flatpak.drawio.png" width="300" alt="Minimal Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpak.drawio.png" width="300" alt="Minimal Flatpak architecture">
 
 A minimal Flatpak obtains its required libraries and dependencies primarily from the Flatpak Runtime.
 
@@ -34,7 +34,7 @@ A minimal Flatpak obtains its required libraries and dependencies primarily from
 
 ### Reference: Advanced Flatpak Design
 
-<img src="../../../wiki_images/flatpak/flatpakadv.drawio.png" width="300" alt="Advanced Flatpak architecture with additional component layers">
+<img src="../../wiki_images/flatpak/flatpakadv.drawio.png" width="300" alt="Advanced Flatpak architecture with additional component layers">
 
 An advanced Flatpak may require supplementary libraries and dependencies that are not provided by the Flatpak Runtime.
 
@@ -44,7 +44,7 @@ An advanced Flatpak may require supplementary libraries and dependencies that ar
 
 ## What is a Subsandbox?
 
-<img src="../../../wiki_icons/retrodeck/icon-container-sub-sandbox.svg" width="75" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-container-sub-sandbox.svg" width="75" alt="RetroDECK Flatpak architecture">
 
 A **subsandbox** is a container-launching mechanism managed by the RetroDECK Framework. It uses the RetroDECK Flatpak container and Flatpak Runtime, which provide shared libraries and dependencies for internal components.
 
@@ -102,7 +102,7 @@ For more information, see **[RetroDECK: Flatpak Directory Structure](https://ret
 
 ## What are the component files?
 
-<img src="../../../wiki_icons/retrodeck/icon-component.svg" width="75" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-component.svg" width="75" alt="RetroDECK Flatpak architecture">
 
 In a broad sence component files tell the `RetroDECK Framework` and `RetroDECK Alchemist` how to build, install, configure, update and launch a component. They contain the component's metadata, scripts, configuration logic, capabilities and library information required for it to be displayed, configured and launched correctly.
 
@@ -112,7 +112,7 @@ All component-specific logic should live within the component's own component fi
 
 ### The Recipe
 
-<img src="../../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="RetroDECK Flatpak architecture">
 
 Read by the `RetroDECK Alchemist`.
 
@@ -124,7 +124,7 @@ Defines how RetroDECK Alchemist should source a component's from AppImage, Flatp
 
 ### The Ingredients
 
-<img src="../../../wiki_icons/retrodeck/icon-framework.svg" width="50" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-framework.svg" width="50" alt="RetroDECK Flatpak architecture">
 
 Read by the `RetroDECK Framework`.
 
@@ -148,7 +148,7 @@ The pathings in the layers are different per component.
 
 ### Component Container: Subsandbox Environment
 
-<img src="../../../wiki_images/flatpak/flatpakrd-component.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd-component.png" width="300" alt="RetroDECK Flatpak architecture">
 
 The **Subsandbox Environment** contains the application binaries, resources and supporting files used by a RetroDECK component.
 
@@ -182,7 +182,7 @@ These files are combined with RetroDECK's **Component Files**, which define the 
 
 ### Component-Specific: Libraries & Files
 
-<img src="../../../wiki_images/flatpak/flatpakrd-lib.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd-lib.png" width="300" alt="RetroDECK Flatpak architecture">
 
 A small number of components require a dedicated environment when their libraries cannot be decoupled or when they are hardcoded to expect files or libraries at paths such as `/lib` or other system locations.
 
@@ -191,7 +191,7 @@ A small number of components require a dedicated environment when their librarie
 
 ### Component-Shared: Shared Libraries
 
-<img src="../../../wiki_images/flatpak/flatpakrd-shared-libs.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd-shared-libs.png" width="300" alt="RetroDECK Flatpak architecture">
 
 The `shared-libs` component is a standalone module that maintains a centralized repository of libraries shared across components.
 
@@ -227,7 +227,7 @@ $rd_shared_libs/org.kde.Platform/6.10/plugins/
 
 ### Component: Additional Dependencies
 
-<img src="../../../wiki_images/flatpak/flatpakrd-additional.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd-additional.png" width="300" alt="RetroDECK Flatpak architecture">
 
 A small number of components require additional dependencies that are not provided by the shared library environment. These dependencies are maintained specifically for the components that require them.
 
@@ -236,7 +236,7 @@ A small number of components require additional dependencies that are not provid
 
 ### Flatpak Runtime: `org.kde.Platform`
 
-<img src="../../../wiki_images/flatpak/flatpakrd-runtime.png" width="300" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_images/flatpak/flatpakrd-runtime.png" width="300" alt="RetroDECK Flatpak architecture">
 
 The Flatpak Runtime provides the remaining host OS-level libraries and interfaces required by components.
 
@@ -254,7 +254,7 @@ In practice, the Flatpak Runtime acts as an abstraction layer between RetroDECK 
 
 ## RetroDECK User-Data Directory
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 The `/retrodeck` directory contains the user's persistent data and other important files shared with RetroDECK components. This data is intended to remain available even if RetroDECK is uninstalled.
 
@@ -349,7 +349,7 @@ dir_prep "$storage_path/rpcs3/patches" "$XDG_CONFIG_HOME/rpcs3/patches"
 
 ## RetroDECK's Build Enviroment
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="75" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="75" alt="">
 
 A simplified overview of the RetroDECK component and build architecture is shown below.
 
@@ -384,7 +384,7 @@ Contains pre-built binaries used by a small number of components. These are typi
 
 ### RetroDECK Components Repository: RetroDECK Alchemist
 
-<img src="../../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="RetroDECK Flatpak architecture">
 
 The **RetroDECK Alchemist** is both a GitHub module and an internal RetroDECK module responsible for processing component recipes.
 
@@ -412,7 +412,7 @@ Based on the recipe, the Alchemist retrieves and assembles the required resource
 ### RetroDECK Components Repository: RetroDECK Assembler
 
 
-<img src="../../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="RetroDECK Flatpak architecture">
 
 The **RetroDECK Assembler** is the collective term for the GitHub Actions runners and Linux build environments used to build component releases.
 
@@ -429,7 +429,7 @@ Components are distributed according to their target release channel:
 
 ### RetroDECK Main Repository: RetroDECK Assembler
 
-<img src="../../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="RetroDECK Flatpak architecture">
+<img src="../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="RetroDECK Flatpak architecture">
 
 When a RetroDECK build is triggered, the Assembler sources the required components alongside the RetroDECK application and produces the final Flatpak release.
 

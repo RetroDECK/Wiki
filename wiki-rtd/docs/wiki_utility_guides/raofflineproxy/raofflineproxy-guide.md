@@ -1,6 +1,6 @@
 ﻿# RAOfflineProxy - General Guide
 
-<img src="../../../wiki_images/logos/raofflineproxy-logo.png" width="150" alt="RAOfflineProxy logo">
+<img src="../../wiki_images/logos/raofflineproxy-logo.png" width="150" alt="RAOfflineProxy logo">
 
 RAOfflineProxy (RetroAchievements Offline Proxy) is a local proxy that enables users to earn **casual** RetroAchievements without an active internet connection.
 
@@ -17,7 +17,7 @@ Enableing the proxy in RetroDECK automatically disables hardcore mode in support
 
 ### RAOfflineProxy Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|

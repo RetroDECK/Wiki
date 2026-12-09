@@ -1,6 +1,6 @@
 ﻿# Guide: ZExarUX
 
-<img src="../../../wiki_images/logos/zesarux-logo.png" width="150" alt="zesarux logo">
+<img src="../../wiki_images/logos/zesarux-logo.png" width="150" alt="zesarux logo">
 
 ## ZEsarUX
 
@@ -99,7 +99,7 @@ They are listed here for completeness:
 
 ### ZEsarUX Links
 
-<img src="../../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/internet-web-browser.png" width="35" alt="">
 
 | Resource | Link |
 |----------|------|
@@ -115,7 +115,7 @@ They are listed here for completeness:
 
 ## What file formats are supported?
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-applications.png" width="35" alt="">
 
 | File Format | Description |
 | ----------- | ----------- |
@@ -136,7 +136,7 @@ They are listed here for completeness:
 
 ## Does ZExarUX require BIOS, Game Data or Firmware files?
 
-<img src="../../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/cpu.png" width="35" alt="">
 
 No
 
@@ -144,7 +144,7 @@ No
 
 ## Directory structure
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-activities.png" width="35" alt="">
 
 | Type   | Directory                                         | Comment       |
 |:------:|:--------------------------------------------------|:-------------|

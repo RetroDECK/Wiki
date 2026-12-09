@@ -1,6 +1,6 @@
 ﻿# Launching External Emulator 
 
-<img src="../dolphin-result.png" width="800" alt="">
+<img src="dolphin-result.png" width="800" alt="">
 
 This experiment was initiated by the user **TopHatCat** and later expanded upon by the RetroDECK Team. **TopHatCats** goal was to explore the possibility of launching games via external emulators from within RetroDECK (limited to the systems that ES-DE supports).
 
@@ -102,7 +102,7 @@ The Flatpak paths for RetroDECK vary based on how you installed it. You can inst
 
 ##### How-to: Finding the Launch Command
 
-<img src="../dolphin-emu-flatpak.png" width="800" alt="">
+<img src="dolphin-emu-flatpak.png" width="800" alt="">
 
 **Note:** This was done in KDE.
 

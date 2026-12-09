@@ -65,7 +65,7 @@ This method works only with the Official Wii Remote controller and is the easies
 
 ### Step 1: Open Dolphins Controller Settings
 
-<img src="../emulated-bluetooth.png" width="450" alt="">
+<img src="emulated-bluetooth.png" width="450" alt="">
 
 Open `RetroDECK Configurator` → `Open Emulator` → `Dolphin` → `Options` → `Controller Settings`.
 
@@ -145,7 +145,7 @@ sudo echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="8087", ATTRS{idProduct}=="0025", 
 
 Open `RetroDECK Configurator` → `Open Emulator` → `Dolphin` → `Options` → `Controller Settings`.
 
-<img src="../dolphin-bluetooth-pass.png" width="450" alt="">
+<img src="dolphin-bluetooth-pass.png" width="450" alt="">
 
 Change Bluetooth type:
 
@@ -153,7 +153,7 @@ Change Bluetooth type:
 
 Enable the following checkboxes:
 
-<img src="../dolphin-connect-scan.png" width="450" alt="">
+<img src="dolphin-connect-scan.png" width="450" alt="">
 
 - `Connect Wii Remotes for Emulated Controllers`
 - `Continuous Scanning`

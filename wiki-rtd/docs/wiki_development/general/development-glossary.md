@@ -8,7 +8,7 @@ This glossary documents the development terminology, concepts, tools and feature
 
 ## GitHub Repositories
 
-<img src="../../../wiki_icons/pixelitos/github.png" width="50" alt="">
+<img src="../../wiki_icons/pixelitos/github.png" width="50" alt="">
 
 ### Main / Main Releases
 
@@ -76,7 +76,7 @@ A **Component Branch** is a subdivision of the **Cooker** branch or an upcoming 
 
 ## RetroDECK Development to Publication Process
 
-<img src="../../../wiki_icons/pixelitos/folder-blue-games.png" width="50" alt="">
+<img src="../../wiki_icons/pixelitos/folder-blue-games.png" width="50" alt="">
 
 The RetroDECK development and publication process moves through several stages, from initial development and testing to the final **Flathub Stable** release.
 
@@ -110,7 +110,7 @@ A version existing on GitHub, Cooker, Main, or Flathub Testing does **not** mean
 
 ## RetroDECK Framework
 
-<img src="../../../wiki_icons/retrodeck/icon-framework.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-framework.svg" width="50" alt="">
 
 The **RetroDECK Framework** is the collective name for the entire backend system that powers RetroDECK.
 
@@ -132,7 +132,7 @@ In short, the **RetroDECK Framework is the engine behind RetroDECK**. It provide
 
 ## RetroDECK Components
 
-<img src="../../../wiki_icons/retrodeck/icon-component.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-component.svg" width="50" alt="">
 
 RetroDECK is made by assembling various components.
 
@@ -212,7 +212,7 @@ The Recipe is processed by **RetroDECK Alchemist**, which builds and packages th
 
 ## RetroDECK API
 
-<img src="../../../wiki_icons/retrodeck/icon-api.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-api.svg" width="50" alt="">
 
 The **RetroDECK API** allows external applications and internal components to interact with the **RetroDECK Framework**, providing access to framework functionality without requiring the RetroDECK Configurator itself.
 
@@ -228,7 +228,7 @@ The RetroDECK API is currently accessible through:
 
 ## RetroEngine
 
-<img src="../../../wiki_icons/retrodeck/icon-engine.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-engine.svg" width="50" alt="">
 
 **RetroENGINE** allows users to launch games directly from the desktop through RetroDECK without opening the full RetroDECK application.
 
@@ -242,7 +242,7 @@ It translates RetroDECK's internal game launch commands into **OS-level file int
 
 ## RetroDECK Configurator
 
-<img src="../../../wiki_icons/retrodeck/icon-configurator.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-configurator.svg" width="50" alt="">
 
 The **RetroDECK Configurator** is a multi-purpose toolbox built into RetroDECK.
 
@@ -271,7 +271,7 @@ This abstraction allows complex backend operations to be presented as simple, us
 
 ## RetroDECK Assembler
 
-<img src="../../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-assembler.svg" width="50" alt="">
 
 The **RetroDECK Assembler** is the overall RetroDECK build and release system, consisting of the build engine and its various GitHub runners.
 
@@ -286,7 +286,7 @@ Its responsibilities include:
 
 ## RetroDECK Alchemist
 
-<img src="../../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-alchemist.svg" width="50" alt="">
 
 The **RetroDECK Alchemist** toolkit is the component sourcing and building system within the **RetroDECK Assembler**.
 
@@ -306,7 +306,7 @@ This ensures that mainline releases use reproducible and explicitly defined comp
 
 ## RetroDECK Library Hunter
 
-<img src="../../../wiki_icons/retrodeck/icon-hunter.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-hunter.svg" width="50" alt="">
 
 The **Library Hunter** (`hunt_libraries.sh`) is a part of the **RetroDECK Framework**.
 
@@ -328,7 +328,7 @@ Some libraries may be missed, incorrectly identified, or require additional manu
 
 ## RetroVERSE
 
-<img src="../../../wiki_icons/retrodeck/icon-retroverse.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-retroverse.svg" width="50" alt="">
 
 RetroVERSE is a repository of instructions and resources for sourcing external **components, assets and other data** for RetroDECK. It is maintained and curated by the RetroDECK Team and Community and follows strict legal, licensing, and project guidelines.
 
@@ -363,7 +363,7 @@ retrodeck/storage/retrodeck/retroverse/
 
 ## RetroLACE
 
-<img src="../../../wiki_icons/retrodeck/icon-retrolace.svg" width="50" alt="">
+<img src="../../wiki_icons/retrodeck/icon-retrolace.svg" width="50" alt="">
 
 **RetroLACE** (Local Add-on Component Environment)
 

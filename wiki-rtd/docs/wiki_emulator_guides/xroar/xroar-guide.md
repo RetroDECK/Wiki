@@ -92,7 +92,7 @@ XRoar supports multiple input methods-including physical controllers, keyboards 
 
 ### Joystick / Controller Support
 
-<img src="../XRoar-GamePad.png" width="350" alt="">
+<img src="XRoar-GamePad.png" width="350" alt="">
 
 - RetroDECK includes the **SDL_GameControllerDB**, a community-maintained database of controller mappings used by SDL. XRoar is configured to use this database, ensuring wide compatibility with modern gamepads.
 - If you have a physical joystick/gamepad attached, XRoar will detect it and map it as `joy0`, `joy1`, etc. 
@@ -118,7 +118,7 @@ You can choose among the built-in profiles above (keyboard-based, mouse-based, o
 
 The **Hardware → Machine** menu in XRoar lets you choose which system you want to emulate. XRoar supports several Dragon and CoCo models, each with its own hardware capabilities and compatibility differences.
 
-<img src="../XRoar-Machine.png" width="250" alt="">
+<img src="XRoar-Machine.png" width="250" alt="">
 
 ### Machine Profiles in XRoar
 
@@ -163,7 +163,7 @@ In **Hardware → Cartridge** you can select different default cartridge types f
 
 - Cartridges might require corresponding BIOS files to be present for XRoar to load them correctly in `retrodeck/bios/`.
 
-<img src="../XRoar-Cartidge.png" width="250" alt="">
+<img src="XRoar-Cartidge.png" width="250" alt="">
 
 | Option                              | Description                                                                                                                                                  |
 |-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|

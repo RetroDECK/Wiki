@@ -208,7 +208,7 @@ dhewm 3 have built-in support fort he following mods and they can be downloaded 
 
 ### Loading mods from the Mods Menu
 
-<img src="../dhewm3-mods-menu.png" width="600" alt="">
+<img src="dhewm3-mods-menu.png" width="600" alt="">
 
 Some mods must be loaded manually from the DOOM 3 Mods menu:
 

@@ -59,7 +59,7 @@ Make an empty file with the `<gamename>.desktop`.
 5. A shortcut will now be created on the Desktop.
 6. Move or copy that to `retrodeck/roms/desktop/`.
 
-<img src="../heroic-shortcut.png" width="800" alt="">
+<img src="heroic-shortcut.png" width="800" alt="">
 
 ### Step 2: Edit the .desktop file
 
@@ -82,7 +82,7 @@ Categories=Game;
 
 ## The Last Step: Launch the Games via RetroDECK & Scrape
 
-<img src="../windows-es-de.png" width="100" alt="">
+<img src="windows-es-de.png" width="100" alt="">
 
 After the `.desktop` files have been created and everything is working as expected, RetroDECK will recognize the `.desktop` file the next time you start it. 
 

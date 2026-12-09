@@ -2,7 +2,7 @@
 
 ## 0.11.0 - Everything Explosion
 
-- [0.11.0](version_0.11.0/0.11.0B.md)
+- [0.11.0](version_0.11.0/0.11.0.md)
 
 ## 0.10.0b - Dastardly Dansband
 

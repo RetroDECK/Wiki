@@ -31,20 +31,36 @@ Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast u
 
 ### Dorsal Fin System
 
-Reiki's most distinctive feature is her modular dorsal fin system and she uses her dorsal fin slot to swap **component-fins**.
+Reiki’s most distinctive feature is her modular dorsal fin system. Much like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with different component-fins, allowing her to swap between configurations.
 
-It works much like a vintage console's cartridges and they can be ejected and inserted.
+Each component-fin:
 
-Each component-fin changes her appearance, accessories, abilities and grants her deepened specific knowledge (making her endlessly adaptable).
+- Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
+- Grants her unique abilities and deeper, specialised knowledge tied to that particular configuration.
 
-Think of it in concept as Mega Man gaining new powers by swapping in boss abilities or Kirby copying abilities that change his look and moveset. In combination with the transformations of an anime character like Sailor Moon or a Kamen Rider switching forms in spectacular fashion.
+Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
-A component-fin could symbolize:
+A component-fin could represent:
 
-- A console featuring a CD, tape, or cartridge-style player that holds a game or peripheral
-- An arcade board
-- A specific emulator, client, engine, or other piece of software
-- A retro computer
+- A console with a CD, tape, or cartridge-based player that houses a game and/or multiple peripherals.
+- An arcade board.
+- A specific emulator, client, game engine, or other piece of software.
+- A retro computer.
+
+**Reiki Is a Tribute**
+
+We wanted Reiki to serve as a tribute to RetroDECK's modular component system, as well as to the wider retrogaming scene and the communities that keep it alive.
+
+Her concept and extreme modularity, embodied by the Dorsal Fin System is a celebration of:
+
+- Emulation
+- Game Modding, Fan Patches & ROM Hacks
+- Game Preservation Efforts
+- Game Reverse Engineering & Open-Source Retro Game Engines
+- Old-School Text Walkthroughs, FAQs & Readmes
+- Retro Cheat Codes & Easter Eggs
+- Retro Gaming Culture
+- Shareware, Abandonware & Vaporware
 
 ---
 
@@ -64,20 +80,8 @@ This led to exploring retro-inspired mascot designs. Aiming for a character that
 
 The concept evolved into a "retro genie" mascot inspired by classic characters such as: the Game Genie, Shantae, Jeannie, Shamir Shamazel and Jinn Genie.
 
-Tyson and the RetroDECK team got together again in 2025 when both their schedules aligned, ultimately leading to a revised concept suggested by Tyson that combined the cyber aspect and animal concept of the cat with the retro genie elements from earlier inspired ideas thus culminating in Reiki the Cyber Shark as a riff on "GameShark".
+Tyson and the RetroDECK team reunited in 2025 when their schedules finally aligned. This led to a revised concept proposed by Tyson, combining the cybernetic and animalistic elements of the cat concept with the retro-genie themes from earlier ideas. The result was **Reiki the Cyber Shark** a playful homage to the cheat devices of the 1990s and mid-2000s, the iconic *GameShark*.
 
-**Reiki is a Tribute**
-
-We wanted Reiki to serve as a tribute to RetroDECK's component modularity, as well as to the retrogaming scene as a whole:
-
-- Cheat Codes & Easter Eggs
-- Emulation
-- Game Modding, Fan Patches & ROM Hacks
-- Game Preservation Efforts
-- Game Reverse Engineering & Open-Source Retro Game Engines
-- Old-School Text Walkthroughs, FAQs & Readmes
-- Retro Gaming Culture
-- Shareware, Abandonware & Vaporware
 
 ---
 

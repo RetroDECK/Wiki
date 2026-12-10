@@ -25,7 +25,7 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
 
-Traveling the RetroVERSE from the DECK of her spaceship called "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
+Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
 ---
 
@@ -84,7 +84,9 @@ The concept evolved into a "retro genie" mascot inspired by classic characters s
 
 Tyson and the RetroDECK team reunited in 2025 when their schedules finally aligned. This led to a revised concept proposed by Tyson, combining the cybernetic and animalistic elements of the cat concept with the retro-genie themes from earlier RetroDECK team ideas. 
 
-The result of our collective effort was: **Reiki the Cyber Shark** a playful homage to the cheat devices of the 1990s and mid-2000s, the iconic *GameShark*.
+The result of our collective effort was: 
+
+**Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices of the 1990s / mid-2000 the *GameShark*.
 
 
 ---

@@ -86,7 +86,7 @@ Tyson and the RetroDECK team reunited in 2025 when their schedules finally align
 
 The result of our collective effort was: 
 
-**Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices of the 1990s / mid-2000 the *GameShark*.
+**Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices of the 1990s / mid-2000s the *GameShark*.
 
 
 ---

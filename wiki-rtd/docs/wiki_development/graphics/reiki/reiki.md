@@ -268,11 +268,16 @@ Another option would be to dress her in the uniform or style of a specific game 
 
 *"Lets find the Soothing Flute in Gothic"*
 
-The SEGA Master System Fin could feature a black and reddish outfit to symbolise the console and peripherals. You could focus on a specific game and have her dress like Alex Kidd, wearing red overalls with yellow buttons.
+The black and red SEGA Master System fin could feature a black-striped and reddish dress to symbolise the console and its peripherals.
 
-But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be transparent blue paired with traditional 1990s Brazilian clothing or why not a folk dress. 
+You could focus more on one of the colours and feature game characters wearing outfits in that colour:
 
-You could also incorporate games specifically developed or adapted for the Brazilian market like:
+- **Alex Kidd:** Red overalls with yellow buttons.
+- **Carmen Sandiego:**  Long red trench coat with a wide-brimmed red fedora.
+
+But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be dark blue inspired by the Master System Evolution or pink inspired by the Master System Girl. It could be paired with either 1990s Brazilian fashion, a traditional folk dress or a beach outfit.
+
+Or incorporate games specifically developed or adapted for the Brazilian market like:
 
 - Turma da Mônica na Terra dos Monstros
 - Férias Frustradas do Pica-Pau

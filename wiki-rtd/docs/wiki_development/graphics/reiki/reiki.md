@@ -268,7 +268,7 @@ Another option would be to dress her in the uniform or style of a specific game 
 
 *"Lets find the Soothing Flute in Gothic"*
 
-The SEGA Master System Fin like the Commodore 64 Fin example above could feature a black and reddish outfit to symbolise the console and peripherals. You could focus on a specific game and have her dress like Alex Kidd, wearing red overalls with yellow buttons.
+The SEGA Master System Fin could feature a black and reddish outfit to symbolise the console and peripherals. You could focus on a specific game and have her dress like Alex Kidd, wearing red overalls with yellow buttons.
 
 But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be transparent blue paired with traditional 1990s Brazilian clothing or why not a folk dress. 
 

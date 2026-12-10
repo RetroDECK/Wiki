@@ -17,7 +17,7 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 ## Who is Reiki? 
 
-**Reiki** is a gaming cyber shark and the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan**, of KDE and Krita fame. Over the years, her design has been in development, on and off, between the two parties.
+**Reiki the Cyber Shark** is the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan** (of KDE and Krita fame). 
 
 ---
 
@@ -25,7 +25,7 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
 
-Traveling the RetroVERSE from the DECK of her spaceship, she explores the vast unknown and finds more and more communities to connect with and stories to tell.
+Traveling the RetroVERSE from the DECK of her spaceship called "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
 ---
 
@@ -36,7 +36,7 @@ Reiki’s most distinctive feature is her modular dorsal fin system. Much like c
 Each component-fin:
 
 - Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
-- Grants her unique abilities and deeper, specialised knowledge tied to that particular configuration.
+- Grants her unique abilities and deeper, specialised knowledge tied to that particular task.
 
 Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
@@ -56,7 +56,7 @@ We wanted Reiki to serve as a tribute to RetroDECK's modular component system, a
 Her concept and extreme modularity, embodied by the Dorsal Fin System is a celebration of:
 
 - Emulation
-- Game Modding, Fan Patches & ROM Hacks
+- Game Modding, Fan Patches, Community Textures & ROM Hacks
 - Game Preservation Efforts
 - Game Reverse Engineering & Open-Source Retro Game Engines
 - Old-School Text Walkthroughs, FAQs & Readmes
@@ -91,9 +91,9 @@ The result of our collective effort was: **Reiki the Cyber Shark** a playful hom
 
 <img src="electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
 
-## What does the name 'Reiki' mean?
+## What does the name Reiki mean?
 
-Reiki's name carries additional nuance due to homophonic relationships (words that share the same pronunciation).
+The name Reiki carries additional several nuances due to homophonic relationships (words that share the same pronunciation).
 
 Being fluent in Chinese, Japanese, and English, Tyson Tan put deep thoughts into the play on words.
 
@@ -214,13 +214,13 @@ Another option is to use her smaller fins as mini-modules that represent individ
 
 Ultimately, the creative direction is up to you. Use her modular concept to express what you're passionate about in the retro gaming and retro gaming culture.
 
-**Examples for Inspiration:** 
+### Examples for Inspiration
 
 Here are some examples
 
 ---
 
-**UZDoom fin**
+#### UZDoom Fin
 
 *"Rip and tear, until it is done!"*
 
@@ -248,7 +248,7 @@ You could have her carrying weapons from Project Brutality, with the Project Bru
 
 ---
 
-**Commodore 64 fin** 
+#### Commodore 64 Fin
 
 *"Cadet Reiki joins the Laser Squad"*
 
@@ -263,6 +263,19 @@ Another option would be to dress her in the uniform or style of a specific game 
 - **Maniac Mansion:** A meteor pendant paired with Bernard's nerdy look, complete with glasses and pens sticking out of her shirt pocket. Or why not go full mad scientist with Dr. Fred's sickly bluish skin, a doctor's gown and a maniacal laugh.
 
 ---
+
+#### SEGA Master System Fin
+
+*"Lets find the Soothing Flute in Gothic"*
+
+The SEGA Master System Fin like the Commodore 64 Fin example above could feature a black and reddish outfit to symbolise the console and peripherals. You could focus on a specific game and have her dress like Alex Kidd, wearing red overalls with yellow buttons.
+
+But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be transparent blue paired with traditional 1990s Brazilian clothing or why not a folk dress. 
+
+You could also incorporate games specifically developed or adapted for the Brazilian market like:
+
+- Turma da Mônica na Terra dos Monstros
+- Férias Frustradas do Pica-Pau
 
 ##  Artists
 

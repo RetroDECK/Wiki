@@ -34,12 +34,13 @@ Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro",
 |---|---|
 | **What kind of shark are you?** | "I'm a [Porbeagle](https://en.wikipedia.org/wiki/Porbeagle) *Lamna nasus*." |
 | **What kind of food does do eat?** | "Uhm... I enjoy exploring cuisines from across the RetroVERSE. On Earth I'm fond of American, Chinese, Italian, Japanese and Swedish food!" |
+| **What is your favorite Pizza?** | "I generally don't want to talk about it, it's quite a sensitive topic for me." |
 
 ---
 
 ### Dorsal Fin CDF System
 
-Reiki's most distinctive feature is her modular dorsal fin CDF system. Much like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **component-dorsal-fin** or a **CDF** for short.
+Reiki's most distinctive feature is her modular dorsal fin CDF system. Much like cartridges in a vintage game console, her dorsal fin module can be ejected and replaced with a different **Component Dorsal Fin** or a **CDF** for short.
 
 Each CDF:
 
@@ -240,7 +241,7 @@ If your work is based on other artwork, the original source must meet one of the
 
 ### Inspiration and Tips for Reiki Art
 
-A good approach is to highlight a specific game or feature by integrating it directly into the main dorsal component-fin module. Since her modules influence both her abilities and appearance, the main fin can act as the visual and functional centerpiece.
+A good approach is to highlight a specific game or feature by integrating it directly into the main dorsal CDF module. Since her modules influence both her abilities and appearance, the main fin can act as the visual and functional centerpiece.
 
 You can use accessories or clothing elements to symbolize a specific game inside the fin or central system itself, or broaden the outfit to also showcase texture packs, mods, or other features that are important to you.
 
@@ -254,7 +255,7 @@ Here are some examples
 
 ---
 
-#### UZDoom Fin
+#### CDF: UZDoom
 
 *"Rip and tear, until it is done!"*
 
@@ -282,7 +283,7 @@ You could have her carrying weapons from Project Brutality, with the Project Bru
 
 ---
 
-#### Commodore 64 Fin
+#### CDF: Commodore 64
 
 *"Cadet Reiki joins the Laser Squad"*
 
@@ -298,7 +299,7 @@ Another option would be to dress her in the uniform or style of a specific game 
 
 ---
 
-#### SEGA Master System Fin
+#### CDF: SEGA Master System
 
 *"Lets find the Soothing Flute in Gothic"*
 

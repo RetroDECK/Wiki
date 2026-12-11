@@ -17,15 +17,18 @@ ES-DE is the default frontend used in RetroDECK.
 
 | Resource | Link |
 |----------|------|
-| ES-DE - Changelog | [Link](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md) |
-| ES-DE - FAQ | [Link](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md) |
-| ES-DE - Gitlab | [Link](https://gitlab.com/es-de/emulationstation-de) |
-| ES-DE - Issues | [Link](https://gitlab.com/es-de/emulationstation-de/-/issues) |
-| ES-DE - Roadmap | [Link](https://gitlab.com/es-de/emulationstation-de/-/blob/master/ROADMAP.md) |
-| ES-DE - Theme List | [Link](https://gitlab.com/es-de/themes/themes-list) |
-| ES-DE - Translations | [Link](https://gitlab.com/es-de/emulationstation-de/-/blob/master/TRANSLATIONS.mdl) |
-| ES-DE - Userguide | [Link](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md) |
+| ES-DE - Changelog | [Link](https://git.es-de.org/application/es-de-frontend/src/branch/master/CHANGELOG.md) |
+| ES-DE - FAQ | [Link](https://git.es-de.org/application/es-de-frontend/src/branch/master/FAQ.md) |
+| ES-DE - Git | [Link](https://git.es-de.org/application/es-de-frontend) |
+| ES-DE - Issues | [Link](https://git.es-de.org/application/es-de-frontend/issues) |
+| ES-DE - Roadmap | [Link](https://git.es-de.org/application/es-de-frontend/projects/1) |
+| ES-DE - Theme List | [Link](https://git.es-de.org/application/es-de-frontend/src/branch/master/THEMES.md) |
+| ES-DE - Translations | [Link](https://git.es-de.org/application/es-de-frontend/src/branch/master/TRANSLATIONS.md) |
+| ES-DE - Userguide | [Link](https://git.es-de.org/application/es-de-frontend/src/branch/master/USERGUIDE.md) |
 | ES-DE - Webpage | [Link](https://es-de.org/) |
+
+
+
 
 
 
@@ -89,7 +92,7 @@ ES-DE is the default frontend used in RetroDECK.
 
 ## ES-DE Themes
 
- ES-DE includes several themes that can be downloaded and used immediately. A full list of available themes can be found in the [ES-DE Theme List](https://gitlab.com/es-de/themes/themes-list). 
+ ES-DE includes several themes that can be downloaded and used immediately. A full list of available themes can be found in the [ES-DE Theme List](https://git.es-de.org/application/es-de-frontend/src/branch/master/THEMES.md). 
 
 | Topic | Description |
 |------|-------------|
@@ -112,7 +115,6 @@ Scraping enhances your game library with cover art, icons, disc images, videos a
 |------|-------------|
 | Account Login | Log in via **ES-DE Menu → Scraping → Account Settings**. |
 | Content Selection | Choose what to scrape under **ES-DE Menu → Scraping → Content Settings**.<br>Each content type may consume several MB per game. |
-| Official Guide | See the [ES-DE Scraper Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scraping) for detailed documentation. |
 | ScreenScraper Account | A ScreenScraper account is required.<br>Supporting them on Patreon enables faster downloads, higher daily limits and priority scraping. |
 | ScreenScraper vs TheGamesDB | ScreenScraper is recommended in most cases.<br>TheGamesDB may work better for PC titles. |
 | Scraping Settings Location | **ES-DE Menu → Scraping** |
@@ -254,7 +256,6 @@ You can manually add images, videos and manuals without using scraping.
 |-------|-------------|
 | Directory-as-File Games | For systems like ScummVM, include the directory extension in the media filename (e.g., `dig.scummvm.png`). |
 | Filename Rules | Linux is case-sensitive.<br>File extensions must be lowercase and filenames must exactly match the game filename. |
-| Official Resources | • [Manual Media Instructions](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md?ref_type=heads#manually-copying-game-media-files)<br>• [Media Types Spreadsheet](https://docs.google.com/spreadsheets/d/18VJAL44aNxsFOd4pVAONmdWwa7srCSzr2Z2SJEiNKnE/edit?gid=1812680930#gid=1812680930) |
 | Supported Documents | `.pdf` |
 | Supported Image Formats | `.jpg`, `.png` |
 | Supported Video Formats | `.avi`, `.mkv`, `.mov`, `.mp4`, `.wmv` |
@@ -369,30 +370,6 @@ Here are some ES-DE FAQ entries compressed, focusing on RetroDECK-related questi
 | Why are some game systems missing, like SNES MSU-1 or WiiWare? | Hack/e-shop systems are intentionally not included.<br>You can add them manually or organize them into custom collections. |
 | Why can’t menu wrap around? | Menus are grids; wrapping causes inconsistent navigation.<br>Use shoulder or trigger buttons for consistent jumps. |
 | Why don’t hidden games completely disappear from the gamelist? | By default, hidden games are only shown with lower opacity.<br>To fully hide them, enable **Show hidden games** in Other Settings. |
-
----
-
-## ES-DE User Guide Quick Links
-
-Here follows various quick bookmarks to specific section of the User Guide that is good to read and always updated with the lastest information.
-
-| Section | Link |
-|---------|------|
-| **Navigation and UI Settings** | [General Navigation](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#general-navigation) |
-|| [UI Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#ui-settings) |
-|| [Other UI Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings) |
-|| [Sound Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sound-settings) |
-| **Game Settings, Collections and Filters** | [Game Options](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-options-menu) |
-|| [Game Collections](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-collections) |
-|| [Setting Alternative Emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1) |
-| **Scraper, Art, Videos and Images** | [Scraper Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scraping) |
-|| [Scraper Accounts](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#account-settings) |
-|| [Content Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#content-settings) |
-|| [Custom Media Files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files) |
-|| [Miximage Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#miximage-settings) |
-|| [Other Scraper Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings) |
-|| [Metadata Editor](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#metadata-editor) |
-
 
 ---
 

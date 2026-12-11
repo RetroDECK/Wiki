@@ -23,46 +23,58 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 ### About Reiki
 
-She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. She is constantly searching the galaxy for new component-fins or tinkering on her existing collection to make them even more optimized and feature-rich.
+She describes herself as a retro-gaming-spacefaring museum curator who loves telling stories and digging up obscure knowledge about experiences from the past. 
 
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
+
+| Question | Answer |
+|---|---|
+| **What kind of shark is she?** | She is a [Porbeagle shark](https://en.wikipedia.org/wiki/Porbeagle) *Lamna nasus*. |
+| **What kind of food does Reiki eat?** | She isn't a picky eater and enjoys exploring cuisines from across the RetroVERSE and Earth. On Earth, she has a particular fondness for American, Chinese, Italian, Japanese and Swedish cuisines. |
+
 ---
 
-### Dorsal Fin System
+### Dorsal Fin CDF System
 
-Reiki’s most distinctive feature is her modular dorsal fin system. Much like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with different component-fins, allowing her to swap between configurations.
+Reiki's most distinctive feature is her modular dorsal fin CDF system. Much like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **component-dorsal-fin** or a **CDF** for short.
 
-Each component-fin:
+Each CDF:
 
 - Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
-- Grants her unique abilities and deeper, specialised knowledge tied to that particular task.
+- Grants her unique abilities and deeper, specialised knowledge tied to that particular system.
 
 Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
-A component-fin could represent:
+A CDF could represent:
 
 - A console with a CD, tape, or cartridge-based player that houses a game and/or multiple peripherals.
 - An arcade board.
-- A specific emulator, client, game engine, or other piece of software.
+- A specific emulator, client, game engine or other piece of software.
 - A retro computer.
+
+She is constantly searching the galaxy for new CDFs or tinkering on her existing collection to make them even more optimized and feature-rich.
+
 
 ---
 
-### Reiki Is a Tribute
+## CDF Transformations
 
-We wanted Reiki to serve as a tribute to RetroDECK's modular component system, as well as to the wider retrogaming scene and the communities that keep it alive.
+### PSX 
 
-Her concept and extreme modularity, embodied by the Dorsal Fin System is a celebration of:
+<img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
 
-- Emulation
-- Game Modding, Fan Patches, Community Textures & ROM Hacks
-- Game Preservation Efforts
-- Game Reverse Engineering & Open-Source Retro Game Engines
-- Old-School Text Walkthroughs, FAQs & Readmes
-- Retro Cheat Codes & Easter Eggs
-- Retro Gaming Culture
-- Shareware, Abandonware & Vaporware
+Here we see Reiki transformed and wearing the PSX CDF. Making her an expert on Sony's fifth-generation console.
+
+*"Did you know there are 50 Gilded Falcons in Alundra? Let's go find them!"*
+
+### Saturn
+
+<img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
+
+Here we see Reiki transformed and wearing the Saturn CDF. Making her an expert on Sega's fifth-generation console.
+
+*"I heard my friend Edge found a girl buried in a wall?!"*
 
 ---
 
@@ -71,6 +83,8 @@ Her concept and extreme modularity, embodied by the Dorsal Fin System is a celeb
 From its earliest stages, the project aimed to include a mascot as a core part of its identity. This goal was established as one of the pillars defining the vision for a 1.0 release and was given equal importance alongside other major features.
 
 The concept also reflects the project's blend of Western and Asian influences, which helped shape the decision to create Reiki.
+
+---
 
 ### Early Concepts and Goals
 
@@ -88,6 +102,22 @@ The result of our collective effort was:
 
 **Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices of the 1990s / mid-2000s, the *GameShark*.
 
+---
+
+### Reiki Is a Tribute
+
+We wanted Reiki to serve as a tribute to RetroDECK's modular component system, as well as to the wider retrogaming scene and the communities that keep it alive.
+
+Her concept and extreme modularity, embodied by the Dorsal Fin System is a celebration of:
+
+- Emulation
+- Game Modding, Fan Patches, Community Textures & ROM Hacks
+- Game Preservation Efforts
+- Game Reverse Engineering & Open-Source Retro Game Engines
+- Old-School Text Walkthroughs, FAQs & Readmes
+- Retro Cheat Codes & Easter Eggs
+- Retro Gaming Culture
+- Shareware, Abandonware & Vaporware
 
 ---
 

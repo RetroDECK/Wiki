@@ -64,15 +64,15 @@ She is constantly searching the galaxy for new CDFs or tinkering on her existing
 
 <img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the PSX CDF. Making her an expert on Sony's fifth-generation console.
+Here we see Reiki transformed and wearing the **CDF:PSX**. Making her an expert on Sony's fifth-generation console.
 
 *"Did you know there are 50 Gilded Falcons in Alundra? Let's go find them!"*
 
-### Saturn
+### Saturn Model 2
 
 <img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the Saturn CDF. Making her an expert on Sega's fifth-generation console.
+Here we see Reiki transformed and wearing the **CDF:Saturn Model 2**. Making her an expert on SEGA's fifth-generation console but also with additional .
 
 *"I heard my friend Edge found a girl buried in a wall?!"*
 

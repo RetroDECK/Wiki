@@ -40,42 +40,32 @@ Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro",
 
 ### Dorsal Fin CDF System
 
-Reiki's most distinctive feature is her modular dorsal fin CDF system. Much like cartridges in a vintage game console, her dorsal fin module can be ejected and replaced with a different **Component Dorsal Fin** or a **CDF** for short.
+Reiki's most distinctive feature is her modular dorsal fin CDF system. Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
 
-Each CDF:
+**The CDF fin module:**
 
 - Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
-- Grants her unique abilities and deeper, specialised knowledge tied to that particular system.
+- It grants her unique abilities and deeper specialised knowledge tied to that particular system.
 
 Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
-A CDF could represent:
-
-- A console with a CD, tape, or cartridge-based player that houses a game and/or multiple peripherals.
-- An arcade board.
-- A specific emulator, client, game engine or other piece of software.
-- A retro computer.
-
-She is constantly searching the galaxy for new CDFs or tinkering on her existing collection to make them even more optimized and feature-rich.
-
-
 ---
 
-## CDF Transformations
+## Reiki's CDF Transformations
 
-### PSX 
+### Sony PSX (Playstation 1) 
 
 <img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the **CDF:PSX**. Making her an expert on Sony's fifth-generation console.
+Here we see Reiki transformed and wearing the **CDF: Sony PSX** Fin. Making her an expert on Sony's fifth-generation console.
 
 *"Did you know there are 50 Gilded Falcons in Alundra? Let's go find them!"*
 
-### Saturn Model 2
+### SEGA Saturn Model 2
 
 <img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the **CDF:Saturn Model 2**. Making her an expert on SEGA's fifth-generation console but also with additional .
+Here we see Reiki transformed and wearing the **CDF: SEGA Saturn Model 2** Fin. Making her an expert on SEGA's fifth-generation console.
 
 *"I heard my friend Edge found a girl buried in a wall?!"*
 
@@ -249,6 +239,15 @@ Another option is to use her smaller fins as mini-modules that represent individ
 
 Ultimately, the creative direction is up to you. Use her modular concept to express what you're passionate about in the retro gaming and retro gaming culture.
 
+**A CDF could represent:**
+
+- A console with a CD, tape, or cartridge-based player that houses a game and/or multiple peripherals.
+- An arcade board.
+- A specific emulator, client, game engine or other piece of software.
+- A retro computer.
+
+She is constantly searching the galaxy for new CDFs or tinkering on her existing collection to make them even more optimized and feature-rich.
+
 ### Examples for Inspiration
 
 Here are some examples
@@ -263,9 +262,9 @@ The UZDoom fin is bloodied and rugged, with a metallic appearance and cracks lea
 
 Her clothing transforms into the greenish combat armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth and ready to tear through the demonic hordes.
 
-Or a full-on Libre look.
+Or do a full-on FOSS Libre look:_
 
-Transforming the combat armor more akin to the Freedoom version, featuring:
+Transform the combat armor more akin to the Freedoom version, featuring:
 
 - Broad oversized shoulders.
 - A bluish-tinted visor.
@@ -277,7 +276,7 @@ If you want to feature specific WADs, you could incorporate them into her:
 - Smaller fins
 - Environment
 
-For example, featuring both Project Brutality and MyHouse.wad
+For example, Reiki with the UZDoom fin featuring both Project Brutality and MyHouse.wad:
 
 You could have her carrying weapons from Project Brutality, with the Project Brutality logo featured on one of her smaller fins. Then at the same time using the white house from MyHouse.wad as the background of the image.
 
@@ -310,12 +309,13 @@ You could focus more on one of the colours and feature game characters wearing o
 - **Alex Kidd:** Red overalls with yellow buttons.
 - **Carmen Sandiego:**  Long red trench coat with a wide-brimmed red fedora.
 
-But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be dark blue inspired by the Master System Evolution or pink inspired by the Master System Girl. It could be paired with either 1990s Brazilian fashion, a traditional folk dress or a beach outfit.
+But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be dark blue inspired by the **Master System Evolution** or pink inspired by the **Master System Girl**. It could be paired with either 1990s Brazilian fashion, a traditional folk dress or why not a beach outfit.
 
 Or incorporate games specifically developed or adapted for the Brazilian market like:
 
 - Turma da Mônica na Terra dos Monstros
 - Férias Frustradas do Pica-Pau
+
 
 ##  Artists
 

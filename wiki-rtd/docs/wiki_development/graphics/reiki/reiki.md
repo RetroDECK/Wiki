@@ -262,7 +262,7 @@ The UZDoom fin is bloodied and rugged, with a metallic appearance and cracks lea
 
 Her clothing transforms into the greenish combat armor of DOOM Guy. Her eyes turn red as she becomes a more bloodthirsty and aggressive shark, baring her teeth and ready to tear through the demonic hordes.
 
-Or do a full-on FOSS Libre look:_
+**Or why not a full-on FOSS Libre look?**
 
 Transform the combat armor more akin to the Freedoom version, featuring:
 
@@ -270,7 +270,7 @@ Transform the combat armor more akin to the Freedoom version, featuring:
 - A bluish-tinted visor.
 - Darker metallic-grey boots and gauntlets.
 
-If you want to feature specific WADs, you could incorporate them into her:
+**If you want to feature specific WADs, you could incorporate them into her:**
 
 - Combat Armor and accessories
 - Smaller fins

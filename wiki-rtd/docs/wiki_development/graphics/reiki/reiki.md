@@ -28,10 +28,12 @@ She describes herself as a retro-gaming-spacefaring museum curator who loves tel
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
 
+### A Quick Q&A
+
 | Question | Answer |
 |---|---|
-| **What kind of shark is she?** | She is a [Porbeagle shark](https://en.wikipedia.org/wiki/Porbeagle) *Lamna nasus*. |
-| **What kind of food does Reiki eat?** | She isn't a picky eater and enjoys exploring cuisines from across the RetroVERSE and Earth. On Earth, she has a particular fondness for American, Chinese, Italian, Japanese and Swedish cuisines. |
+| **What kind of shark are you?** | "I'm a [Porbeagle](https://en.wikipedia.org/wiki/Porbeagle) *Lamna nasus*." |
+| **What kind of food does do eat?** | "Uhm... I enjoy exploring cuisines from across the RetroVERSE. On Earth I'm fond of American, Chinese, Italian, Japanese and Swedish food!" |
 
 ---
 

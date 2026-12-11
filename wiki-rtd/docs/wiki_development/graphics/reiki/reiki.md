@@ -55,7 +55,7 @@ Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby
 
 ## Reiki's CDF Transformations
 
-### Sony PSX (Playstation 1) 
+### CDF: Sony PSX (Playstation 1) 
 
 <img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
 
@@ -63,7 +63,7 @@ Here we see Reiki transformed and wearing the **CDF: Sony PSX** Fin. Making her 
 
 *"Did you know there are 50 Gilded Falcons in Alundra? Let's go find them!"*
 
-### SEGA Saturn Model 2
+### CDF: SEGA Saturn Model 2 (Japanese Version)
 
 <img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
 

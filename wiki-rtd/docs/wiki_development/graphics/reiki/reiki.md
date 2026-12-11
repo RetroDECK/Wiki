@@ -106,7 +106,7 @@ We wanted Reiki to serve as a tribute to RetroDECK's modular component system, a
 Her concept and extreme modularity, embodied by the Dorsal Fin CDF System is a celebration of:
 
 - Emulation
-- Game Modding, Fan Patches, Community Textures & ROM Hacks
+- Game and Console Modding, Fan Patches, Community Textures & ROM Hacks
 - Game Preservation Efforts
 - Game Reverse Engineering & Open-Source Retro Game Engines
 - Old-School Text Walkthroughs, FAQs & Readmes

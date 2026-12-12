@@ -36,7 +36,7 @@ She is constantly searching the galaxy for new CDF's or tinkering on her existin
 |---|---|
 | **What kind of shark are you?** | "I'm a [Porbeagle](https://en.wikipedia.org/wiki/Porbeagle) *Lamna nasus*." |
 | **What kind of food does do eat?** | "Uhm... I enjoy exploring cuisines from across the RetroVERSE. On Earth I'm fond of American, Chinese, Italian, Japanese and Swedish food!" |
-| **What is your favorite Pizza?** | "I generally don't want to talk about it, it's quite a sensitive topic for me." |
+| **What is your favorite Pizza?** | "I really don't want to talk about it... it's quite a sensitive topic." |
 
 ---
 
@@ -44,32 +44,46 @@ She is constantly searching the galaxy for new CDF's or tinkering on her existin
 
 Reiki's most distinctive feature is her modular dorsal fin CDF system. Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
 
-**The CDF fin module:**
+**The CDF module:**
+
+When inserting a new module it:
 
 - Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
-- It grants her unique abilities and deeper specialised knowledge tied to that particular system.
+- Grants her unique abilities and deeper specialised knowledge tied to that particular system.
 
-Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
+Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. 
+
+Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
 ---
 
-## Reiki's CDF Transformations
+## Reiki's CDF Transformations (5th Generation)
+
+Here is Reiki wearing the CDF modules for the 5th generation consoles.
 
 ### CDF: Sony PSX (Playstation 1) 
 
 <img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the **CDF: Sony PSX** Fin. Making her an expert on Sony's fifth-generation console.
+Reiki transformed by wearing the **CDF: Sony PSX** module. 
 
-*"Did you know there are 50 Gilded Falcons in Alundra? Let's go find them!"*
+*"Did you know that Merrick is looking for 50 Gilded Falcons? Let's go find them!"*
 
 ### CDF: SEGA Saturn Model 2 (Japanese Version)
 
 <img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
 
-Here we see Reiki transformed and wearing the **CDF: SEGA Saturn Model 2** Fin. Making her an expert on SEGA's fifth-generation console.
+Reiki transformed by wearing the **CDF: SEGA Saturn Model 2** module. 
 
-*"I heard my friend Edge found a girl buried in a wall?!"*
+*"My friend Edge told me he found a girl buried in a wall? What?!"*
+
+### CDF: Nintendo 64
+
+<img src="electric_20261212A_retrodeck_rikki_n64_WIP2.png" width="400" alt="">
+
+Reiki transformed by wearing the **CDF: Nintendo 64** module. 
+
+*"The Retro just picked up a distress signal from the Space Station: Silicon Valley! It has reappeared after being gone for a thousand years!"*
 
 ---
 

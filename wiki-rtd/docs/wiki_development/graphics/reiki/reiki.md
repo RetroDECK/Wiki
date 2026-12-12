@@ -27,7 +27,7 @@ She describes herself as a retro-gaming-spacefaring museum curator who loves tel
 
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
-She is constantly searching the galaxy for new CDF's or tinkering on her existing collection of fins, to make them even more optimized and feature-rich.
+She is constantly searching the galaxy for new CDF's or tinkering on her existing collection of modules, to make them even more optimized and feature-rich.
 
 
 ### A Quick Q&A

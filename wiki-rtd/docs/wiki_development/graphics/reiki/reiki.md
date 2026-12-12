@@ -46,12 +46,12 @@ Reiki's most distinctive feature is her modular dorsal fin CDF system. Like cart
 
 **The CDF module:**
 
-When inserting a new module it:
+When inserting a CDF module:
 
-- Alters her appearance, changing her clothing, accessories and even aspects of her body structure.
-- Grants her unique abilities and deeper specialised knowledge tied to that particular system.
+- She is transformed in appearance, clothing, accessories and even several aspects of her body structure.
+- It grants Reiki unique abilities and deeper specialised knowledge tied to that particular module.
 
-Think of it as Mega Man acquiring new powers by copying boss abilities, or Kirby absorbing abilities that change both his appearance and moveset. 
+Think of it as Mega Man acquiring new powers by copying boss abilities or Kirby absorbing abilities that change both his appearance and moveset. 
 
 Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
 
@@ -61,6 +61,8 @@ Now combine that concept with the dramatic transformations of an anime character
 
 Here is Reiki wearing the CDF modules for the 5th generation consoles.
 
+---
+
 ### CDF: Sony PSX (Playstation 1) 
 
 <img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
@@ -69,6 +71,8 @@ Reiki transformed by wearing the **CDF: Sony PSX** module.
 
 *"Did you know that Merrick is looking for 50 Gilded Falcons? Let's go find them!"*
 
+---
+
 ### CDF: SEGA Saturn Model 2 (Japanese Version)
 
 <img src="electric_20261208A_retrodeck_rikki_ss_WIP1_white.png" width="400" alt="">
@@ -76,6 +80,8 @@ Reiki transformed by wearing the **CDF: Sony PSX** module.
 Reiki transformed by wearing the **CDF: SEGA Saturn Model 2** module. 
 
 *"My friend Edge told me he found a girl buried in a wall? What?!"*
+
+---
 
 ### CDF: Nintendo 64
 

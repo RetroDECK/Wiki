@@ -17,7 +17,9 @@ Reiki, the official RetroDECK mascot, is made available under the terms of the:
 
 ## Who is Reiki? 
 
-**Reiki the Cyber Shark** is the official mascot of the **RetroDECK Project**. She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan** (of KDE and Krita fame). 
+**Reiki the Cyber Shark** is the official mascot of the **RetroDECK Project**. 
+
+She is a collaborative effort between the **RetroDECK Team** and FOSS artist **Tyson Tan** (of KDE and Krita fame). 
 
 ---
 
@@ -27,10 +29,10 @@ She describes herself as a retro-gaming-spacefaring museum curator who loves tel
 
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
-She is constantly searching the galaxy for new CDF's or tinkering on her existing collection of modules, to make them even more optimized and feature-rich.
+She is constantly searching the galaxy for new CDF modules or tinkering on her existing collection, to make them even more optimized and feature-rich.
 
 
-### A Quick Q&A
+### A Quick Q&A with Reiki
 
 | Question | Answer |
 |---|---|
@@ -40,16 +42,18 @@ She is constantly searching the galaxy for new CDF's or tinkering on her existin
 
 ---
 
-### Dorsal Fin CDF System
+### The Component Dorsal Fin (CDF) System 
 
-Reiki's most distinctive feature is her modular dorsal fin CDF system. Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
+Reiki's most distinctive feature is her modular dorsal fin CDF system. 
+
+Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
 
 **The CDF module:**
 
 When inserting a CDF module:
 
-- She is transformed in appearance, clothing, accessories and even several aspects of her body structure.
-- It grants Reiki unique abilities and deeper specialised knowledge tied to that particular module.
+- Reiki is transformed in appearance, clothing, accessories and even several aspects of her body structure.
+- The module grants Reiki unique abilities and deeper specialised knowledge tied to that particular module.
 
 Think of it as Mega Man acquiring new powers by copying boss abilities or Kirby absorbing abilities that change both his appearance and moveset. 
 
@@ -109,13 +113,19 @@ At the end of 2022, discussions between Tyson Tan and a RetroDECK team member pl
 
 This led to exploring retro-inspired mascot designs. Aiming for a character that could represent the project globally across its various components. 
 
-The concept evolved into a "retro genie" mascot inspired by classic characters such as: the Game Genie, Shantae, Jeannie, Shamir Shamazel and Jinn Genie.
+The concept evolved into a "retro genie" mascot inspired by classic characters such as: 
+
+- Game Genie (cheat devices from the 1990s to the mid-2000s)
+- Shantae (*Shantae* video game series)
+- Jeannie (*I Dream of Jeannie*)
+- Shamir Shamazel (*King's Quest VI*)
+- Jinn Genie (*Jinn Genie: Arabia Mania*)
 
 Tyson and the RetroDECK team reunited in 2025 when their schedules finally aligned. This led to a revised concept proposed by Tyson, combining the cybernetic and animalistic elements of the cat concept with the retro-genie themes from earlier RetroDECK team ideas. 
 
 The result of our collective effort was: 
 
-**Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices of the 1990s / mid-2000s, the *GameShark*.
+**Reiki the Cyber Shark** a playful take on retro gaming and a homage to the cheat devices from the 1990s to the mid-2000s: The *GameShark*.
 
 ---
 
@@ -230,6 +240,7 @@ If you wish to create Reiki artwork specifically for inclusion within the RetroD
 - The artwork should ideally follow specifications similar to those used by Tyson Tan but you do not need to strictly follow the original design.
 - All submitted artwork must be your own original work.
 - You agree to license it under **Creative Commons BY-SA** and / or **GPL3**.
+- (Optional) Credit Tyson Tan and The RetroDECK Team on your site.
 
 ---
 
@@ -261,10 +272,10 @@ Another option is to use her smaller fins as mini-modules that represent individ
 
 Ultimately, the creative direction is up to you. Use her modular concept to express what you're passionate about in the retro gaming and retro gaming culture.
 
-**A CDF could represent:**
+**A CDF module could represent:**
 
-- A console with a CD, tape, or cartridge-based player that houses a game and/or multiple peripherals.
-- An arcade board.
+- A console with a CD, tape, or cartridge that houses a game and/or multiple peripherals.
+- An arcade machine or board.
 - A specific emulator, client, game engine or other piece of software.
 - A retro computer.
 
@@ -322,14 +333,18 @@ Another option would be to dress her in the uniform or style of a specific game 
 
 *"Lets find the Soothing Flute in Gothic"*
 
-The black and red SEGA Master System fin could feature a black-striped and reddish dress to symbolise the console and its peripherals.
+The black and red SEGA Master System could feature a black-striped and reddish dress to symbolise the console and its peripherals.
 
-You could focus more on one of the colours and feature game characters wearing outfits in that colour:
+You could focus more on one of the colours and feature game characters wearing outfits in that colour, for example red:
 
 - **Alex Kidd:** Red overalls with yellow buttons.
 - **Carmen Sandiego:**  Long red trench coat with a wide-brimmed red fedora.
 
-But a way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. The fin could instead be dark blue inspired by the **Master System Evolution** or pink inspired by the **Master System Girl**. It could be paired with either 1990s Brazilian fashion, a traditional folk dress or why not a beach outfit.
+**Go beyond the norm:**
+
+A way to take the concept in a new direction would be to focus on the Brazilian version of the SEGA Master System produced by Tec Toy rather than the traditional international version made by SEGA. 
+
+The CDF could instead be dark blue inspired by the **Master System Evolution** or pink inspired by the **Master System Girl**. It could be paired with either 1990s Brazilian fashion, a traditional folk dress or why not a beach outfit.
 
 Or incorporate games specifically developed or adapted for the Brazilian market like:
 

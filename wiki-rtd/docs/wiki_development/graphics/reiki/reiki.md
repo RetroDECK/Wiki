@@ -36,7 +36,7 @@ She is constantly searching the galaxy for new CDF modules or tinkering on her e
 
 | Question | Answer |
 |---|---|
-| **What kind of shark are you?** | "I'm a [Porbea+gle](https://en.wikipedia.org/wiki/Porbeagle) (*Lamna nasus*)." |
+| **What kind of shark are you?** | "I'm a [Porbeagle](https://en.wikipedia.org/wiki/Porbeagle) (*Lamna nasus*)." |
 | **What kind of food does do eat?** | "Uhm... I enjoy exploring cuisines from across the RetroVERSE. On Earth I'm fond of American, Chinese, Italian, Japanese and Swedish food." |
 | **What is your favorite type of Pizza?** | "I really don't want to talk about it... it's quite a sensitive topic." |
 | **Why can't you talk about Pizza?** | "Last time the subject of Pizza came up, the entire RetroDECK Team ended up in an internal war with each other for months and I really don't want that to happen again. Right now we have an uneasy truce between all the internal factions and I'd like to keep it that way." |

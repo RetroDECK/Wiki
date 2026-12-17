@@ -50,7 +50,15 @@ But that is not all we have been working on...
 
 ---
 
-## It's a Fish... It's a Shark... It's Reiki!
+## Major Announcement: It's a Fish... It's a Shark... It's Reiki!
+
+After many... many... years... we have finally reached the point where we can showcase one of the things we are most proud of.
+
+The end of a journey that began with the founding of RetroDECK back in 2022, where we envisioned what a future 1.0 would look like.
+
+We set out an extremely ambitious feature list to work towards and at a slow and steady pace, we have been crossing milestones off one by one over the years.
+
+In 0.11.0 we will cross off even more.
 
 ---
 

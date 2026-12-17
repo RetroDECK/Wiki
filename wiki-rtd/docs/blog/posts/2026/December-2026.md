@@ -5,7 +5,7 @@ date: 2026-12-31
 
 --- 
 
-# December 2026: A Sharky Holiday 
+# December 2026: From All of Us to All of You, a very Merry Shark
 
 The RetroDECK Team have been hard at work stirring the development cauldron.
 
@@ -15,7 +15,9 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 **News**
 
+- RetroDECK Wiki Migrated to Zensical
 - RetroDECK 0.11.0 - Status
+- It's a Fish... It's a Shark... It's Reiki!
 
 
 <!-- more -->
@@ -40,8 +42,18 @@ Some bugs and broken links / images may still remain, we will correct them when 
 
 <img src="icon-rd.svg" width="75" alt=""> 
 
+Development has been slow and steady with many of the features simply working as intended. This is a gargantuan patch, the difference between 0.10.0 and 0.11.0 is just as big as the jump from 0.9.0 to 0.10.0.
+
+We had hoped to have it out by the end of the year for a broader round of general testing. But...November has been busy for many team members due to real-life shenanigans: family, work deadlines ahead of Christmas and such things.
+
+But that is not all we have been working on...
 
 ---
+
+## It's a Fish... It's a Shark... It's Reiki!
+
+---
+
 
 ## That is all for now
 

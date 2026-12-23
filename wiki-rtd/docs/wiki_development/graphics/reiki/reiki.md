@@ -29,7 +29,7 @@ She describes herself as a retro-gaming-spacefaring museum curator who loves tel
 
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
-She is constantly searching the galaxy for new CDF modules or tinkering on her existing collection, to make them even more optimized and feature-rich.
+She is constantly searching the galaxy for new CDFs or tinkering on her existing collection, to make them even more optimized and feature-rich.
 
 
 ### A Quick Q&A with Reiki
@@ -49,20 +49,21 @@ She is constantly searching the galaxy for new CDF modules or tinkering on her e
 
 <img src="electric_20261212A_retrodeck_rikki_fin_swapping_trans.png" width="600" alt="">
 
-Reiki's most distinctive feature is her modular dorsal fin CDF system. 
+Reiki's most distinctive feature is her modular: 
 
-Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
+**Component Dorsal Fin (CDF) System** (also known as the fin-swapping system). 
 
-**The CDF module:**
+Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** or a **CDF** for short.
 
-When inserting a CDF module:
+When Reiki insert a CD:
 
-- Reiki is transformed in appearance, clothing, accessories and even several aspects of her body structure.
-- The module grants Reiki unique abilities and deeper specialised knowledge tied to that particular module.
+- She is transformed in appearance, clothing, accessories and it might even changes several aspects of her body structure.
+- The fin grants Reiki unique abilities and deeper specialised knowledge tied to that particular fin.
 
-Think of it as Mega Man acquiring new powers by copying boss abilities or Kirby absorbing abilities that change both his appearance and moveset. 
+**A spectacular transformation:**
 
-Now combine that concept with the dramatic transformations of an anime character like Sailor Moon or a Kamen Rider switching between forms in spectacular fashion.
+When she transforms, it's almost as dramatic a transformation as in famous anime like Sailor Moon. Combine that with an aspect of Mega Man where gaining new powers changes both her appearance and moveset.
+
 
 ---
 

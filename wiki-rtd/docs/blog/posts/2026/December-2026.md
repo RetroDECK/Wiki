@@ -50,7 +50,7 @@ But that is not all we have been working on...
 
 ---
 
-## Major Announcement: It's a Cyborg... It's a Shark... It's Reiki!
+## Major Announcement: It's a Cyborg... It's a Shark... It's ?!
 
 After many... many... years... The end of a journey that began with the founding of RetroDECK back in 2022, where we envisioned what a future 1.0 would look like.
 

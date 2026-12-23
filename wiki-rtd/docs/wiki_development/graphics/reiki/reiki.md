@@ -47,6 +47,8 @@ She is constantly searching the galaxy for new CDF modules or tinkering on her e
 
 ### The Component Dorsal Fin (CDF) System 
 
+<img src="electric_20261212A_retrodeck_rikki_fin_swapping_trans.png" width="600" alt="">
+
 Reiki's most distinctive feature is her modular dorsal fin CDF system. 
 
 Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.

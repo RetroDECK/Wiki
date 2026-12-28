@@ -16,7 +16,8 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 - RetroDECK Wiki Migrated to Zensical
 - RetroDECK 0.11.0 - Status
-- It's a Cyborg... It's a Shark... It's a Mascot?!
+- RetroDECK 0.10.11 - Status
+- Major Announcement: It's a Cyborg... It's a Shark... It's a Mascot?!
 
 
 <!-- more -->

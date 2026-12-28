@@ -71,7 +71,7 @@ Here is Reiki wearing the CDF modules for the 5th generation consoles.
 
 ### CDF: Sony PSX (Playstation 1) 
 
-<img src="electric_20261208A_retrodeck_rikki_ps1_WIP1.png" width="400" alt="">
+<img src="electric_20261208A_retrodeck_reiki_ps1_WIP2.png" width="400" alt="">
 
 Reiki transformed by wearing the **CDF: Sony PSX** module. 
 

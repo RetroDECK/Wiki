@@ -16,7 +16,7 @@ The RetroDECK Team have been hard at work stirring the development cauldron.
 
 - RetroDECK Wiki Migrated to Zensical
 - RetroDECK 0.11.0 - Status
-- It's a Fish... It's a Shark... It's Reiki!
+- It's a Cyborg... It's a Shark... It's a Mascot?!
 
 
 <!-- more -->

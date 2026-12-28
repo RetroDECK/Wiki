@@ -190,7 +190,7 @@ We can do what we want, it's our project!
 
 ---
 
-**Gary the Dude (a die-hard fan of all things shark including the San Jose Sharks, Jaws, Nature Documentaries and fishing)**
+**Gary the Dude (a die-hard fan of all things shark including the San Jose Sharks, Jaws, Nature Documentaries and Fishing)**
 
 Hallelujah! It's Shark Week every week with RetroDECK!
 

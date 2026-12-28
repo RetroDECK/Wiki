@@ -150,7 +150,7 @@ Read up on her official page for all the latest:
 ### A sharky: Q&A 
 
 
-**Miss A User:** 
+**Miss A. User:** 
 
 Will you future Reiki in your branding later?
 
@@ -160,7 +160,7 @@ Yes, the plan is that she will appear on the boot screen and in other hidden pla
 
 ---
 
-**Mr A User:** 
+**Mr A. User:** 
 
 Will you be doing MERCH?! 
 
@@ -170,7 +170,7 @@ Maybe at a later point in time, we are open to suggestions if the community want
 
 ---
 
-**Mr Landlubber User (Mascot Hater):** 
+**Mr Landlubber (Mascot Hater):** 
 
 Why waste your time on something like this?!
 
@@ -190,7 +190,7 @@ We can do what we want, it's our project!
 
 ---
 
-**Gary the Dude (a die hard shark fan and likes fishing):** 
+**Gary the Dude (a die-hard fan of all things shark including the San Jose Sharks, Jaws, Nature Documentaries and fishing)**
 
 Hallelujah! It's Shark Week every week with RetroDECK!
 

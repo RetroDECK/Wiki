@@ -5,7 +5,7 @@ date: 2026-12-31
 
 --- 
 
-# December 2026: From All of Us to All of You, a very Merry Shark
+# December 2026: From All of Us to All of You, have a very Merry Shark
 
 The RetroDECK Team have been hard at work stirring the development cauldron.
 
@@ -105,6 +105,10 @@ When Reiki insert a module:
 - She is dramatically transformed in appearance, clothing, accessories and body structure.
 - Each fin grants Reiki unique abilities and deeper specialized knowledge tied to that particular fin.
 
+<img src="electric_20261212A_retrodeck_rikki_n64_WIP2.png" width="400" alt="">
+
+*N64 Concept Drawing by Tyson Tan*
+
 We wanted her concept and extreme modularity, embodied by the Component Dorsal Fin (CDF) System to be a celebration of RetroDECK and the entire retrogaming landscape:
 
 - Retro Gaming Culture
@@ -115,7 +119,9 @@ We wanted her concept and extreme modularity, embodied by the Component Dorsal F
 
 <img src="electrichearts_20261107B_retrodeck_reiki_front_rear_views_trans.png" width="600" alt="">
 
-From All of Us to All of You, this is our Christmas present to the entire scene.
+### From All of Us to All of You
+
+Tthis is our Christmas present to the entire scene.
 
 We (RetroDECK Team and Tyson) wanted Reiki to be a symbol of FOSS principles as well.
 
@@ -126,18 +132,83 @@ She is dual-licensed under both:
 - Creative Commons BY-SA License
 - GPL3
 
-Check the link below for the rules on submitting fanart!
+Check the link below for the full *rules and terms*!
 
-### More Reiki Content?! 
+### More Reiki Content (Artworks, Lore)?! 
 
-Read up on her official page for all the latest Reiki lore, in-depth philosophy on how we chose the name and MORE artworks by Tyson Tan! (Where she's transformed into all the fifth-generation consoles! OMG!) 
+Read up on her official page for all the latest:
 
-Gives her commentary on pizza! 
+- Reiki lore
+- In-depth philosophy on how we chose the name 
+- Commentary on pizza! 
+- MORE artworks by Tyson Tan! (Where she's transformed into all the fifth-generation consoles! OMG! PSX and SATURN!) 
+
 
 [Read All About: Reiki](https://retrodeck.readthedocs.io/en/latest/wiki_development/graphics/reiki/reiki/)
 
+
+### A sharky: Q&A 
+
+
+**Miss A User:** 
+
+Will you future Reiki in your branding later?
+
+**RetroDECK Team:** 
+
+Yes, the plan is that she will appear on the boot screen and in other hidden places inside the app, as well as on the website and wiki.
+
 ---
 
+**Mr A User:** 
+
+Will you be doing MERCH?! 
+
+**RetroDECK Team:** 
+
+Maybe at a later point in time, we are open to suggestions if the community wants things.
+
+---
+
+**Mr Landlubber User (Mascot Hater):** 
+
+Why waste your time on something like this?!
+
+**RetroDECK Team:** 
+
+We can do what we want, it's our project!
+
+---
+
+**Runter the Shark Prophet:** 
+
+🦈 (I WAS RIGHT ALL ALONG!)
+
+**RetroDECK Team:** 
+
+🦈
+
+---
+
+**Gary the Dude (a die hard shark fan and likes fishing):** 
+
+Hallelujah! It's Shark Week every week with RetroDECK!
+
+**RetroDECK Team:** 
+
+It sure is, did you know she is a Porbeagle! 
+
+---
+
+**Furry RetroDECK Beta Tester User:**
+
+*Heavy breathing*
+
+**RetroDECK Team:** 
+
+*Pat* Go back to testing!
+
+---
 
 ## That is all for now
 

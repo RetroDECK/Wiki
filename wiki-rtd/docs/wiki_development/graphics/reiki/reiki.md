@@ -29,7 +29,7 @@ She describes herself as a retro-gaming-spacefaring museum curator who loves tel
 
 Traveling the RetroVERSE from the DECK of her spaceship aptly nicknamed "Retro", she explores the vast unknown and finds more and more communities to connect with and stories to tell.
 
-She is constantly searching the galaxy for new CDFs or tinkering on her existing collection, to make them even more optimized and feature-rich.
+She is constantly searching the galaxy for new Component Dorsal Fin modules and loves tinkering on her existing module collection to make them even more optimized and feature-rich.
 
 
 ### A Quick Q&A with Reiki
@@ -53,17 +53,12 @@ Reiki's most distinctive feature is her modular:
 
 **Component Dorsal Fin (CDF) System** (also known as the fin-swapping system). 
 
-Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** or a **CDF** for short.
+Like cartridges in a vintage game console, her dorsal fin can be ejected and replaced with a different **Component Dorsal Fin** module or a **CDF** for short.
 
-When Reiki insert a CD:
+When Reiki insert a module:
 
-- She is transformed in appearance, clothing, accessories and it might even changes several aspects of her body structure.
-- The fin grants Reiki unique abilities and deeper specialised knowledge tied to that particular fin.
-
-**A spectacular transformation:**
-
-When she transforms, it's almost as dramatic a transformation as in famous anime like Sailor Moon. Combine that with an aspect of Mega Man where gaining new powers changes both her appearance and moveset.
-
+- She is dramatically transformed in appearance, clothing, accessories and body structure.
+- Each fin grants Reiki unique abilities and deeper specialized knowledge tied to that particular fin.
 
 ---
 
@@ -121,7 +116,7 @@ This led to exploring retro-inspired mascot designs. Aiming for a character that
 
 The concept evolved into a "retro genie" mascot inspired by classic characters such as: 
 
-- Game Genie (cheat devices from the 1990s to the mid-2000s)
+- Game Genie (the cheat devices from the 1990s to the mid-2000s)
 - Shantae (*Shantae* video game series)
 - Jeannie (*I Dream of Jeannie*)
 - Shamir Shamazel (*King's Quest VI*)
@@ -139,16 +134,13 @@ The result of our collective effort was:
 
 We wanted Reiki to serve as a tribute to RetroDECK's modular component system, as well as to the wider retrogaming scene and the communities that keep it alive.
 
-Her concept and extreme modularity, embodied by the Dorsal Fin CDF System is a celebration of the entire retrogaming culture and landscape:
+Her concept and extreme modularity, embodied by the Component Dorsal Fin (CDF) System is a celebration of the entire retrogaming landscape:
 
-- Emulation
-- Game and Console Modding, Fan Patches, Community Textures & ROM Hacks
-- Game Preservation Efforts
-- Game Reverse Engineering & Open-Source Retro Game Engines
-- Old-School Text Walkthroughs, FAQs & Readmes
-- Retro Cheat Codes & Easter Eggs
 - Retro Gaming Culture
-- Shareware, Abandonware & Vaporware
+- Game and Console Modding, Fan Patches, Community Textures & ROM Hacks
+- Game Preservation Efforts, Shareware, Abandonware & Vaporware
+- Emulation, Game Reverse Engineering & Open-Source Retro Game Engines
+- Retro Text Walkthroughs, FAQs, Readmes, Cheat Codes, Easter Eggs
 
 ---
 

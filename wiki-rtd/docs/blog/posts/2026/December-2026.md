@@ -121,7 +121,7 @@ We wanted her concept and extreme modularity, embodied by the Component Dorsal F
 
 ### From All of Us to All of You
 
-Tthis is our Christmas present to the entire scene.
+This is our Christmas present to the entire scene.
 
 We (RetroDECK Team and Tyson) wanted Reiki to be a symbol of FOSS principles as well.
 

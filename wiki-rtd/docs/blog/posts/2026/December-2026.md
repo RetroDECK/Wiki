@@ -132,7 +132,7 @@ She is dual-licensed under both:
 - Creative Commons BY-SA License
 - GPL3
 
-Check the link below for the full *rules and terms*!
+Check the link below for the full *rules and legal terms*!
 
 ### More Reiki Content (Artworks, Lore)?! 
 
@@ -143,12 +143,13 @@ Read up on her official page for all the latest:
 - Commentary on pizza! 
 - MORE artworks by Tyson Tan! (Where she's transformed into all the fifth-generation consoles! OMG! PSX and SATURN!) 
 
-
 [Read All About: Reiki](https://retrodeck.readthedocs.io/en/latest/wiki_development/graphics/reiki/reiki/)
 
+### A Sharky: Q&A 
 
-### A sharky: Q&A 
+Here is a quick Q&A about all things shark.
 
+---
 
 **Miss A. User:** 
 
@@ -162,11 +163,15 @@ Yes, the plan is that she will appear on the boot screen and in other hidden pla
 
 **Mr A. User:** 
 
-Will you be doing MERCH?! 
+Will you be doing MERCH?! PLEAAAAASE!
 
 **RetroDECK Team:** 
 
-Maybe at a later point in time, we are open to suggestions if the community wants things.
+Maybe at a later point in time! 
+
+We are open to suggestions if the community wants things and do see merch as a better long-term alternative then donations.
+
+But we need to work out the logistics and make sure we aren't taken advantage of by shady people and snake oil salesman.
 
 ---
 
@@ -190,7 +195,7 @@ We can do what we want, it's our project!
 
 ---
 
-**Gary the Dude (a die-hard fan of all things shark including the San Jose Sharks, Jaws, Nature Documentaries and Fishing)**
+**Gary the Dude (a die-hard fan of all things shark including the San Jose Sharks, Jaws, Nature Documentaries and Fishing):**
 
 Hallelujah! It's Shark Week every week with RetroDECK!
 
@@ -200,13 +205,15 @@ It sure is, did you know she is a Porbeagle!
 
 ---
 
-**Furry RetroDECK Beta Tester User:**
+**Furry RetroDECK Beta Testers (you know who you are):**
 
 *Heavy breathing*
 
 **RetroDECK Team:** 
 
-*Pat* Go back to testing!
+*Pat* 
+
+Go back to testing!
 
 ---
 

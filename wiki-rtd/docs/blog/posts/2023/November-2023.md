@@ -29,7 +29,7 @@ Most listed here are subject to change and is just an outline of what  we are wo
 
 You can find a detailed step-for-step guide here for both Linux Desktop and Steam Deck:
 
-[How to: Move RetroDECK](https://github.com/RetroDECK/RetroDECK/wiki/How-to%3A-Move-RetroDECK-to-a-new-device)
+[How to: Move RetroDECK](https://retrodeck.readthedocs.io/en/latest//How-to%3A-Move-RetroDECK-to-a-new-device)
 
 **For a ultra-quick guide:**
 
@@ -150,6 +150,6 @@ We are always looking for more people to help us with the project.
 
 [Github](https://github.com/RetroDECK/RetroDECK)
 
-[Wiki](https://github.com/RetroDECK/RetroDECK/wiki)
+[Wiki](https://retrodeck.readthedocs.io/en/latest/)
 
-[Donations](https://github.com/RetroDECK/RetroDECK/wiki/Misc%3A-Donations-%26-Licenses)
+[Donations](https://retrodeck.readthedocs.io/en/latest//Misc%3A-Donations-%26-Licenses)

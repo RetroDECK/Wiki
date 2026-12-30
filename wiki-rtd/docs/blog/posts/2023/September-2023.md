@@ -39,7 +39,7 @@ But before we get into what we are working on we want to make a short statement.
 >
 >You can find more about our dependencies on the wiki and how to donate to them or us:
 >
->[https://github.com/RetroDECK/RetroDECK/wiki/Donations-%26-Licenses](https://github.com/RetroDECK/RetroDECK/wiki/Donations-%26-Licenses)
+>[https://retrodeck.readthedocs.io/en/latest//Donations-%26-Licenses](https://retrodeck.readthedocs.io/en/latest//Donations-%26-Licenses)
 >
 >//The RetroDECK Team
 
@@ -109,8 +109,8 @@ Check out our:
 
 [Github](https://github.com/RetroDECK/RetroDECK)
 
-[Wiki](https://github.com/RetroDECK/RetroDECK/wiki)
+[Wiki](https://retrodeck.readthedocs.io/en/latest/)
 
-[Donations](https://github.com/RetroDECK/RetroDECK/wiki/Donations-%26-Licenses)
+[Donations](https://retrodeck.readthedocs.io/en/latest//Donations-%26-Licenses)
 
 [Lemmy](https://lemmy.zip/c/retrodeck)

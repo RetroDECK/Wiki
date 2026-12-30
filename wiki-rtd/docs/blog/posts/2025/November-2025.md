@@ -291,7 +291,7 @@ Thanks everyone, our ARMs really hurt now from all that typing!
 
 [GitHub](https://github.com/RetroDECK/RetroDECK) 
 
-[Wiki](https://github.com/RetroDECK/RetroDECK/wiki) 
+[Wiki](https://retrodeck.readthedocs.io/en/latest/) 
 
 [Donations](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-licenses/) 
 

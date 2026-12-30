@@ -1,5 +1,6 @@
 ﻿<p align="center">
-  <img src="wiki_images/logos/rd-logo-box.png" alt="RetroDECK Logo" width="550"/>
+  <img src="wiki_development/graphics/reiki/electrichearts_20260212A_retrodeck_reiki_2_trans.png" alt="RetroDECK Logo" width="250"/>
+  <img src="wiki_images/logos/rd-logo-box.png" alt="RetroDECK Logo" width="500"/>
 </p>
 
 # **The RetroDECK Wiki**
@@ -15,6 +16,8 @@ Use the sections below to quickly find what you need or use the left-hand panel 
 🏗️ **Updating for 0.11.0**  🏗️
 
 This wiki is being slowly updated for version **0.11.0**. Some articles may not reflect the current stable release.
+
+
 
 ---
 

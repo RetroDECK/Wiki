@@ -243,6 +243,6 @@ And we wish everyone happy holidays and a happy new year!
 | 💬 Lemmy | [Lemmy Community](https://lemmy.zip/c/retrodeck) | RetroDECK community on Lemmy |
 | 💬 Reddit | [r/retrodeck](https://reddit.com/r/retrodeck) | RetroDECK subreddit |
 | 📖 Wiki | [RetroDECK Wiki](https://retrodeck.readthedocs.io/en/latest/) | Official documentation and guides |
-| ❤️ Donations | [Donations & Licenses](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-licenses/) | Support the project and view license information |
+| ❤️ Donations | [Donations](https://opencollective.com/RetroDECK) | Support the project and view license information |
 
 ---
